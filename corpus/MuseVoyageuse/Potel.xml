@@ -7,19 +7,30 @@
     <title xml:lang="fra">Voyage d'<placeName ref="#Italie">Italie</placeName>
     </title>
     <author ref="#RobertDeCotte">Robert de Cotte</author>
-   </titleStmt>
     <respStmt>
-               <name>Jean Potel</name>
-               <resp>Edition</resp>
-            </respStmt> <publicationStmt>   
-     <publicationStmt>
-                <publisher>ArTerm</publisher>
-                <date when="2026">2026</date>
-            </publicationStmt><publicationStmt>
-    <p/>
-
+     <name>Jean Potel</name>
+     <resp>Edition</resp>
+    </respStmt>
+    <respStmt>
+     <name>Béatrice Pascale</name>
+     <resp>Structuration, Balisage, Indexation</resp>
+    </respStmt>
+   </titleStmt>
+   <editionStmt>
+    <edition>Edition numérique réalisée dans le cadre du projet ANR ArTerm.</edition>
+   </editionStmt>
+   <publicationStmt>
+    <publisher>ArTerm</publisher>
+    <date when="2026">2026</date>
+   </publicationStmt>
    <sourceDesc>
-    <bibl/>
+    <bibl source="https://doi.org/10.4000/16qft"><author>Bertrand Jestaz,</author>
+     <title xml:lang="fra">Le Voyage d’Italie de Robert de Cotte. Étude, édition et catalogue des
+      dessins,</title>
+     <pubPlace>Paris</pubPlace>, <publisher>E. de Boccard</publisher> (coll. Mélanges d’archéologie
+     et d’histoire de l’École française de Rome), <date when="1966">1966,</date> p. 223-243, vérifié
+     sur l’original : Paris, Bibliothèque nationale, ms. fr. 14663 et 14664. La relation du séjour
+     de Venise et de Vénétie occupe les folios 26v à 60v du second carnet.</bibl>
    </sourceDesc>
   </fileDesc>
   <profileDesc>
@@ -150,151 +161,176 @@
      formant les appuis des croisées où il y [a] plusieurs balustres qui ne sont pas d'une belle
      forme. Le dessus des arcades et dessous des archivoltes sont ornés de figures et ornements en
      bas-reliefs, comme aussi au-dessus des croisées et frontons, [ainsi que] les métopes de l'ordre
-     dorique et la frise de l'ordre dorique. Le tout [est] du dessin de <persName ref="#JacopoSansovino">Sansovino</persName>. J'ai levé les
-     plan et élévation de cette place pour mémoire .</p>
+     dorique et la frise de l'ordre dorique. Le tout [est] du dessin de <persName
+      ref="#JacopoSansovino">Sansovino</persName>. J'ai levé les plan et élévation de cette place
+     pour mémoire .</p>
     <p>L'on voit les <objectName ref="#ProcuratiesVenise">Procuraties Vieilles en face des
-     Neuves</objectName>, ayant trois étages de haut avec des galeries au rez-de-chaussée, qui se terminent par
-     un bout proche l'<objectName ref="#SanGeminianoVenise">église de Saint-Geminiano</objectName> et par l'autre au <objectName ref="#TourHorlogeVenise">portique où est l'horloge</objectName> proche
-     et à côté de l'<objectName ref="#BasiliqueSaintMarcVenise">église Saint-Marc</objectName>. Ce bâtiment est d'une manière gothique et n'a rien de beau
-     que sa grandeur et matière, qui est de marbre en les façades du côté de la place seulement. La
-     <objectName ref="#CampanileSaintMarcVenise">tour de Saint-Marc</objectName> est dans cette <objectName ref="#PlaceSaintMarcVenise">grande place</objectName>, d'alignement de la façade du bâtiment qui
-     regarde le <objectName ref="#PalaisDogesVenise">vieil palais</objectName>. Elle est d'une forme carrée, ayant un grand escalier qui monte d'une
-     pente douce en haut. Cette tour carrée se termine par une pyramide en forme de clocher où il y
-     a un ange de bronze qui en fait l'amortissement , cet édifice n'ayant de remarquable que sa
-     hauteur qui est fort grande. Il y [a] un petit bâtiment adossé contre la face de cette tour du
-     côté qui regarde l'entrée principale du vieil palais . Cet endroit sert à mettre les
-     Procurateurs lorsque tout le Sénat est ensemble au vieil palais, pour empêcher les désordres et
-     les insultes que l'on pourrait faire à cette république quand elle est ensemble. Ce petit
-     édifice est orné d'un portail de marbre enrichi de colonnes couplées deux à deux, avec des
-     arcades entre deux. Celle du milieu sert d'entrée et les deux autres de croisée. Il y a des
-     bas-reliefs en attique qui sont assez beau. Au-devant de cette loge, il y a une terrasse de 8 à
-     9 pieds de large, faisant [toute] la longueur. Cette terrasse [est] ornée d'une balustrade de
-     marbre. Cet ouvrage est du dessin de <persName ref="#JacopoSansovino">Sansovino</persName>.
-     </p>
-    <p>À la tête de la <objectName ref="#PlaceSaintMarcVenise">place Saint-Marc</objectName>, l'on voit
-     <objectName ref="#ColonnesSaintTheodoreMarcVenise">deux colonnes</objectName> de granite séparant la place en trois. Ces colonnes ont des bases portées sur des
-     marches qui règnent autour et ces colonnes finissent par des mauvais chapiteaux au-dessus
-     desquels est une corniche portant sur l'un un <persName ref="#SaintGeorges">saint
-      George</persName> et sur l'autre un lion de <persName ref="#SaintMarc">saint Marc</persName>,
-     le tout n'ayant rien de beau. L'on voit aussi trois mâts en face du portail de Saint-Marc,
-     lesquels servent à mettre les trois étendards de la République, des trois royaumes qu'ils ont
-     possédés. Ces mâts sont portés sur des affuts de bronze en forme de balustre, remplis de
-     bas-reliefs et ornements régnant autour . La <objectName ref="#BibliothequeMarcianaVenise">Bibliothèque</objectName> est au premier étage en face du <objectName ref="#PalaisDogesVenise">vieil
-     palais</objectName>, comme j'ai ci-devant dit . L'on y entre par une arcade sous la galerie de ce côté.
-     L'escalier est à gauche en entrant, qui est décoré richement, les marches étant d'une belle
-     largeur et peu hautes. Les paliers sont ornés de colonnes et pilastres de l'ordre ionique
-     portant des arcades et voûtes toutes ornées d'architectures et sculptures de stuc faisant des
-     compartiments, comme celles suivant les rampes, où l'on voit des petits tableaux peints à
-     fresque, le tout de bonne manière . L'on entre dans un vestibule ou salon qui précède la
-     bibliothèque, orné d'architectures de stuc. Ce salon est rempli de statues, bustes antiques
-     assez bien, tout de marbre. L'on nous dit que l'on avait apporté tout cela de <placeName
-      ref="#Grece">Grèce</placeName> . La bibliothèque biblique n'est pas grande. Elle est remplie
-     d'armoires des deux côtés, qui enferment plusieurs manuscrits. Cette pièce est voûtée et
-     l'entrée surbaissée avec une corniche régnant au bas. Cette voûte est remplie de compartiments
-     de stuc enfermant des tableaux de tous les fameux maîtres qui, à l'envie de l'un [et] l'autre,
-     en firent en ce temps pour remporter un prix d'estime pour celui qui ferait le mieux. L'on nous
-     dit que ceux de <persName ref="#PaoloVeronese">Paul Véronèse</persName> avaient gagné cet avantage. L'on en voit trois de lui, du
-      <persName ref="#Titien">Titien</persName>, Palme, <persName ref="#JacopoTintoretto"
+      Neuves</objectName>, ayant trois étages de haut avec des galeries au rez-de-chaussée, qui se
+     terminent par un bout proche l'<objectName ref="#SanGeminianoVenise">église de
+      Saint-Geminiano</objectName> et par l'autre au <objectName ref="#TourHorlogeVenise">portique
+      où est l'horloge</objectName> proche et à côté de l'<objectName
+      ref="#BasiliqueSaintMarcVenise">église Saint-Marc</objectName>. Ce bâtiment est d'une manière
+     gothique et n'a rien de beau que sa grandeur et matière, qui est de marbre en les façades du
+     côté de la place seulement. La <objectName ref="#CampanileSaintMarcVenise">tour de
+      Saint-Marc</objectName> est dans cette <objectName ref="#PlaceSaintMarcVenise">grande
+      place</objectName>, d'alignement de la façade du bâtiment qui regarde le <objectName
+      ref="#PalaisDogesVenise">vieil palais</objectName>. Elle est d'une forme carrée, ayant un
+     grand escalier qui monte d'une pente douce en haut. Cette tour carrée se termine par une
+     pyramide en forme de clocher où il y a un ange de bronze qui en fait l'amortissement , cet
+     édifice n'ayant de remarquable que sa hauteur qui est fort grande. Il y [a] un petit bâtiment
+     adossé contre la face de cette tour du côté qui regarde l'entrée principale du vieil palais .
+     Cet endroit sert à mettre les Procurateurs lorsque tout le Sénat est ensemble au vieil palais,
+     pour empêcher les désordres et les insultes que l'on pourrait faire à cette république quand
+     elle est ensemble. Ce petit édifice est orné d'un portail de marbre enrichi de colonnes
+     couplées deux à deux, avec des arcades entre deux. Celle du milieu sert d'entrée et les deux
+     autres de croisée. Il y a des bas-reliefs en attique qui sont assez beau. Au-devant de cette
+     loge, il y a une terrasse de 8 à 9 pieds de large, faisant [toute] la longueur. Cette terrasse
+     [est] ornée d'une balustrade de marbre. Cet ouvrage est du dessin de <persName
+      ref="#JacopoSansovino">Sansovino</persName>. </p>
+    <p>À la tête de la <objectName ref="#PlaceSaintMarcVenise">place Saint-Marc</objectName>, l'on
+     voit <objectName ref="#ColonnesSaintTheodoreMarcVenise">deux colonnes</objectName> de granite
+     séparant la place en trois. Ces colonnes ont des bases portées sur des marches qui règnent
+     autour et ces colonnes finissent par des mauvais chapiteaux au-dessus desquels est une corniche
+     portant sur l'un un <persName ref="#SaintGeorges">saint George</persName> et sur l'autre un
+     lion de <persName ref="#SaintMarc">saint Marc</persName>, le tout n'ayant rien de beau. L'on
+     voit aussi trois mâts en face du portail de Saint-Marc, lesquels servent à mettre les trois
+     étendards de la République, des trois royaumes qu'ils ont possédés. Ces mâts sont portés sur
+     des affuts de bronze en forme de balustre, remplis de bas-reliefs et ornements régnant autour .
+     La <objectName ref="#BibliothequeMarcianaVenise">Bibliothèque</objectName> est au premier étage
+     en face du <objectName ref="#PalaisDogesVenise">vieil palais</objectName>, comme j'ai ci-devant
+     dit . L'on y entre par une arcade sous la galerie de ce côté. L'escalier est à gauche en
+     entrant, qui est décoré richement, les marches étant d'une belle largeur et peu hautes. Les
+     paliers sont ornés de colonnes et pilastres de l'ordre ionique portant des arcades et voûtes
+     toutes ornées d'architectures et sculptures de stuc faisant des compartiments, comme celles
+     suivant les rampes, où l'on voit des petits tableaux peints à fresque, le tout de bonne manière
+     . L'on entre dans un vestibule ou salon qui précède la bibliothèque, orné d'architectures de
+     stuc. Ce salon est rempli de statues, bustes antiques assez bien, tout de marbre. L'on nous dit
+     que l'on avait apporté tout cela de <placeName ref="#Grece">Grèce</placeName> . La bibliothèque
+     biblique n'est pas grande. Elle est remplie d'armoires des deux côtés, qui enferment plusieurs
+     manuscrits. Cette pièce est voûtée et l'entrée surbaissée avec une corniche régnant au bas.
+     Cette voûte est remplie de compartiments de stuc enfermant des tableaux de tous les fameux
+     maîtres qui, à l'envie de l'un [et] l'autre, en firent en ce temps pour remporter un prix
+     d'estime pour celui qui ferait le mieux. L'on nous dit que ceux de <persName
+      ref="#PaoloVeronese">Paul Véronèse</persName> avaient gagné cet avantage. L'on en voit trois
+     de lui, du <persName ref="#Titien">Titien</persName>, Palme, <persName ref="#JacopoTintoretto"
       >Tintoret</persName>, <persName ref="#Guide">Guido Reni</persName> et <persName
-      ref="#JacopoBassano">Bassan</persName>, tous d'une forme ronde comme formant des médailles .</p><p>
-     Tenant à la <objectName ref="#BibliothequeMarcianaVenise">Bibliothèque</objectName>, nous entrâmes à la <objectName ref="#ZeccaVenise">Monnaie</objectName> par une pareille arcade qui vous conduit
-     sous un porche . À droite est une cour formant un carré long décoré d'arcades autour, qui sont
-     autant de boutiques où l'on fabrique la monnaie, que nous vîmes faire. À gauche du porche est
-     un grand escalier qui monte à deux ou trois étages. Le premier est une galerie sur la cour
-     régnant tout autour, décorée d'arcades régnant tout autour. Cette galerie sert à dégager toutes
-     décorées comme j'ai dit d'arcades, entre lesquelles il y [a] des pilastres tant au
-     rez-de-chaussée qu'au premier étage au-dessus des croisées, et les façades sont construites de
-     pierre proprement travaillées. Du côté regardant la mer sont plusieurs grandes salles qui
-     servent aux assemblées pour délibérer sur la monnaie.</p><p> L'<objectName ref="#SanGeminianoVenise">église de Saint-Geminiano</objectName>, au fond de
-     la grande place, sépare les <objectName ref="#ProcuratiesVenise">Vieilles Procuraties des Nouvelles</objectName>, faisant environ le milieu.
-     Cette église est fort petite et régulière, en ayant levé le plan et profil . Le portail est de
-     marbre orné d'architectures de colonnes couplées portant sur des piédestaux. Devant un des
-     côtés de l'<objectName ref="#BasiliqueSaintMarcVenise">église de Saint-Marc</objectName>, l'on voit une petite chapelle appelée <objectName ref="#SanBassoVenise">Saint-Basso</objectName>. Il y a
-     quelques tableaux de bonne manière des maîtres du temps . En face de la <objectName ref="#PlaceSaintMarcVenise">place Saint-Marc</objectName>, l'on
-     voit deux îles laissant une ouverture de canal entre deux. À droite est celle où est le <objectName ref="#MonastereSanGiorgioMaggioreVenise">couvent
-     de Saint-[Georges] Maggiore</objectName>, où est une fort belle <objectName ref="#BasiliqueSanGiorgioMaggioreVenise">église</objectName>
-      du dessin de <persName ref="#AndreaPalladio">Palladio</persName>, avec un cloître. L'<objectName ref="#BasiliqueSanGiorgioMaggioreVenise">église</objectName> est
-     grande et décorée d'architecture de colonnes et pilastres, en ayant [levé] le plan et profil .
-     Le chœur des religieux est derrière le maître[-autel], séparé par des colonnes couplées
-     au-dessus duquel [sont] les orgues. Ce maître-autel est simple mais de bonne manière. Au-dessus
-     de l'autel sont quatre figures de bronze représentant les Évangélistes qui portent une boule
-     représentant le monde sur lequel est le Sauveur, le tout de même métal . La sacristie est à
-     gauche au fond de la croisée . Nous y vîmes plusieurs beaux ornements d'église enrichis de
-     perles, quelques tableaux assez bons. Nous entrâmes dans le <objectName ref="#MonastereSanGiorgioMaggioreVenise">couvent</objectName>, qui est fort régulier, y
-     ayant deux cloîtres, l'un parfaitement beau, du dessin de <persName ref="#AndreaPalladio"
-      >Palladio</persName>, orné de petites colonnes couplées portant des arcades qui soutiennent
-     les façades . Le grand escalier se trouve dans le milieu d'une des faces. L'on y monte en deux
-     rampes, l'une à droite et l'autre à gauche, allant sur le corridor qui conduit aux dortoirs .
-     La bibliothèque se trouve de plain-pied dans le bâtiment séparant les deux cloîtres. Cette
-     bibliothèque est assez petite, n'ayant au plus que 20 toises de long, toute revêtue de
-     menuiseries qui font des armoires très propres . L'on y voit quantité de livres manuscrits […]
-     qu'un des pères de ce couvent fait à la main [et] qui sont d'une grande correction. Le dortoir
-     est au bout des deux cloîtres . Il est double. Le corridor a 17 à 18 pieds de large, des
-     cellules à droite et à gauche qui ont 12 [à] 15 pieds et toutes voûtées et ornées d'une
-     corniche au bas du cintre . L'on voit aussi au rez-de-chaussée un beau réfectoire long et
-     beaucoup large et haut, au fond duquel il y a un grand tableau de la main de <persName ref="#PaoloVeronese">Paul Véronèse</persName>
-      représentant <objectName ref="#VeroneseCana">les Noces de Cana</objectName>. Ce tableau est un des plus
-     beaux ouvrages que cet homme ait faits. Il est bien conservé. L'on voit aussi d'autres tableaux
-     dans l'église, qui sont des <persName ref="#JacopoBassano">Bassan</persName>. Je passais de là
-     à l'autre île vis-à-vis que l'on nomme la Giudecca, qui est longue et étroite. À la tête
-     regardant Saint-Georges est la <objectName ref="#DoganaDaMarVenise">douane</objectName>, où l'on voit un portail formant la pointe de [l']île,
-     orné d'architecture d'un ordre toscan rustique avec des colonnes en forme de tambours .
-     Au-dessus de l'entablement est un piédestal. Au-dessus dudit bâtiment est un <objectName ref="#FalconiStatuaFortuna">amortissement de
-     plusieurs figures en forme d'esclaves qui portent une boule</objectName>. Cela m'a paru de plomb doré par
-      [le] dessus . Plus loin est l'<objectName ref="#SaluteVenise">église de la Madone de la Salute</objectName>, bâtie par la République depuis
-     ce siècle en considération d'un vœu causé par la peste qui était à <placeName ref="#Venise"
-      >Venise</placeName> en ce temps. Cette église est grande et belle (levé le plan pour
-     mémoire), y ayant deux coupoles, l'une grande qui est octogone par dedans et ronde
-     extérieurement . Tout est construit de pierre dure et décoré d'architecture. [Au] dedans du
-     dôme, il y a des colonnes dans chacun pilier des angles, portées sur des piédestaux de 9 pieds
-     de haut. Ledit dôme est circonscrit de bas-côtés où il y a des chapelles renfoncées vis-à-vis
-     chaque arcade qui sont dans les pans. Au-dessus de l'entablement est une balustrade qui est sur
-     l'extrémité de la saillie. Au-dessus est un ordre d'architecture de pilastres au-devant duquel
-     sont des figures. Dans le sanctuaire, qui est large et [de] peu de profondeur, ayant deux
-     portions de cercle, un à chacun côté, qui donne lieu à des bancs pour les prêtres et autres. Le
-     maître-autel se trouve sous l'arcade entre ledit sanctuaire et le chœur des religieux qui est
-     derrière. Cet autel est tout de marbre, orné de double piédestaux qui portent plusieurs figures
-     qui ne sont nullement bien correctes . À côté du chœur des religieux sont les sacristies, l'une
-     à droite qui n'est pas grande, celle à gauche [plus] grande, où il y [a] plusieurs bons
-     tableaux. […]</p><p>Plus loin dans cette île sont <objectName ref="#RedentoreVenise">les Capucins ou Rédempteur</objectName>. Cette église du dessin
-     de <persName ref="#AndreaPalladio">Palladio</persName> est de ces plus [belles ?] choses. La
-     nef est longue, ayant des chapelles de chacun côté. Au bout est le sanctuaire sous la coupole,
-     avec deux renfoncements en demi-lune en chacun côté. Le chœur des religieux est derrière le
-     chœur. L'on voit un tableau du <persName ref="#Titien">Titien</persName> et un du <persName ref="#TommasoRues">Zuer</persName>. Dans
+      ref="#JacopoBassano">Bassan</persName>, tous d'une forme ronde comme formant des médailles
+     .</p>
+    <p> Tenant à la <objectName ref="#BibliothequeMarcianaVenise">Bibliothèque</objectName>, nous
+     entrâmes à la <objectName ref="#ZeccaVenise">Monnaie</objectName> par une pareille arcade qui
+     vous conduit sous un porche . À droite est une cour formant un carré long décoré d'arcades
+     autour, qui sont autant de boutiques où l'on fabrique la monnaie, que nous vîmes faire. À
+     gauche du porche est un grand escalier qui monte à deux ou trois étages. Le premier est une
+     galerie sur la cour régnant tout autour, décorée d'arcades régnant tout autour. Cette galerie
+     sert à dégager toutes décorées comme j'ai dit d'arcades, entre lesquelles il y [a] des
+     pilastres tant au rez-de-chaussée qu'au premier étage au-dessus des croisées, et les façades
+     sont construites de pierre proprement travaillées. Du côté regardant la mer sont plusieurs
+     grandes salles qui servent aux assemblées pour délibérer sur la monnaie.</p>
+    <p> L'<objectName ref="#SanGeminianoVenise">église de Saint-Geminiano</objectName>, au fond de
+     la grande place, sépare les <objectName ref="#ProcuratiesVenise">Vieilles Procuraties des
+      Nouvelles</objectName>, faisant environ le milieu. Cette église est fort petite et régulière,
+     en ayant levé le plan et profil . Le portail est de marbre orné d'architectures de colonnes
+     couplées portant sur des piédestaux. Devant un des côtés de l'<objectName
+      ref="#BasiliqueSaintMarcVenise">église de Saint-Marc</objectName>, l'on voit une petite
+     chapelle appelée <objectName ref="#SanBassoVenise">Saint-Basso</objectName>. Il y a quelques
+     tableaux de bonne manière des maîtres du temps . En face de la <objectName
+      ref="#PlaceSaintMarcVenise">place Saint-Marc</objectName>, l'on voit deux îles laissant une
+     ouverture de canal entre deux. À droite est celle où est le <objectName
+      ref="#MonastereSanGiorgioMaggioreVenise">couvent de Saint-[Georges] Maggiore</objectName>, où
+     est une fort belle <objectName ref="#BasiliqueSanGiorgioMaggioreVenise">église</objectName> du
+     dessin de <persName ref="#AndreaPalladio">Palladio</persName>, avec un cloître. L'<objectName
+      ref="#BasiliqueSanGiorgioMaggioreVenise">église</objectName> est grande et décorée
+     d'architecture de colonnes et pilastres, en ayant [levé] le plan et profil . Le chœur des
+     religieux est derrière le maître[-autel], séparé par des colonnes couplées au-dessus duquel
+     [sont] les orgues. Ce maître-autel est simple mais de bonne manière. Au-dessus de l'autel sont
+     quatre figures de bronze représentant les Évangélistes qui portent une boule représentant le
+     monde sur lequel est le Sauveur, le tout de même métal . La sacristie est à gauche au fond de
+     la croisée . Nous y vîmes plusieurs beaux ornements d'église enrichis de perles, quelques
+     tableaux assez bons. Nous entrâmes dans le <objectName ref="#MonastereSanGiorgioMaggioreVenise"
+      >couvent</objectName>, qui est fort régulier, y ayant deux cloîtres, l'un parfaitement beau,
+     du dessin de <persName ref="#AndreaPalladio">Palladio</persName>, orné de petites colonnes
+     couplées portant des arcades qui soutiennent les façades . Le grand escalier se trouve dans le
+     milieu d'une des faces. L'on y monte en deux rampes, l'une à droite et l'autre à gauche, allant
+     sur le corridor qui conduit aux dortoirs . La bibliothèque se trouve de plain-pied dans le
+     bâtiment séparant les deux cloîtres. Cette bibliothèque est assez petite, n'ayant au plus que
+     20 toises de long, toute revêtue de menuiseries qui font des armoires très propres . L'on y
+     voit quantité de livres manuscrits […] qu'un des pères de ce couvent fait à la main [et] qui
+     sont d'une grande correction. Le dortoir est au bout des deux cloîtres . Il est double. Le
+     corridor a 17 à 18 pieds de large, des cellules à droite et à gauche qui ont 12 [à] 15 pieds et
+     toutes voûtées et ornées d'une corniche au bas du cintre . L'on voit aussi au rez-de-chaussée
+     un beau réfectoire long et beaucoup large et haut, au fond duquel il y a un grand tableau de la
+     main de <persName ref="#PaoloVeronese">Paul Véronèse</persName> représentant <objectName
+      ref="#VeroneseCana">les Noces de Cana</objectName>. Ce tableau est un des plus beaux ouvrages
+     que cet homme ait faits. Il est bien conservé. L'on voit aussi d'autres tableaux dans l'église,
+     qui sont des <persName ref="#JacopoBassano">Bassan</persName>. Je passais de là à l'autre île
+     vis-à-vis que l'on nomme la Giudecca, qui est longue et étroite. À la tête regardant
+     Saint-Georges est la <objectName ref="#DoganaDaMarVenise">douane</objectName>, où l'on voit un
+     portail formant la pointe de [l']île, orné d'architecture d'un ordre toscan rustique avec des
+     colonnes en forme de tambours . Au-dessus de l'entablement est un piédestal. Au-dessus dudit
+     bâtiment est un <objectName ref="#FalconiStatuaFortuna">amortissement de plusieurs figures en
+      forme d'esclaves qui portent une boule</objectName>. Cela m'a paru de plomb doré par [le]
+     dessus . Plus loin est l'<objectName ref="#SaluteVenise">église de la Madone de la
+      Salute</objectName>, bâtie par la République depuis ce siècle en considération d'un vœu causé
+     par la peste qui était à <placeName ref="#Venise">Venise</placeName> en ce temps. Cette église
+     est grande et belle (levé le plan pour mémoire), y ayant deux coupoles, l'une grande qui est
+     octogone par dedans et ronde extérieurement . Tout est construit de pierre dure et décoré
+     d'architecture. [Au] dedans du dôme, il y a des colonnes dans chacun pilier des angles, portées
+     sur des piédestaux de 9 pieds de haut. Ledit dôme est circonscrit de bas-côtés où il y a des
+     chapelles renfoncées vis-à-vis chaque arcade qui sont dans les pans. Au-dessus de l'entablement
+     est une balustrade qui est sur l'extrémité de la saillie. Au-dessus est un ordre d'architecture
+     de pilastres au-devant duquel sont des figures. Dans le sanctuaire, qui est large et [de] peu
+     de profondeur, ayant deux portions de cercle, un à chacun côté, qui donne lieu à des bancs pour
+     les prêtres et autres. Le maître-autel se trouve sous l'arcade entre ledit sanctuaire et le
+     chœur des religieux qui est derrière. Cet autel est tout de marbre, orné de double piédestaux
+     qui portent plusieurs figures qui ne sont nullement bien correctes . À côté du chœur des
+     religieux sont les sacristies, l'une à droite qui n'est pas grande, celle à gauche [plus]
+     grande, où il y [a] plusieurs bons tableaux. […]</p>
+    <p>Plus loin dans cette île sont <objectName ref="#RedentoreVenise">les Capucins ou
+      Rédempteur</objectName>. Cette église du dessin de <persName ref="#AndreaPalladio"
+      >Palladio</persName> est de ces plus [belles ?] choses. La nef est longue, ayant des chapelles
+     de chacun côté. Au bout est le sanctuaire sous la coupole, avec deux renfoncements en demi-lune
+     en chacun côté. Le chœur des religieux est derrière le chœur. L'on voit un tableau du <persName
+      ref="#Titien">Titien</persName> et un du <persName ref="#TommasoRues">Zuer</persName>. Dans
      cette île, plusieurs petites églises où il n'y a rien de recommandable. </p>
-    <p>A <objectName ref="#SanSalvadorVenise">Saint-Salvator</objectName>.
-     Cette église est grande et belle. L'on me dit que c'était du dessin de <persName
-      ref="#AndreaPalladio">Palladio</persName>, pour [moi] je crois que c'est de la manière de
-      <persName ref="#SebastianoSerlio">Serlio</persName>, mais il n'importe. Il y a trois coupoles
-     et des chapelles de chacun côté. Les coupoles font trois croisées au fond desquelles il y a de
+    <p>A <objectName ref="#SanSalvadorVenise">Saint-Salvator</objectName>. Cette église est grande
+     et belle. L'on me dit que c'était du dessin de <persName ref="#AndreaPalladio"
+      >Palladio</persName>, pour [moi] je crois que c'est de la manière de <persName
+      ref="#SebastianoSerlio">Serlio</persName>, mais il n'importe. Il y a trois coupoles et des
+     chapelles de chacun côté. Les coupoles font trois croisées au fond desquelles il y a de
      magnifiques tombeaux de marbre ornés de colonnes, statues et d'autres ornement. L'on voit
-     plusieurs tableaux, celui du <objectName ref="#TitienTransfiguration">maître-autel du <persName ref="#Titien">Titien</persName></objectName>, un
-     <objectName ref="#PalmaJeuneSanSalvador">autre du Palme</objectName>, plusieurs de Francesco Vecchio, d'autres de Vicentino et plusieurs autres assez
-     bien. Le portail de cette église est fait depuis l'église et par une autre main, aussi n'est-il
-     pas si bien . A <objectName ref="#SanPietroCastelloVenise">Saint-Pierre in Castelo</objectName> ou l'église patriarcale : elle est grande, ayant une
+     plusieurs tableaux, celui du <objectName ref="#TitienTransfiguration">maître-autel du <persName
+       ref="#Titien">Titien</persName></objectName>, un <objectName ref="#PalmaJeuneSanSalvador"
+      >autre du Palme</objectName>, plusieurs de Francesco Vecchio, d'autres de Vicentino et
+     plusieurs autres assez bien. Le portail de cette église est fait depuis l'église et par une
+     autre main, aussi n'est-il pas si bien . A <objectName ref="#SanPietroCastelloVenise"
+      >Saint-Pierre in Castelo</objectName> ou l'église patriarcale : elle est grande, ayant une
      coupole avec des bas-côtés, n'étant pas de bonne manière . Il y a une chapelle à gauche toute
      revêtue de marbre avec des tombeaux et autels où il n'y a rien à estimer que la matière . L'on
-     voit un <objectName ref="#VeroneseEvangelistesPierrePaul">tableau de Paul Véronèse</objectName> et plusieurs autres qui ne sont [pas] trop bien. […] <objectName ref="#BasiliqueSanGiovanniPaoloVenise">À
-      l'église de Saint Jean et Paul</objectName>, proche l'<objectName ref="#ScuolaGrandeMarcoVenise">école
-     Saint-Marc</objectName>, […] le dortoir du couvent est beau et les cellules grandes. Au rez-de-chaussée,
-     chaque religieux a un vestibule [et] au-dessus sa chambre. L'on y monte par un escalier. Dans
-     un petit pavillon sur le jardin, de l'autre côté, par symétrie, sont des lieux par bas pour
-     mettre la provision de bois. Au-dessus, un cabinet de plain-pied à la chambre. Par la salle,
-     l'on entre au jardin de plain-pied, au bout duquel il y a une grande salle qui sert
-     ordinairement d'orangerie ou d'autre sorte. Sur chaque porte il y a un buste des saints de leur
-     ordre, cardinaux ou pape. Ce couvent est extrêmement grand et assez beau . […] À la <objectName ref="#EgliseCaritaVenise">Carità</objectName>, un
-     tableau de Paul dans la sacristie. Dans l'église plusieurs autres de différents maîtres. Le
-     cloître est commencé du dessin de <persName ref="#AndreaPalladio">Palladio</persName>, lequel
-     est dans son livre . […] <objectName ref="#PontRialtoVenise">Le pont Rialto</objectName>, que l'on dit être de <persName ref="#MichelAnge"
+     voit un <objectName ref="#VeroneseEvangelistesPierrePaul">tableau de Paul Véronèse</objectName>
+     et plusieurs autres qui ne sont [pas] trop bien. […] <objectName
+      ref="#BasiliqueSanGiovanniPaoloVenise">À l'église de Saint Jean et Paul</objectName>, proche
+      l'<objectName ref="#ScuolaGrandeMarcoVenise">école Saint-Marc</objectName>, […] le dortoir du
+     couvent est beau et les cellules grandes. Au rez-de-chaussée, chaque religieux a un vestibule
+     [et] au-dessus sa chambre. L'on y monte par un escalier. Dans un petit pavillon sur le jardin,
+     de l'autre côté, par symétrie, sont des lieux par bas pour mettre la provision de bois.
+     Au-dessus, un cabinet de plain-pied à la chambre. Par la salle, l'on entre au jardin de
+     plain-pied, au bout duquel il y a une grande salle qui sert ordinairement d'orangerie ou
+     d'autre sorte. Sur chaque porte il y a un buste des saints de leur ordre, cardinaux ou pape. Ce
+     couvent est extrêmement grand et assez beau . […] À la <objectName ref="#EgliseCaritaVenise"
+      >Carità</objectName>, un tableau de Paul dans la sacristie. Dans l'église plusieurs autres de
+     différents maîtres. Le cloître est commencé du dessin de <persName ref="#AndreaPalladio"
+      >Palladio</persName>, lequel est dans son livre . […] <objectName ref="#PontRialtoVenise">Le
+      pont Rialto</objectName>, que l'on dit être de <persName ref="#MichelAnge"
       >Michel-Ange</persName>. Ce pont traverse le Grand Canal d'une seule arche ayant 16 toises
      d'ouverture. L'on y monte et passe par trois rues, une au milieu et les deux autres aux
      extrémités, ayant deux rangées de bouches qui font face sur deux rues. Sur le haut, il y a une
      grande arcade pour faire la communication. Tout cet ouvrage est d'assez bonne manière, en ayant
-     levé le plan pour mémoire . J'allais voir l'<objectName ref="#ArsenalVenise">arsenal</objectName> qui est au bout de la ville du côté du
-     levant, étant une des plus [curieuses] choses qui se trouve à <placeName ref="#Venise"
-      >Venise</placeName>. L'on construit plusieurs galères qui sont de même manière que celles de
-      <placeName ref="#France">France</placeName>. L'on nous fit voir des galéasses qui me parurent
-     extraordinaires […] . » </p>
+     levé le plan pour mémoire . J'allais voir l'<objectName ref="#ArsenalVenise"
+      >arsenal</objectName> qui est au bout de la ville du côté du levant, étant une des plus
+     [curieuses] choses qui se trouve à <placeName ref="#Venise">Venise</placeName>. L'on construit
+     plusieurs galères qui sont de même manière que celles de <placeName ref="#France"
+      >France</placeName>. L'on nous fit voir des galéasses qui me parurent extraordinaires […] . »
+    </p>
    </div1>
    <div1 n="2" type="chapitre" xml:id="C2">
     <head> Relation du séjour de Padoue (14-16 janvier <date when="1690">1690</date>) </head>

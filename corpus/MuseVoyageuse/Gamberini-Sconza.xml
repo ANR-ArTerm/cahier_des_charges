@@ -6,15 +6,14 @@
          <titleStmt>
             <title xml:lang="ita">Itinerario di Monsignor reverendissimo et illustrissimo il
                cardinale di Aragona</title>
-          <respStmt>
+            <respStmt>
                <name>Diletta Gamberini</name>
                <resp>Edition</resp>
-            </respStmt> <publicationStmt>
-             <respStmt>
+            </respStmt>
+            <respStmt>
                <name>Anna Sconza</name>
                <resp>Edition</resp>
-            </respStmt> <publicationStmt>
-     
+            </respStmt>
             <respStmt>
                <name>Emma Bondoerffer</name>
                <resp>Structuration, Balisage, Indexation</resp>
@@ -315,28 +314,27 @@
                   Spiritu</objectName>, ne così drecto, che ja fa molte volte, credo per resistere a
                la violentia de l’acqua […] et per la mesure feci pigliare me presente è lungo canne
                CCCCLXVI; ben vero che da la porta de la cinta donde se intra in dicto ponte infino
-               dove dura la jurisdictione de la Ecclesia non tira XLta canne ». 
-               
-               <objectName
+               dove dura la jurisdictione de la Ecclesia non tira XLta canne ». <objectName
                   ref="#PalaisDesPapesAvignon">Palais des papes</objectName> El palazzo grande, dove
                habitò tanti anni la sedia apostolica, è un mirabile edificio, tucto de pietre
                grossissime et in volte, con stantie infinite, et in fortezza, che già tiene circuito
-               sei <objectName>gran torre</objectName>, et ce ni è tale come quella di
-               <persName ref="#Borgia">Borges</persName> nel <objectName ref="#PalaisDuVatican">palazzo di San
-                     Pietro</objectName> di <placeName ref="#Rome">Roma</placeName>, ultra alcune
+               sei <objectName>gran torre</objectName>, et ce ni è tale come quella di <persName
+                  ref="#Borgia">Borges</persName> nel <objectName ref="#PalaisDuVatican">palazzo di
+                  San Pietro</objectName> di <placeName ref="#Rome">Roma</placeName>, ultra alcune
                altre piccole vi son per dentro. Decto palazzo va in grandissima altura, con tanti
                caragoli o lumache, scale tucte de pietre, che pare un laberintho; et benché per non
-               essere stato mai universalmente habitato do pi retorno la sedia
-               apostolica in <placeName ref="#Rome">Roma</placeName>, è in molta ruina, pur vi
-               sono anchora belle <objectName>sale, parte in essere parte ruinate. Dove se facea il
+               essere stato mai universalmente habitato do pi retorno la sedia apostolica in
+                  <placeName ref="#Rome">Roma</placeName>, è in molta ruina, pur vi sono anchora
+               belle <objectName>sale, parte in essere parte ruinate. Dove se facea il
                   conclavo</objectName>, che è molto grande et lunga, et <objectName> quella del
                   consistorio</objectName> sono integre. La ruinata è la magiore de tucte, ne so, ad
                che servesse, si pur non fusse stato deputata per le audentie publice. Vi è anche una
-               <objectName>cappella</objectName> più grande et più aerosa di <objectName ref="#ChapelleSixtineVatican">quella
-                  di <persName ref="#SixteIV">Sixto</persName> nel <objectName ref="#PalaisDuVatican">palazzo</objectName></objectName> di
-               <placeName ref="#Rome">Roma</placeName>, quale ha di sotto una sala dove si tenea la Rota,
-               assai bella ; et sotto terra tucto decto palazzo è vacuo et accomodatissimo de
-               cantine et altri membri sotterranei. </p>
+                  <objectName>cappella</objectName> più grande et più aerosa di <objectName
+                  ref="#ChapelleSixtineVatican">quella di <persName ref="#SixteIV">Sixto</persName>
+                  nel <objectName ref="#PalaisDuVatican">palazzo</objectName></objectName> di
+                  <placeName ref="#Rome">Roma</placeName>, quale ha di sotto una sala dove si tenea
+               la Rota, assai bella ; et sotto terra tucto decto palazzo è vacuo et accomodatissimo
+               de cantine et altri membri sotterranei. </p>
 
 
          </div1>

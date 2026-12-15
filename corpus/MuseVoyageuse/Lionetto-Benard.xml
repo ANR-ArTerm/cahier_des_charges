@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../../corpus/tei_arterm.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="fra">SPLENDEURS DES POUILLES : LA BASILIQUE SAINT-NICOLAS DE BARI ET LE SANCTUAIRE DU MONT GARGAN — Le voyage de Hierusalem et autres lieux de la Terre ste, faict par le Sr Bénard,... ; ensemble son Retour par l'Italie, Suisse, Allemagne, Holande et Flandre, en la tres fleurissante et peuplée ville de Paris...</title>
+                <author>Nicolas Bénard</author>
+                <respStmt>
+                    <name>Adeline Lionetto</name>
+                    <resp>Edition, Transcription</resp>
+                </respStmt>
+                <respStmt>
+                    <name>Béatrice Pascale</name>
+                    <resp>Structuration, Balisage, Indexation</resp>
+                </respStmt>
+            </titleStmt>
+            <editionStmt>
+                <edition>Edition numérique réalisée dans le cadre du projet ANR ArTerm.</edition>
+            </editionStmt>
+            <publicationStmt>
+                <publisher>ArTerm</publisher>
+                <date when="2026">2026</date>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl source="https://doi.org/10.4000/16qfg">
+                    <author>Le chevalier [Nicolas] Bénard</author>
+                    <title xml:lang="fra">Le voyage de Hierusalem et autres lieux de la Terre ste, faict par le Sr Bénard,... ; ensemble son Retour par l'Italie, Suisse, Allemagne, Holande et Flandre, en la tres fleurissante et peuplée ville de Paris...</title>
+                    <editor>
+                        <persName>Adeline Lionetto</persName>
+                    </editor>
+                    <publisher>D. Moreau</publisher>
+                    <pubPlace>Paris</pubPlace>
+                    <date when="1621">1621</date>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <xi:include href="../../corpus/IndexPersonnes.xml" xpointer="element(/1/1)"/>
+            <xi:include href="../../corpus/IndexLieux.xml" xpointer="element(/1/1)"/>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <front>
+            <titlePage type="titre">
+                <docTitle>
+                    <titlePart type="main">Le voyage de Hierusalem et autres lieux de la Terre ste, faict par le Sr Bénard,... ; ensemble son Retour par l'Italie, Suisse, Allemagne, Holande et Flandre, en la tres fleurissante et peuplée ville de Paris...</titlePart>
+                </docTitle>
+                <byline>
+                    <docAuthor ref="#NicolasBenard">Le chevalier [Nicolas] Bénard</docAuthor>
+                </byline>
+                <docImprint>
+                    <pubPlace>Paris</pubPlace>
+                    <publisher>D. Moreau</publisher>
+                </docImprint>
+                <docDate when="1621">1621</docDate>
+            </titlePage>
+        </front>        
+        <body>
+            <p>
+                <persName ref="#TorquatoTasso">Le</persName> chevalier [Nicolas] Bénard (<date when="1596">1596</date>- ?), <persName ref="#TorquatoTasso">Le</persName> Voyage de Hierusalem […] Ensemble son retour par l’<placeName ref="#Italie">Italie</placeName>, <placeName ref="#Paris">Paris</placeName>, D. Moreau, <date when="1621">1621</date>.
+            </p>
+            <p>
+                [Bari, avril <date when="1617">1617</date>]
+                
+                <persName ref="#TorquatoTasso">Le</persName> vingtième jour du dit mois d’Avril, nous partîmes du matin de <placeName ref="#Naples">Naples</placeName> pour faire notre pèlerinage à Saint-Nicolas de Bari […].
+                
+                <persName ref="#TorquatoTasso">Le</persName> vingt sixième, par un beau pays rempli d’oliviers, amandiers et autres arbres, vînmes à Medongna puis l’après-midi à la ville de Bari qui est distante de <placeName ref="#Naples">Naples</placeName> de sept journées. Nous allâmes aussitôt droit à la grande église où, ayant fait nos prières et dévotions, nous allâmes après chercher logis pour nous reposer et disposer pour l’accomplissement de notre pèlerinage.
+                
+                <persName ref="#TorquatoTasso">Le</persName> vingt-septième jour du dit mois, nous allâmes du matin en la dite Église où le dit sieur Resteau célébra la sainte messe sur l’autel, qui est dessus le tombeau et sépulture du bienheureux saint Nicolas. Et moi, ayant auparavant été par lui ouï en confession, n’y ayant point d’autre prêtre français, il m’administra le saint sacrement de l’eucharistie que je reçus avec toute humilité et dévotion, rendant grâce à <persName ref="#Dieu">Dieu</persName> de ce que nous avions heureusement accompli notre pèlerinage, en priant le benoit saint Nicolas être intercesseur pour nous. Après toutes nos prières, dévotions et oblations faites devant le sépulcre du bienheureux saint, nous eûmes cette joie spirituelle de voir ses ossements et l’huile sacrée qui en sort et distille, et plusieurs autres saintes reliques, entre lesquelles est un bras incarné de <persName ref="#SaintJacquesMajeur">saint Jacques</persName> le mineur, et un gros os de saint Laurent encore tout noir de la brûlure, et le vrai portrait de saint Nicolas, lesquelles nous furent montrées par le sacristain prêtre chanoine de la dite Église. La grotte où est le tombeau est fort belle et bien ornée, le sépulcre est tout de marbre blanc sous l’autel, lequel est enrichi de plaques ou lames d’argent. Toute la grande Église est fort riche et magnifique y ayant plusieurs beaux tableaux, riches ornements et parements. <persName ref="#TorquatoTasso">Le</persName> dit sacristain nous fit présent à chacun de quatre fort petites fioles pleines de cette huile sacrée, dont nous le remerciâmes bien humblement et de sa peine, et retournâmes en notre hôtellerie.
+                
+                Et pour ne rien omettre de ce qui est digne de remarque de la ville en ce que j’en ai vu et appris en si peu de séjour : Bari est une ancienne ville et fort riche, bien peuplée où il y a un archevêché comme ceux de tout le pays et le Duché de Bari étant sur les dernières limites de la Pouille. <persName ref="#TorquatoTasso">Le</persName> port où abordent les vaisseaux n’est pas beaucoup grand, aussi a-t-il été fait avec merveilleuse dépense et artifice. En cette ville qui est située sur un rocher, mal accessible, il y a une forte citadelle pour la défense de la ville contre les Turcs, en laquelle il y a une garnison Espagnole. Jadis les Rois de <placeName ref="#Naples">Naples</placeName> étaient couronnés en l’église cathédrale qui est fondée en l’honneur de saint Nicolas. Quant au surplus de la ville elle se montre assez grande et fort marchande, bien fermée de murailles, et est de moyenne étendue, assez recommandée pour son antiquité, et principalement pour la révérence du saint leur patron, pour visiter l’église de saint Nicolas. À cause des miracles qui y sont journellement, les pèlerins y abordent de toutes parts d’<placeName ref="#Italie">Italie</placeName>, et d’autres royaumes Chrétiens, ce qui apporte beaucoup de commodité à la dite ville.
+            </p>
+            <p>
+                [Mont Gargan, avril <date when="1617">1617</date>]
+                
+                […] nous parvînmes avec difficulté du chemin au sommet de ce mont Gargan aussi appelé mont de Saint-<persName ref="#MichelAnge">Michel-Ange</persName>, à cause de son apparition sur cette montagne (ainsi que l’on tient), laquelle est fort haute et de grande étendue, commençant à l’Apennin jusque dans la mer qui la baigne de tous côtés, excepté vers le Midi. Ce mont est abondant en blés, vins, fruits, pâturages et plusieurs beaux simples, et aussi couvert de bocages et petits bois en quelques endroits. Au sommet de cette montagne est le château saint-Ange, presque imprenable à cause de son assiette : en icelui est la spélonque trouvée en l’an cinq cent octante six, le huitième de mai du temps de l’Empereur Zénon et du pape Gélase. En ce temple souterrain, on y descend par cinquante-cinq degrés taillés dans le roc ayant la face au nord, et la grotte où est la chapelle et autel du saint ange est tournée vers l’Orient. Tout est de marbre blanc, à savoir le portail, les degrés, les colonnes et autels, même le pavé est rouge et blanc. En la descente il y a plusieurs fenêtres qui donnent jour, autrement il faudrait y porter de la chandelle. En cette grotte, il fait toujours bien froid. Nous y fîmes nos prières et dévotions et ne pouvions rassasier nos yeux admirant cet ouvrage si riche et artificiellement élaboré et entaillé comme chose très rare et digne d’être bien remarquée : étant sortis de ce saint lieu il fut temps de chercher logis pour nous retirer jusqu’au lendemain.
+            </p>
+        </body>   
+        
+    </text>
+</TEI>

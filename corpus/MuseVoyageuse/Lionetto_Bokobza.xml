@@ -1,15 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
-<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
-  schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="../../corpus/tei_arterm.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude">
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                <title xml:lang="fra"><!--Le Journal de voyage du cardinal Pietro Aldobrandini, 1600--></title>
+                <title xml:lang="fra">Turin et sa couronne de palais au temps de Christine de France</title>
                 <respStmt>
-                    <name><!--Maria Giulia Aurigemma--></name>
-                    <resp>Edition</resp>
+                    <name>Adeline Lionetto</name>
+                    <resp>Transcription, Edition</resp>
+                </respStmt>
+                <respStmt>
+                    <name>Benjamin Bokobza</name>
+                    <resp>Transcription, Edition</resp>
                 </respStmt>
                 <respStmt>
                     <name>Béatrice Pascale</name>
@@ -24,71 +26,20 @@
                 <date when="2026">2026</date>
             </publicationStmt>
             <sourceDesc>
-                <bibl source="<!--<!-\-https://doi.org/10.4000/16qfi-\->"> -->
-                    <author ref="#<!--Agucchi-->"><!--Giovan Battista Agucchi--></author>
-                    <title xml:lang="ita"<!-->Diario del viaggio fatto dal cardinal Pietro Aldobrandino nell'andare legato a Firenze per la celebratione dello sposalitio della regina di Francia e di poi in Francia per la pace--></title>
-                    <pubPlace><!--Cité du Vatican--></pubPlace>
-                    <date notBefore="<!--1600-->" notAfter="<!--1601-->"><!--1600-1601--></date>
-                </bibl>
+                <bibl source="https://doi.org/10.4000/16qfl">
+                    <author>Anonyme</author>
+                    <title xml:lang="fra">Lettres curieuses, ou relations de voyages qui contiennent ce qu'il y a de plus rare et de plus remarquable dans l'Italie, la Hongrie, l'Allemagne, la Suisse, la Hollande, la Flandre, l'Espagne et l'Angleterre. Ouvrage très curieux accompagné de plusieurs petites aventures et histoires galantes</title>
+                    <publisher>Jean-Baptiste Loyson</publisher>
+                    <pubPlace>Paris</pubPlace>
+                    <date when="1670">1670</date>                </bibl>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
             <xi:include href="../../corpus/IndexPersonnes.xml" xpointer="element(/1/1)"/>
             <xi:include href="../../corpus/IndexLieux.xml" xpointer="element(/1/1)"/>
         </profileDesc>
-    </teiHeader>
-    <text>
-        <front>
-            <titlePage type="titre">
-                <docTitle>
-                    <titlePart type="main">
-                        <!-- di <placeName ref="#France">Francia</placeName> e di poi in <placeName ref="#France">Francia</placeName> per la pace-->
-                    </titlePart>
-                </docTitle>
-                <byline>
-                    <docAuthor ref="#<!--Agucchi-->">
-                        Giovan Battista <persName ref="#Agucchi">Agucchi</persName>
-                    </docAuthor>
-                </byline>
-                <docDate notBefore="<!--1600-->" notAfter="<!--1601-->"><!--1600-1601--></docDate>
-            </titlePage>
-        </front>
-                
-                
-                
-                
-                
-                <title xml:lang="fra">Lettres curieuses, ou relations de voyages qui contiennent ce qu'il y a de plus rare et de plus remarquable dans l'Italie, la Hongrie, l'Allemagne, la Suisse, la Hollande, la Flandre, l'Espagne et l'Angleterre. Ouvrage très curieux accompagné de plusieurs petites aventures et histoires galantes</title>
-                <author></author>
-                <respStmt>
-                    <name>Béatrice Pascale</name>
-                    <resp>Encodage</resp>
-                </respStmt>
-            </titleStmt>
-            <publicationStmt>
-                <publisher></publisher>
-                <pubPlace></pubPlace>
-                <date></date>
-            </publicationStmt>
-            <sourceDesc>
-                <bibl>
-                    <author><div Anonyme=""></div></author>
-                    <title xml:lang="fra">Lettres curieuses, ou relations de voyages qui contiennent ce qu'il y a de plus rare et de plus remarquable dans l'Italie, la Hongrie, l'Allemagne, la Suisse, la Hollande, la Flandre, l'Espagne et l'Angleterre. Ouvrage très curieux accompagné de plusieurs petites aventures et histoires galantes</title>
-                    <publisher>Jean-Baptiste Loyson</publisher>
-                    <pubPlace>Paris</pubPlace>
-                    <date when="1670">1670</date>
-                </bibl>
-            </sourceDesc>
-        </fileDesc>
-        <profileDesc>
-            <creation>
-                <date when="1670">1670</date>
-            </creation>
-            <langUsage>
-                <language ident="fra"/>
-            </langUsage>
-        </profileDesc>
-    </teiHeader>
+    </teiHeader>                     
+                    
     <text>
         <front>
             <titlePage type="titre">
@@ -136,7 +87,7 @@
                 p. 81 « Pour la même. Des environs de <placeName ref="#Naples">Naples</placeName>, où l’on voit plusieurs restes d’antiquités curieuses »
             </p>
             <p>
-                Quelque chose qu’on dise de ces grands hommes dont le nom fait encore tant de bruit, nous sommes plus heureux qu’eux, puisqu’ils ne vivent plus. Ce qui reste de leurs ouvrages en ce pays est bien plus la marque de leur faiblesse que de leur grandeur, et je ne vis pas que, pour avoir plus de biens et d’ambition que les autres, ils en aient plus vécu. Mais à quoi bon ces réflexions ? Je vous dirai donc que ce qu’on appelle la Grotte de <persName ref="#Lucullus">Lucullus</persName> est un ouvrage sans exemple. Il aima mieux se faire ouvrir un chemin de mille pas de long et de plus de vingt-cinq de large, que de se donner la peine de la monter pour aller à sa maison de campagne. Voilà ce qu’a fait l’art et ses désirs. Très peu loin de là, la nature fait une chose surprenante : à peine un chien peut-il rester un demi quart d’heure dans un petit enfoncement qui se trouve dans une grosse montagne qu’il y expire si on ne le jette promptement dans un lac qui en est à vingt pas, et les flambeaux allumés s’éteignent dans ce même réduit, quand on les tient près de terre. A une bonne lieue de là, on passe un trajet de mer d’environ une lieue, pour aller voir une grande salle taillée dans le roc. Chaque coin a son bain aussi taillé dans la même pierre, et chaque bain ses vertus et ses remèdes. A cent pas de là, on monte par un escalier de pierre jusqu’à la moitié d’une autre montagne, où l’on trouve en entrant plusieurs lits taillés dans le roc, et à gauche une ouverture de la largeur d’un pas, où l’on ne se conduit qu’avec de la lumière : l’air qui s’y respire est si brûlant que je ne pus, la première fois, me résoudre à m’avancer, et j’en aurais désespéré la seconde, sans qu’en étant moins incommodé plus on est près de terre, je fis faire à mes mains la moitié de l’ouvrage de mes pieds, pour me conduire jusqu’au bout. A peine y fus-je un instant que je me trouvai tout mouillé de sueur et réduit à m’en retourner. Il reste encore sur la même côte le tombeau d’Agrippine et les restes des temples de <persName ref="#Diane">Diane</persName> et de <persName ref="#Venus">Vénus</persName>. Ce serait à <persName ref="#ParisMythologie">Paris</persName> où l’on verrait le vôtre, Madame, si les déesses d’aujourd’hui étaient en la même vénération que celles du temps passé. Continuant son chemin le long de la mer, on voit ce lieu où Hortensius nourrissait des poissons qui venaient à sa voix. Il y reste aussi le commencement du pont que <persName ref="#Caligula">Caligula</persName> eut dessein de faire construire pour passer ce trajet. On y voit ce qu’on appelle « Piscine », qui est un lieu souterrain, soutenu d’un grand nombre de piliers qui se conservent tout entiers : c’est là où l’on gardait l’eau douce pour fournir aux vaisseaux qui en avaient besoin pour leurs courses ou pour leurs voyages. On y voit aussi cent chambres sous terre, où Néron faisait garder ses esclaves. Il y reste encore une espèce de tour qui ressemble à nos Fuyes, où l’on mettait les cendres des morts. On y voit les Champs Élisées, ce lieu si vanté et si fameux où les âmes (à ce que disaient les Anciens) allaient goûter un plaisir éternel, et tout auprès un petit bout de mer où Caron se tenait avec sa barque, pour les passer. Que nous sommes heureux de ce qu’il n’y a point passé les nôtres ! Au moins je puis encore espérer l’honneur de vous voir et de vous dire avec quelle sincérité je vous honore.
+                Quelque chose qu’on dise de ces grands hommes dont le nom fait encore tant de bruit, nous sommes plus heureux qu’eux, puisqu’ils ne vivent plus. Ce qui reste de leurs ouvrages en ce pays est bien plus la marque de leur faiblesse que de leur grandeur, et je ne vis pas que, pour avoir plus de biens et d’ambition que les autres, ils en aient plus vécu. Mais à quoi bon ces réflexions ? Je vous dirai donc que ce qu’on appelle la Grotte de <persName ref="#Lucullus">Lucullus</persName> est un ouvrage sans exemple. Il aima mieux se faire ouvrir un chemin de mille pas de long et de plus de vingt-cinq de large, que de se donner la peine de la monter pour aller à sa maison de campagne. Voilà ce qu’a fait l’art et ses désirs. Très peu loin de là, la nature fait une chose surprenante : à peine un chien peut-il rester un demi quart d’heure dans un petit enfoncement qui se trouve dans une grosse montagne qu’il y expire si on ne le jette promptement dans un lac qui en est à vingt pas, et les flambeaux allumés s’éteignent dans ce même réduit, quand on les tient près de terre. A une bonne lieue de là, on passe un trajet de mer d’environ une lieue, pour aller voir une grande salle taillée dans le roc. Chaque coin a son bain aussi taillé dans la même pierre, et chaque bain ses vertus et ses remèdes. A cent pas de là, on monte par un escalier de pierre jusqu’à la moitié d’une autre montagne, où l’on trouve en entrant plusieurs lits taillés dans le roc, et à gauche une ouverture de la largeur d’un pas, où l’on ne se conduit qu’avec de la lumière : l’air qui s’y respire est si brûlant que je ne pus, la première fois, me résoudre à m’avancer, et j’en aurais désespéré la seconde, sans qu’en étant moins incommodé plus on est près de terre, je fis faire à mes mains la moitié de l’ouvrage de mes pieds, pour me conduire jusqu’au bout. A peine y fus-je un instant que je me trouvai tout mouillé de sueur et réduit à m’en retourner. Il reste encore sur la même côte le tombeau d’Agrippine et les restes des temples de <persName ref="#Diane">Diane</persName> et de <persName ref="#Venus">Vénus</persName>. Ce serait à <placeName ref="#Paris">Paris</placeName> où l’on verrait le vôtre, Madame, si les déesses d’aujourd’hui étaient en la même vénération que celles du temps passé. Continuant son chemin le long de la mer, on voit ce lieu où Hortensius nourrissait des poissons qui venaient à sa voix. Il y reste aussi le commencement du pont que <persName ref="#Caligula">Caligula</persName> eut dessein de faire construire pour passer ce trajet. On y voit ce qu’on appelle « Piscine », qui est un lieu souterrain, soutenu d’un grand nombre de piliers qui se conservent tout entiers : c’est là où l’on gardait l’eau douce pour fournir aux vaisseaux qui en avaient besoin pour leurs courses ou pour leurs voyages. On y voit aussi cent chambres sous terre, où Néron faisait garder ses esclaves. Il y reste encore une espèce de tour qui ressemble à nos Fuyes, où l’on mettait les cendres des morts. On y voit les Champs Élisées, ce lieu si vanté et si fameux où les âmes (à ce que disaient les Anciens) allaient goûter un plaisir éternel, et tout auprès un petit bout de mer où Caron se tenait avec sa barque, pour les passer. Que nous sommes heureux de ce qu’il n’y a point passé les nôtres ! Au moins je puis encore espérer l’honneur de vous voir et de vous dire avec quelle sincérité je vous honore.
             </p>
         </body>   
         

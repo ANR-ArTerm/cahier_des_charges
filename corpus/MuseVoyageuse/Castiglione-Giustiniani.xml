@@ -6,18 +6,29 @@
          <titleStmt>
             <title xml:lang="ita">Diario di viaggio di Vincenzo Giustiniani</title>
             <author ref="#Bizoni">Bernardo Bizoni</author>
-         </titleStmt>
-          <respStmt>
+            <respStmt>
                <name>Julia Castiglione</name>
                <resp>Edition</resp>
-            </respStmt> <publicationStmt>
+            </respStmt>
+            <respStmt>
+               <name>Béatrice Pascale</name>
+               <resp>Structuration, Balisage, Indexation</resp>
+            </respStmt>
+         </titleStmt>
+         <editionStmt>
+            <edition>Edition numérique réalisée dans le cadre du projet ANR ArTerm.</edition>
+         </editionStmt>
          <publicationStmt>
-            <publisher>Arterm</publisher>
-            <date when="2025">2025</date>
+            <publisher>ArTerm</publisher>
+            <date when="2026">2026</date>
          </publicationStmt>
          <sourceDesc>
-            <p>Bernardo Bizoni, Diario di viaggio di Vincenzo Giustiniani, éd. Barbara Agosti,
-               Porretta Terme, I Quaderni del Battello Ebbro, 1995.</p>
+            <bibl source="https://doi.org/10.4000/16qey"><author>Bernardo Bizoni,</author>
+               <title xml:lang="ita">Diario di viaggio di <persName>Vincenzo
+                  Giustiniani</persName>,</title>
+               <publisher>éd. Barbara Agosti,</publisher>
+               <pubPlace>Porretta Terme</pubPlace>, I Quaderni del Battello Ebbro, <date when="1995"
+                  >1995</date>.</bibl>
          </sourceDesc>
       </fileDesc>
       <profileDesc>
@@ -46,26 +57,26 @@
                      >Londra</placeName></objectName>, ed è tenuta la più bella chiesa della
                   <placeName ref="#France">Francia</placeName>. Dentro tutti i pilastri con li suoi
                colonnati hanno tre quadri grandi per uno di pitture buone; di qua e di là alla nave
-               di mezzo, due sepolture belle di bronzo. Vista qui dentro la <objectName>Testa di San Giovanni Battista</objectName>, toccate le
-               corone e medaglie, con folla; c'erano ivi alcune donne contadine con una schiavina in
-               spalla e berrettino in testa come li marinari e donne di <placeName ref="#Gaete"
-                  >Gaeta</placeName>. Sei strade principali sboccano in una piazza, dalla quale si
-               vedono tutte sei. “Prospettiva unica da disegnare” disse il <persName
-                  ref="#CristoforoRoncalli">Pomarancio</persName>. L'insegne dell'ostarie e delle
-               altre arti sono di ferro, lavorate con intagli e traforate con manifattura grande a
-               più viste. Di più, le cornici di quasi tutte le botteghe con figure di legno devote
-               intagliate, dove si scopre gran devozione antica e magnificenza. Vi sono sette e più
-               rivi d'acqua, che corrono per la città, grandi, con li suoi ponti per tutto. Il
-                  <persName ref="#LeonXI">cardinal di <placeName ref="#Florence"
-                  >Firenze</placeName></persName> spese qui scudi seicento per mettere in ordine la
-               casa, e scudi ottanta solo in vetri. Ogni cosa a beneficio del padrone della casa ove
-               alloggiò solo ventiquattro ore per volta, in duoi volte sole; perché non si trattò
-               qui conforme all'appuntamento la pace, ma a <placeName ref="#SaintQuentin">San
-                  Quintino</placeName>, e poi nemmeno ivi ma a <placeName ref="#Vervins"
-                  >Vervin</placeName>. Si aspettò un pezzo alla porta per causa delle pistole. sino
-               che venne l'ordine di portarle dentro. Ed intanto un soldato della guardia ci teneva
-               un archibugio longo voltato in faccia nostra. S'alloggiò all'insegna del Cardinale.
-            </p>
+               di mezzo, due sepolture belle di bronzo. Vista qui dentro la <objectName>Testa di San
+                  Giovanni Battista</objectName>, toccate le corone e medaglie, con folla; c'erano
+               ivi alcune donne contadine con una schiavina in spalla e berrettino in testa come li
+               marinari e donne di <placeName ref="#Gaete">Gaeta</placeName>. Sei strade principali
+               sboccano in una piazza, dalla quale si vedono tutte sei. “Prospettiva unica da
+               disegnare” disse il <persName ref="#CristoforoRoncalli">Pomarancio</persName>.
+               L'insegne dell'ostarie e delle altre arti sono di ferro, lavorate con intagli e
+               traforate con manifattura grande a più viste. Di più, le cornici di quasi tutte le
+               botteghe con figure di legno devote intagliate, dove si scopre gran devozione antica
+               e magnificenza. Vi sono sette e più rivi d'acqua, che corrono per la città, grandi,
+               con li suoi ponti per tutto. Il <persName ref="#LeonXI">cardinal di <placeName
+                     ref="#Florence">Firenze</placeName></persName> spese qui scudi seicento per
+               mettere in ordine la casa, e scudi ottanta solo in vetri. Ogni cosa a beneficio del
+               padrone della casa ove alloggiò solo ventiquattro ore per volta, in duoi volte sole;
+               perché non si trattò qui conforme all'appuntamento la pace, ma a <placeName
+                  ref="#SaintQuentin">San Quintino</placeName>, e poi nemmeno ivi ma a <placeName
+                  ref="#Vervins">Vervin</placeName>. Si aspettò un pezzo alla porta per causa delle
+               pistole. sino che venne l'ordine di portarle dentro. Ed intanto un soldato della
+               guardia ci teneva un archibugio longo voltato in faccia nostra. S'alloggiò
+               all'insegna del Cardinale. </p>
          </div1>
          <div1 xml:id="C2" n="2" type="chapitre">
             <head>Le Château de Gaillon</head>
@@ -83,7 +94,8 @@
                   fontana</objectName> con un vaso doppio tondo, grande, mandatoli da' Genovesi
                   d'<placeName ref="#Italie">Italia</placeName>, quali avendo in quel tempo
                disgustato il re, avevano bisogno del mezzo suo. Intomo per tutto in alto nicchi
-               belli, ovati, pieni di teste di statue belle come quelle di <objectName ref="#PalaisDeSansPareilNonsuchCuddington">Nonsicci</objectName>, e le finestre
+               belli, ovati, pieni di teste di statue belle come quelle di <objectName
+                  ref="#PalaisDeSansPareilNonsuchCuddington">Nonsicci</objectName>, e le finestre
                tutte con piramidi ed altri lavori di pietra intagliati con disegno; portichi attorno
                con camere. Abasso, nell'appartamento a man dritta nell'entrare, mangiorno il
                cardinale, il vescovo e il <persName ref="#VincenzoGiustiniani">signor
@@ -96,7 +108,8 @@
                particolarmente quella del gran giardino d'abasso del palazzo e d' un padiglione
                diesso fatto di disegno portato d'<placeName ref="#Italie">Italia</placeName>, ed un
                parco che gira sei miglia, pieno di daini, cervi; una bellissima cappella piena di
-               figure di rilievo e mezzo rilievo: in specie un <objectName ref="#MichelColombeSaintGeorgesCombattantLeDragonLouvre">quadro grande all'altare,
+               figure di rilievo e mezzo rilievo: in specie un <objectName
+                  ref="#MichelColombeSaintGeorgesCombattantLeDragonLouvre">quadro grande all'altare,
                   di marmo intagliato, un San Giorgio a cavallo che uccide un dragone</objectName>,
                se bene il drago fu tenuto dal marchese troppo grande e sproporzionato; e si disse
                che il detto quadro fosse stato fatto in <placeName ref="#Italie">Italia</placeName>,
@@ -190,7 +203,8 @@
                ci stavano alcune giovani di buona grazia ben create con un fratello, e quando la
                   <persName ref="#CatherineDeMedicis">regina</persName> va a <placeName
                   ref="#Fontainebleau">Fontanablò</placeName>, sempre va a vederli lavorare in terra
-               cotta <objectName ref="#AtelierDeFontainebleauDitDAvonVasesBassinsADecorDeRustiquesFigulines">vasi
+               cotta <objectName
+                  ref="#AtelierDeFontainebleauDitDAvonVasesBassinsADecorDeRustiquesFigulines">vasi
                   d'infinite sorti, fruttifere intagliate dipinte, diversi animali per porre alle
                   fontane, bacili, bocali, candelieri, canestre, navicelle da bere</objectName>,
                etc. Il <persName ref="#VincenzoGiustiniani">signor Vincenzo</persName> ivi comprò
@@ -248,7 +262,8 @@
          <div1 xml:id="C8" n="3" type="chapitre">
             <head><placeName ref="#Lyon">Lyon</placeName></head>
             <p>Doppo pranzo andammo a vedere la <objectName ref="#CathedraleSaintJeanLyon">chiesa di
-                  San Giovanni</objectName>, che è la più bella chiesa, e <objectName ref="#EgliseSaintNizierLyon">San Niceto</objectName>, pur bella, ove sono alcune
+                  San Giovanni</objectName>, che è la più bella chiesa, e <objectName
+                  ref="#EgliseSaintNizierLyon">San Niceto</objectName>, pur bella, ove sono alcune
                colonne che piacquero al signor Vincenzo. Si cenò dal signor <persName>Andrea
                   Costa</persName>, dove anche vi fu il <persName>signor Franco</persName>, il
                   <persName>signor Rantigni</persName>, il signor <persName>Lorenzo
@@ -257,7 +272,8 @@
                quali la matina il signor Andrea n'aveva mandato un bacile al signor Vincenzo. Si
                cenò allo scoperto sotto diversi alberi di frutti vicino a una fontana d'acqua viva,
                in un luogo alto, donde si vedeva quasi tutto <placeName ref="#Lyon"
-                  >Lione</placeName> con le campagne un pezzo lontane. Doppo cena sul <objectName ref="#PontDuChangeLyon">ponte della Sona</objectName>, ove vi è altro concorso di
+                  >Lione</placeName> con le campagne un pezzo lontane. Doppo cena sul <objectName
+                  ref="#PontDuChangeLyon">ponte della Sona</objectName>, ove vi è altro concorso di
                numero e di dame che in <objectName ref="#PiazzaNavonaRome">Piazza
                   Navona</objectName>; ed è ricreazione. </p>
          </div1>
@@ -271,22 +287,23 @@
                visti per l'addietro, fichi, celse e ginestre. Due leghe vicino ad <placeName
                   ref="#Avignon">Avignone</placeName> a mano destra in Linguadoca, <persName>monsù
                   di Mompensiere</persName> ha una bella rocca, che si dimanda <placeName
-                  ref="#Roquemaure">Rocca Maura</placeName>, con belle muraglie, con il
-               <objectName ref="#TourCarreeRoquemaure">castello</objectName> su la rocca. Nello stato d'<placeName
-                  ref="#Avignon">Avignone</placeName>, massime verso <placeName ref="#Carpentras"
-                  >Carpentras</placeName>, vi sono molte terre forti murate benissimo. Qui incontro
-               l'onde entravano in barca e la percotevano che parevano sassate, per uno scoglio che
-               vi era di sotto. <placeName ref="#Mornas">Morenas</placeName>, <placeName
-                  ref="#Bollene">Bolena</placeName>, <placeName ref="#ChateauneufDuPape">Castelnovo
-                  del Papa</placeName> e <placeName>Castelfalvone</placeName>, e qui si fanno vini
-               buonissimi per essere su in un monte. <placeName ref="#Avignon">Avignone</placeName>
-               ha le muraglie belle al possibile, fatte da papi, ben tirate, con disegni che paiono
-               pitture. Vi è un <objectName ref="#PontSaintBenezetAvignon">ponte</objectName> il quale è rotto
-               in doi luoghi con danno delli vicini di Linguadoca e delli vassalli della Chiesa,
-               perché quelli non possono venire a vendere le robbe loro e questi sono privi di
-               quella grascia. Non s'accommoda perché l'utile lo vogliono i ministri del re ed alle
-               spese vogliono che partecipi la Chiesa, è vi è pericolo che caschi tutto, nel qual
-               caso non si potrebbe navigare. </p>
+                  ref="#Roquemaure">Rocca Maura</placeName>, con belle muraglie, con il <objectName
+                  ref="#TourCarreeRoquemaure">castello</objectName> su la rocca. Nello stato
+                  d'<placeName ref="#Avignon">Avignone</placeName>, massime verso <placeName
+                  ref="#Carpentras">Carpentras</placeName>, vi sono molte terre forti murate
+               benissimo. Qui incontro l'onde entravano in barca e la percotevano che parevano
+               sassate, per uno scoglio che vi era di sotto. <placeName ref="#Mornas"
+                  >Morenas</placeName>, <placeName ref="#Bollene">Bolena</placeName>, <placeName
+                  ref="#ChateauneufDuPape">Castelnovo del Papa</placeName> e
+                  <placeName>Castelfalvone</placeName>, e qui si fanno vini buonissimi per essere su
+               in un monte. <placeName ref="#Avignon">Avignone</placeName> ha le muraglie belle al
+               possibile, fatte da papi, ben tirate, con disegni che paiono pitture. Vi è un
+                  <objectName ref="#PontSaintBenezetAvignon">ponte</objectName> il quale è rotto in
+               doi luoghi con danno delli vicini di Linguadoca e delli vassalli della Chiesa, perché
+               quelli non possono venire a vendere le robbe loro e questi sono privi di quella
+               grascia. Non s'accommoda perché l'utile lo vogliono i ministri del re ed alle spese
+               vogliono che partecipi la Chiesa, è vi è pericolo che caschi tutto, nel qual caso non
+               si potrebbe navigare. </p>
          </div1>
          <div1 xml:id="C10" n="3" type="chapitre">
             <head><placeName ref="#Marseille">Marseille</placeName></head>

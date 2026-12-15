@@ -1,7 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
-<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
-  schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="../../corpus/tei_arterm.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude">
     <teiHeader>
         <fileDesc>
@@ -24,10 +22,13 @@
                 <date when="2026">2026</date>
             </publicationStmt>
             <sourceDesc>
-                <bibl source="https://doi.org/10.4000/16qeh"> 
+                <bibl source="https://doi.org/10.4000/16qeh">
                     <author ref="#JoaquimDuBellay">Joaquim Du Bellay</author>
-                    <author ref="#JacquesGrevin">Jacques Grévin</author>
-                </bibl>
+                    <title xml:lang="fra">Le premier livre des Antiquités de Rome, contenant une
+                        générale description de sa grandeur, et comme une déploration de sa ruine
+                        […] Plus un Songe ou vision sur le même sujet, du même auteur,</title>
+                    <pubPlace>Paris</pubPlace>, <publisher>Federic Morel</publisher>, <date
+                        when="1558">1558</date>. </bibl>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -39,62 +40,15 @@
         <front>
             <titlePage type="titre">
                 <docTitle>
-                    <titlePart type="main">
-                        Les statues du jardin du Belvédère à Rome
-                    </titlePart>
+                    <titlePart type="main"> Les statues du jardin du Belvédère à Rome </titlePart>
                 </docTitle>
                 <byline>
                     <docAuthor ref="#JoaquimDuBellay">Joaquim Du Bellay</docAuthor>
                     <docAuthor ref="#JacquesGrevin">Jacques Grévin</docAuthor>
                 </byline>
-                <docDate></docDate>
-            </titlePage>
-        </front>
-                
-                
-                <respStmt>
-                    <name>Béatrice Pascale</name>
-                    <resp>Encodage</resp>
-                </respStmt>
-            </titleStmt>
-            <publicationStmt>
-                <publisher/>
-                <pubPlace/>
-                <date/>
-            </publicationStmt>
-            <sourceDesc>
-                <bibl>
-                    <author/>
-                    <editor>
-                        <persName>Adeline Lionetto</persName>
-                    </editor>
-                    <title xml:lang="fra">LES STATUES DU JARDIN DU BELVEDERE A ROME</title>
-                    <date/>
-                </bibl>
-            </sourceDesc>
-        </fileDesc>
-        <profileDesc>
-            <creation>
-                <date/>
-            </creation>
-            <langUsage>
-                <language ident="fra"/>
-            </langUsage>
-        </profileDesc>
-    </teiHeader>
-    <text>
-        <front>
-            <titlePage type="titre">
-                <docTitle>
-                    <titlePart type="main">LES STATUES DU JARDIN DU BELVEDERE A ROME</titlePart>
-                </docTitle>
-                <docImprint>
-                    <pubPlace/>
-                </docImprint>
                 <docDate/>
             </titlePage>
         </front>
-
         <body>
             <p> Joachim Du Bellay, <persName ref="#TorquatoTasso">Le</persName> premier livre des
                 Antiquités de <placeName ref="#Rome">Rome</placeName>, contenant une générale
@@ -112,92 +66,89 @@
                 L’arbre de paix, l’autre la palme forte : </p>
             <p> Son chef était couronné de laurier. Adonc lui chut la palme, et l’olivier, Et du
                 laurier la branche devint morte. </p>
-            <p> II <p> Jacques Grévin (<date when="1538">1538</date>-<date when="1570">1570</date>),
-                    Vingt-quatre sonnets romains dans La Gélodacrye et les Vingt-quatre sonnets
-                    romains, édition critique de Michèle Clément, Saint-Étienne, Presses
-                    Universitaires de l’Université de Saint-Étienne, <date when="2001">2001</date>. </p>
-                <p> Sonnet 17 </p>
-                <p> Vous qui venez à <placeName ref="#Rome">Rome</placeName>, et qui soigneusement
-                    La cause recherchez de sa grande ruine, Voyez des deux <persName ref="#Venus"
-                        >Vénus</persName> la sculpture divine Au jardin où le pape entre
-                    secrètement. Voyez là Cléopâtre, et le vieil bâtiment Du temple de <persName
-                        ref="#Venus">Venus</persName>, de <persName ref="#Flore">Flore</persName> et
-                    de Faustine ; Sachez qu’Énée était fils d’une concubine, Ainsi que <persName
-                        ref="#Romulus">Romulus</persName> qui fit son fondement. Une seule <persName
-                        ref="#Venus">Vénus</persName>, une Hélène ravie, Firent perdre aux Troyens
-                    l’État avec la vie, Et firent ruiner ce que Priam avoit. Ne vous étonnez donc si
-                    ces rues sont pleines De palais ruinés, puisque dans <placeName ref="#Rome"
-                        >Rome</placeName> on voit Presqu’une infinité de <persName ref="#Venus"
-                        >Vénus</persName> et d’Hélènes. </p>
-                <p> * </p>
-                <p> Sonnet 18 </p>
-                <p> Tu te dois contenter, ô grand’Reine d’Égypte, Cléopâtre excellente en richesse
-                    et beauté, Tu te dois contenter de voir cette Cité Du chef au fondement
-                    piteusement détruite. Tu la vois aujourd’hui et chétive et réduite En un malheur
-                    si grand, que sa principauté Se couvre du manteau de froide pauvreté Qui a
-                    quitté le Ciel, et la Terre séduite. Or contente-toi donc, bien qu’Auguste jadis
-                    T’aie arraché des mains le sceptre que perdis Pour avoir trop aimé le valeureux
-                    Antoine ; Car le temps, plus puissant que ne sont les humains Afin de te venger
-                    te fait voir les Romains Réduits piteusement sous le pouvoir d’un moine. </p>
-                <p> * </p>
-                <p> Sonnet 19 </p>
-                <p>
-                    <persName ref="#TorquatoTasso">Le</persName> grand <persName ref="#Laocoon"
-                        >Laocoon</persName>, prophète infortuné, Connaissant des Grégeois la nature
-                    traîtresse, Frappa, tenant au poing la lance vengeresse, <persName
-                        ref="#TorquatoTasso">Le</persName> cheval qui portait le malheur soupçonné.
-                        <persName ref="#Pallas">Pallas</persName>, ou le destin contre lui mutiné,
-                    Fit misérablement dévorer sa vieillesse Par deux serpents tortus, et soudain par
-                    la <placeName ref="#Grece">Grèce</placeName>
-                    <placeName ref="#Troie">Troie</placeName> fut mise en cendre et Priam ruiné. La
-                    mort de ce vieillard incontinent suivie Par le sac des Troyens, et de toute
-                        l’<placeName ref="#Asie">Asie</placeName>, Montre assez combien peut ce
-                    signe ruineux. Les Romains ruinés se ruinent encore, Car ils ont retenu toujours
-                    au milieu d’eux Un vieil <persName ref="#Laocoon">Laocoon</persName> que le
-                    serpent dévore. </p>
-                <p> * </p>
-                <p> Sonnet 20 </p>
-                <p>
-                    <persName ref="#Hercule">Hercule</persName>, ainsi qu’on dit, fut juste
-                    punisseur Des serpents punisseurs et du voleur Antée, De Cacus le Brigand, de
-                    l’Hydre surmontée, Du traître Géryon, du <placeName ref="#Lyon">Lion</placeName>
-                    meurtrisseur. Il vainquit près le Ciel l’escadron agresseur Et des mutins géants
-                    la grande troupe athée ; Du larron Diomède encore fut domptée L’horrible
-                    cruauté, et l’esprit ravisseur. En quelque lieu qu’il fût il surmonta le vice,
-                    L’orgueil, la cruauté, l’audace et l’injustice. Ne sois donc ébahi de voir ces
-                    murs vaincus. <persName ref="#Hercule">Hercule</persName> est au milieu,
-                        <placeName ref="#Rome">Rome</placeName> est l’hydre seconde, Les géants, les
-                    serpents, un Antée, un Cacus, Géryon, Diomède, et un <placeName ref="#Lyon"
-                        >Lion</placeName> au Monde. </p>
-                <p> * </p>
-                <p> Sonnet 21 </p>
-                <p>
-                    <persName ref="#Apollon">Apollon</persName>, s’il est vrai ce qu’écrivent les
-                    poètes, Esprits (comme l’on dit) de tes saintes fureurs, Quelque part que tu
-                    sois tu portes les malheurs, Les froides pauvretés, ruines et disettes. Eux,
-                    pour être avoués tes prêtres et prophètes, N’emportent à la fin que travaux et
-                    douleurs, Du plaisir incertain mille sanglots et pleurs, Mille maux apparents de
-                    leurs peines secrètes. Ne t’émerveille donc, ô ville ruinée Qui gardes
-                        d’<persName ref="#Apollon">Apollon</persName> l’image infortunée, Si tu es
-                    maintenant détruite par le temps. </p>
-                <p>
-                    <persName ref="#Apollon">Apollon</persName> fut pour <placeName ref="#Troie"
-                        >Troie</placeName> et <placeName ref="#Rhodes">Rhodes</placeName> sa sujette
-                    ; L’une et l’autre a été piteusement défaite, L’une par les Grégeois, l’autre
-                    par les Sultans. </p>
-                <p> * </p>
-                <p> Sonnet 22 </p>
-                <p> O fleuve Égyptien, et toi <placeName ref="#Tibre">Tibre</placeName> mutin, Qui
-                    d’un bras recourbé sur la cruche profonde, Versez à flots, ondez votre source
-                    féconde, Voyez, voyez les maux de ce peuple Latin ; Regardez combien peut le
-                    temps et le destin ; <placeName ref="#Rome">Rome</placeName>, qui en grandeur
-                    n’a point eu sa seconde, Est faite la risée et la fable du Monde. Elle s’est
-                    ruinée, et vous êtes sans fin. Vous versez et poussez les ondes montanières, Qui
-                    renaissent toujours en vos sources premières, Pour paraître au défaut de celle
-                    qui se perd. <placeName ref="#Rome">Rome</placeName> sans fin poursuit sa course
-                    périssante, Mais sa naissance, hélas ! comme à vous ne lui sert, Car elle est de
-                    ruine une source abondante. </p>
-            </p>
+            <p> II Jacques Grévin (<date when="1538">1538</date>-<date when="1570">1570</date>),
+                Vingt-quatre sonnets romains dans La Gélodacrye et les Vingt-quatre sonnets romains,
+                édition critique de Michèle Clément, Saint-Étienne, Presses Universitaires de
+                l’Université de Saint-Étienne, <date when="2001">2001</date>. </p>
+            <p> Sonnet 17 </p>
+            <p> Vous qui venez à <placeName ref="#Rome">Rome</placeName>, et qui soigneusement La
+                cause recherchez de sa grande ruine, Voyez des deux <persName ref="#Venus"
+                    >Vénus</persName> la sculpture divine Au jardin où le pape entre secrètement.
+                Voyez là Cléopâtre, et le vieil bâtiment Du temple de <persName ref="#Venus"
+                    >Venus</persName>, de <persName ref="#Flore">Flore</persName> et de Faustine ;
+                Sachez qu’Énée était fils d’une concubine, Ainsi que <persName ref="#Romulus"
+                    >Romulus</persName> qui fit son fondement. Une seule <persName ref="#Venus"
+                    >Vénus</persName>, une Hélène ravie, Firent perdre aux Troyens l’État avec la
+                vie, Et firent ruiner ce que Priam avoit. Ne vous étonnez donc si ces rues sont
+                pleines De palais ruinés, puisque dans <placeName ref="#Rome">Rome</placeName> on
+                voit Presqu’une infinité de <persName ref="#Venus">Vénus</persName> et d’Hélènes. </p>
+            <p> * </p>
+            <p> Sonnet 18 </p>
+            <p> Tu te dois contenter, ô grand’Reine d’Égypte, Cléopâtre excellente en richesse et
+                beauté, Tu te dois contenter de voir cette Cité Du chef au fondement piteusement
+                détruite. Tu la vois aujourd’hui et chétive et réduite En un malheur si grand, que
+                sa principauté Se couvre du manteau de froide pauvreté Qui a quitté le Ciel, et la
+                Terre séduite. Or contente-toi donc, bien qu’Auguste jadis T’aie arraché des mains
+                le sceptre que perdis Pour avoir trop aimé le valeureux Antoine ; Car le temps, plus
+                puissant que ne sont les humains Afin de te venger te fait voir les Romains Réduits
+                piteusement sous le pouvoir d’un moine. </p>
+            <p> * </p>
+            <p> Sonnet 19 </p>
+            <p>
+                <persName ref="#TorquatoTasso">Le</persName> grand <persName ref="#Laocoon"
+                    >Laocoon</persName>, prophète infortuné, Connaissant des Grégeois la nature
+                traîtresse, Frappa, tenant au poing la lance vengeresse, <persName
+                    ref="#TorquatoTasso">Le</persName> cheval qui portait le malheur soupçonné.
+                    <persName ref="#Pallas">Pallas</persName>, ou le destin contre lui mutiné, Fit
+                misérablement dévorer sa vieillesse Par deux serpents tortus, et soudain par la
+                    <placeName ref="#Grece">Grèce</placeName>
+                <placeName ref="#Troie">Troie</placeName> fut mise en cendre et Priam ruiné. La mort
+                de ce vieillard incontinent suivie Par le sac des Troyens, et de toute l’<placeName
+                    ref="#Asie">Asie</placeName>, Montre assez combien peut ce signe ruineux. Les
+                Romains ruinés se ruinent encore, Car ils ont retenu toujours au milieu d’eux Un
+                vieil <persName ref="#Laocoon">Laocoon</persName> que le serpent dévore. </p>
+            <p> * </p>
+            <p> Sonnet 20 </p>
+            <p>
+                <persName ref="#Hercule">Hercule</persName>, ainsi qu’on dit, fut juste punisseur
+                Des serpents punisseurs et du voleur Antée, De Cacus le Brigand, de l’Hydre
+                surmontée, Du traître Géryon, du <placeName ref="#Lyon">Lion</placeName>
+                meurtrisseur. Il vainquit près le Ciel l’escadron agresseur Et des mutins géants la
+                grande troupe athée ; Du larron Diomède encore fut domptée L’horrible cruauté, et
+                l’esprit ravisseur. En quelque lieu qu’il fût il surmonta le vice, L’orgueil, la
+                cruauté, l’audace et l’injustice. Ne sois donc ébahi de voir ces murs vaincus.
+                    <persName ref="#Hercule">Hercule</persName> est au milieu, <placeName
+                    ref="#Rome">Rome</placeName> est l’hydre seconde, Les géants, les serpents, un
+                Antée, un Cacus, Géryon, Diomède, et un <placeName ref="#Lyon">Lion</placeName> au
+                Monde. </p>
+            <p> * </p>
+            <p> Sonnet 21 </p>
+            <p>
+                <persName ref="#Apollon">Apollon</persName>, s’il est vrai ce qu’écrivent les
+                poètes, Esprits (comme l’on dit) de tes saintes fureurs, Quelque part que tu sois tu
+                portes les malheurs, Les froides pauvretés, ruines et disettes. Eux, pour être
+                avoués tes prêtres et prophètes, N’emportent à la fin que travaux et douleurs, Du
+                plaisir incertain mille sanglots et pleurs, Mille maux apparents de leurs peines
+                secrètes. Ne t’émerveille donc, ô ville ruinée Qui gardes d’<persName ref="#Apollon"
+                    >Apollon</persName> l’image infortunée, Si tu es maintenant détruite par le
+                temps. </p>
+            <p>
+                <persName ref="#Apollon">Apollon</persName> fut pour <placeName ref="#Troie"
+                    >Troie</placeName> et <placeName ref="#Rhodes">Rhodes</placeName> sa sujette ;
+                L’une et l’autre a été piteusement défaite, L’une par les Grégeois, l’autre par les
+                Sultans. </p>
+            <p> * </p>
+            <p> Sonnet 22 </p>
+            <p> O fleuve Égyptien, et toi <placeName ref="#Tibre">Tibre</placeName> mutin, Qui d’un
+                bras recourbé sur la cruche profonde, Versez à flots, ondez votre source féconde,
+                Voyez, voyez les maux de ce peuple Latin ; Regardez combien peut le temps et le
+                destin ; <placeName ref="#Rome">Rome</placeName>, qui en grandeur n’a point eu sa
+                seconde, Est faite la risée et la fable du Monde. Elle s’est ruinée, et vous êtes
+                sans fin. Vous versez et poussez les ondes montanières, Qui renaissent toujours en
+                vos sources premières, Pour paraître au défaut de celle qui se perd. <placeName
+                    ref="#Rome">Rome</placeName> sans fin poursuit sa course périssante, Mais sa
+                naissance, hélas ! comme à vous ne lui sert, Car elle est de ruine une source
+                abondante. </p>
         </body>
     </text>
 </TEI>

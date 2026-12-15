@@ -1,12 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
-<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
-  schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="../../corpus/tei_arterm.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude">
-    
-    
-    <teiHeader>
-        
+    <teiHeader>        
         <fileDesc>
             <titleStmt>
                 <title xml:lang="fra">La légation du cardinal Francesco Barberini en France par Cassiano dal Pozzo, 1625</title>
@@ -60,69 +55,7 @@
                 </byline>
                 <docDate when="1625">1625</docDate>
             </titlePage>
-        </front>
-        
-        
-        
-        <fileDesc>
-            <titleStmt>
-                <title xml:lang="ita">Legatione del Sig.re Cardinale Barberino in Francia descritta dal Commend.re Cassiano dal Pozzo [1625]</title>
-                <author ref="#CassianoDalPozzo">Cassiano dal Pozzo</author>
-                <respStmt>
-                    <name>Béatrice Pascale</name>
-                    <resp>Encodage</resp>
-                </respStmt>
-            </titleStmt>
-            <publicationStmt>
-                <publisher></publisher>
-                <pubPlace></pubPlace>
-                <date when="1625"></date>
-            </publicationStmt>
-            <sourceDesc>
-                <bibl>
-                    <author ref="#CassianoDalPozzo">Cassiano dal Pozzo</author>
-                    <title xml:lang="ita">Legatione del Sig.re Cardinale Barberino in Francia descritta dal Commend.re Cassiano dal Pozzo [1625]</title>
-                    <date when="1625">1625</date>
-                </bibl>
-                <msDesc>
-                    <msIdentifier>
-                        <institution>Biblioteca Apostolica Vaticana</institution>
-                        <repository>Barb. lat.</repository>
-                        <idno>Ms. Barb. lat. 5688, ff. 159r-162r</idno>
-                    </msIdentifier>
-                    <history>
-                        <origin>
-                            <origDate when="1625">1625</origDate>
-                        </origin>
-                    </history>
-                </msDesc>
-            </sourceDesc>
-        </fileDesc>
-        <profileDesc>
-            <creation>
-                <date when="1625">1625</date>
-            </creation>
-            <langUsage>
-                <language ident="ita"/>
-            </langUsage>
-        </profileDesc>
-    </teiHeader>
-    <text>
-        <front>
-            <titlePage type="titre">
-                <docTitle>
-                    <titlePart type="main">Legatione del Sig.re Cardinale Barberino in Francia descritta dal Commend.re Cassiano dal Pozzo [1625]</titlePart>
-                </docTitle>
-                <byline>
-                    <docAuthor ref="#CassianoDalPozzo">Commend.re Cassiano dal Pozzo</docAuthor>
-                </byline>
-                <docImprint>
-                    <pubPlace></pubPlace>
-                </docImprint>
-                <docDate when="1625">1625</docDate>
-            </titlePage>
-        </front>
-        
+        </front>        
         <body>
             <p>
                 Pitture della Galleria di Luxemburg
