@@ -1,0 +1,72 @@
+{
+  "id": "TamagninoPasioGagginiAgostinoFontaineMonumentaleCourChateauGaillon",
+  "QID_wikidata": "",
+  "entry_type": "artwork",
+  "title": "Fontaine monumentale du Château de Gaillon",
+  "creator": [
+    {
+      "xml_id": "Tamagnino",
+      "role": "sculpteur"
+    },
+    {
+      "xml_id": "PasioGaggini",
+      "role": "sculpteur"
+    },
+    {
+      "xml_id": "AgostinoSolari",
+      "role": "sculpteur"
+    }
+  ],
+  "dateCreated": {
+    "startYear": 1506,
+    "endYear": 1509,
+    "text": "1506-1509"
+  },
+  "location": {
+    "type": "unlocated"
+  },
+  "related_works": [],
+  "bibliography": [],
+  "illustrations": [
+    {
+      "id": 0,
+      "url": "https://media.britishmuseum.org/media/Repository/Documents/2014_11/12_18/35e5ad85_fea1_48fa_8c65_a3e1012cec70/mid_00121268_001.jpg",
+      "storage": "online",
+      "copyright": "Londres, British Museum, © The Trustees of the British Museum. Shared under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) licence,  inv. 1973,U.1353 (https://www.britishmuseum.org/collection/object/P_1973-U-1353)",
+      "caption": "Illustration de droite, estampe de Jacques Ier Androuet du Cerceau, 1517."
+    }
+  ],
+  "description": "\n\n\n\n",
+  "commentary": "",
+  "history": [
+    {
+      "date": "2026-11-10T16:33:11.348502",
+      "type": "created",
+      "author": "Carla"
+    },
+    {
+      "date": "2026-11-16T11:22:48.344903",
+      "type": "modified",
+      "author": "Carla"
+    },
+    {
+      "date": "2026-11-16T12:07:59.159982",
+      "type": "modified",
+      "author": "Carla"
+    },
+    {
+      "date": "2026-11-16T12:11:01.178578",
+      "type": "modified",
+      "author": "Carla"
+    },
+    {
+      "date": "2026-11-16T14:12:06.955436",
+      "type": "modified",
+      "author": "Carla"
+    }
+  ],
+  "status_entry": 0,
+  "typology": "Œuvre imaginaire ou disparue",
+  "materialsAndTechniques": "Sculpture en marbre",
+  "contained_by_ensemble": {}
+}

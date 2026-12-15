@@ -1,0 +1,60 @@
+{
+  "id": "ChapelleSaintSaturnin",
+  "QID_wikidata": "https://www.wikidata.org/wiki/Q60387396",
+  "entry_type": "building",
+  "title": "Chapelle Saint-Saturnin château de Fontainebleau",
+  "creator": [
+    {
+      "xml_id": "PhilibertDelorme",
+      "role": "architecte"
+    },
+    {
+      "xml_id": "LouisBoitte",
+      "role": "architecte"
+    }
+  ],
+  "dateCreated": {
+    "startYear": 1531,
+    "endYear": 1882,
+    "text": "1531-1546, reconstruite en 1882"
+  },
+  "location": {
+    "type": "place",
+    "place": {
+      "city": "Fontainebleau",
+      "country": "France",
+      "coordinates": {
+        "latitude": "",
+        "longitude": ""
+      }
+    }
+  },
+  "related_works": [],
+  "bibliography": [],
+  "illustrations": [
+    {
+      "id": 0,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Chapelle_haute_Saint-Saturnin%2C_Ch%C3%A2teau_de_Fontainebleau.jpg?utm_source=www.wikidata.org&utm_campaign=imageinfo&utm_content=original",
+      "copyright": "Wikimedia Commons, CC BY-SA 3.0, Thomas1313 (https://commons.wikimedia.org/wiki/File:Chapelle_haute_Saint-Saturnin,_Ch%C3%A2teau_de_Fontainebleau.jpg)",
+      "caption": "",
+      "storage": "online"
+    }
+  ],
+  "description": "Il s'agit d'une chapelle double : avec une partie basse et une partie haute, qui abritait chacune un autel différent. ",
+  "commentary": "",
+  "history": [
+    {
+      "date": "2026-12-03T12:42:49.294339",
+      "type": "created",
+      "author": "Carla"
+    },
+    {
+      "date": "2026-12-03T12:50:58.383253",
+      "type": "modified",
+      "author": "Carla"
+    }
+  ],
+  "status_entry": 0,
+  "typology": "Chapelle",
+  "contained_by_ensemble": {}
+}

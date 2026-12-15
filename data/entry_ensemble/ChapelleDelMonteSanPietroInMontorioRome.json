@@ -5,7 +5,7 @@
   "title": "Chapelle Del Monte",
   "creator": [
     {
-      "xml_id": "GiovanAntonioDosio",
+      "xml_id": "GiovanniAntonioDosio",
       "role": "architecte"
     },
     {
@@ -34,7 +34,7 @@
   "related_works": [
     {
       "link_type": "fait partie de",
-      "xml_id_work": "EgliseSanPietroinMontorio"
+      "xml_id_work": "BaccioPontelliEgliseSanPietroInMontorio"
     }
   ],
   "bibliography": [
