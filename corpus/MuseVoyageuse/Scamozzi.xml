@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="../tei_arterm.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../../corpus/tei_arterm.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude">
    <teiHeader>
       <fileDesc>
@@ -8,26 +8,26 @@
                1600)</title>
             <author ref="#VincenzoScamozzi">Vincenzo Scamozzi</author>
          </titleStmt>
+          <respStmt>
+               <name>Jean Potel</name>
+               <resp>Edition</resp>
+            </respStmt> <publicationStmt>
          <publicationStmt>
             <p>Edizione critica a cura di Franco Barbieri, Roma e Venezia, Istituto per la
                collaborazione culturale, 1959</p>
          </publicationStmt>
+                <publisher>ArTerm</publisher>
+                <date when="2026">2026</date>
+            </publicationStmt>
          <sourceDesc>
             <p>Viaggio da Parigi in Italia per la via di Nancy scritto da Vincenzo Scamozzi, Musei
                Civici di Vicenza, Gabinetto disegni e stampe, m.c.42</p>
          </sourceDesc>
       </fileDesc>
       <profileDesc>
-         <xi:include href="../IndexPersonnes.xml" xpointer="element(/1/1)"/>
-         <xi:include href="../IndexLieux.xml" xpointer="element(/1/1)"/>
+         <xi:include href="../../corpus/IndexPersonnes.xml" xpointer="element(/1/1)"/>
+         <xi:include href="../../corpus/IndexLieux.xml" xpointer="element(/1/1)"/>
       </profileDesc>
-      <encodingDesc>
-      <editorialDecl>
-        <correction status="medium" method="silent">
-          <p>édition muse</p>
-        </correction>
-        </editorialDecl>
-      </encodingDesc>
    </teiHeader>
    <text>
 
@@ -42,9 +42,9 @@
                de rouinate. Ella è posta in sito piano, ha bella campagna seminata, e co' colline
                quasi a tutte le parti, e bene piantate. Nella pianura corre un fiume, il quale vua
                molto serpendo co' giri qua, e là. Ha una buona piazza acanto alla quale è la
-               nobilissima <objectName>chiesa di Santo Dionigi</objectName>, e per santità de corpi,
+               nobilissima <objectName ref="#BasiliqueSaintDenis">chiesa di Santo Dionigi</objectName>, e per santità de corpi,
                e per la memoria de tanti re ivi sepolti; ella è tutta di pietre di mediocre durezza,
-               e d'architettura quasi conforme a <objectName>Nostra Dama di Parigi</objectName>. Vi
+               e d'architettura quasi conforme a <objectName ref="#CathedraleNotreDameParis">Nostra Dama di Parigi</objectName>. Vi
                sono molte <objectName>sepolture</objectName>, e statue de re tanto de marmi, quanto
                di bronzo; e le più principali le habbiamo notate in margine alla pianta. All'altar
                maggiore sono reliquie di San Dionigi et altre in altri luoghi.
@@ -68,7 +68,7 @@
                diffende molto il maggior borgo parte per corso naturale, e parte da un taglio fatto
                a mano, e dove è un ponte, e tuttavia vi sono anco le mura tutte a torno; ma però le
                case sono quasi tutte rovinate come essi dicono perché vi entrarono dentro gli
-               Hugonotti, e la disolaro. In questa terra vi è la <objectName>chiesa
+               Hugonotti, e la disolaro. In questa terra vi è la <objectName ref="#CathedraleSaintEtienneMeaux">chiesa
                   principale</objectName> di assai bella forma in croce, e co' cinque navi, la quale
                habbiamo disignata in pianta, et in piedi; e perché ella ha i vetri chiari e non
                coloriti, come tutte le altre chiese, et anco gli archi di dentro altissimi però ella
@@ -114,7 +114,7 @@
          <div1 type="chapitre" n="4" xml:id="C4">
             <head>Chalons sur Marne</head>
             <p>[10] XI.^a^ Giornata il Venerdì a 24 Marzo partissimo da
-                  <placeName>Esperne</placeName> et andassimo a <placeName ref="#ChalonsenChampagne">Chalon</placeName>, overo
+               <placeName ref="#Epernay">Esperne</placeName> et andassimo a <placeName ref="#ChalonsenChampagne">Chalon</placeName>, overo
                Cyalon [...] città assai granda e inondatta dalla Marna, e co' più rami, che le va
                dentro. [...] Il sito dove è posta questa città è tutto piano, con le fosse profonde
                ed acqua corrente, oltre alle quali sono terrapeni molto alti, e grossi, sopra a

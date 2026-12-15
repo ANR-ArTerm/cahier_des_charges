@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+  schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="fra"><!--Le Journal de voyage du cardinal Pietro Aldobrandini, 1600--></title>
+                <respStmt>
+                    <name><!--Maria Giulia Aurigemma--></name>
+                    <resp>Edition</resp>
+                </respStmt>
+                <respStmt>
+                    <name>Béatrice Pascale</name>
+                    <resp>Structuration, Balisage, Indexation</resp>
+                </respStmt>
+            </titleStmt>
+            <editionStmt>
+                <edition>Edition numérique réalisée dans le cadre du projet ANR ArTerm.</edition>
+            </editionStmt>
+            <publicationStmt>
+                <publisher>ArTerm</publisher>
+                <date when="2026">2026</date>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl source="<!--<!-\-https://doi.org/10.4000/16qfi-\->"> -->
+                    <author ref="#<!--Agucchi-->"><!--Giovan Battista Agucchi--></author>
+                    <title xml:lang="ita"<!-->Diario del viaggio fatto dal cardinal Pietro Aldobrandino nell'andare legato a Firenze per la celebratione dello sposalitio della regina di Francia e di poi in Francia per la pace--></title>
+                    <pubPlace><!--Cité du Vatican--></pubPlace>
+                    <date notBefore="<!--1600-->" notAfter="<!--1601-->"><!--1600-1601--></date>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <xi:include href="../../corpus/IndexPersonnes.xml" xpointer="element(/1/1)"/>
+            <xi:include href="../../corpus/IndexLieux.xml" xpointer="element(/1/1)"/>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <front>
+            <titlePage type="titre">
+                <docTitle>
+                    <titlePart type="main">
+                        <!-- di <placeName ref="#France">Francia</placeName> e di poi in <placeName ref="#France">Francia</placeName> per la pace-->
+                    </titlePart>
+                </docTitle>
+                <byline>
+                    <docAuthor ref="#<!--Agucchi-->">
+                        Giovan Battista <persName ref="#Agucchi">Agucchi</persName>
+                    </docAuthor>
+                </byline>
+                <docDate notBefore="<!--1600-->" notAfter="<!--1601-->"><!--1600-1601--></docDate>
+            </titlePage>
+        </front>
+                
+                
+                
+                
+                
+                <title xml:lang="fra">Lettres curieuses, ou relations de voyages qui contiennent ce qu'il y a de plus rare et de plus remarquable dans l'Italie, la Hongrie, l'Allemagne, la Suisse, la Hollande, la Flandre, l'Espagne et l'Angleterre. Ouvrage très curieux accompagné de plusieurs petites aventures et histoires galantes</title>
+                <author></author>
+                <respStmt>
+                    <name>Béatrice Pascale</name>
+                    <resp>Encodage</resp>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <publisher></publisher>
+                <pubPlace></pubPlace>
+                <date></date>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl>
+                    <author><div Anonyme=""></div></author>
+                    <title xml:lang="fra">Lettres curieuses, ou relations de voyages qui contiennent ce qu'il y a de plus rare et de plus remarquable dans l'Italie, la Hongrie, l'Allemagne, la Suisse, la Hollande, la Flandre, l'Espagne et l'Angleterre. Ouvrage très curieux accompagné de plusieurs petites aventures et histoires galantes</title>
+                    <publisher>Jean-Baptiste Loyson</publisher>
+                    <pubPlace>Paris</pubPlace>
+                    <date when="1670">1670</date>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <creation>
+                <date when="1670">1670</date>
+            </creation>
+            <langUsage>
+                <language ident="fra"/>
+            </langUsage>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <front>
+            <titlePage type="titre">
+                <docTitle>
+                    <titlePart type="main">Lettres curieuses, ou relations de voyages qui contiennent ce qu'il y a de plus rare et de plus remarquable dans l'Italie, la Hongrie, l'Allemagne, la Suisse, la Hollande, la Flandre, l'Espagne et l'Angleterre. Ouvrage très curieux accompagné de plusieurs petites aventures et histoires galantes</titlePart>
+                </docTitle>
+                <docImprint>
+                    <pubPlace>Paris</pubPlace>
+                    <publisher>Jean-Baptiste Loyson</publisher>
+                </docImprint>
+                <docDate when="1670">1670</docDate>
+            </titlePage>
+        </front>
+        
+        <body>
+            <p>
+                Turin et sa couronne de palais
+            </p>
+            <p>
+                Deuxième lettre « De Turin. A la même, que j’instruis de cette cour et du pouvoir du Prince, etc. »
+            </p>
+            <p>
+                Je serai encore ici quelques jours : on les y peut passer sans chagrin, les femmes y étant civiles, aimant le jeu, les promenades, et y vivant avec encore un peu plus de liberté qu’en <placeName ref="#France">France</placeName>. La ville est petite et assez belle. Ses places sont agréables. L’une est bâtie sur le dessin de la Place Royale, mais avec moins de magnificence. <persName ref="#TorquatoTasso">Le</persName> Château neuf a deux grands et beaux appartements qui plairaient plus s’ils n’étaient borgnes et qu’ils fussent moins dorés : c’est là où l’on verra dans quelques mois la cour. Bien qu’elle ait perdu de son éclat par la mort de feu Madame Royale et de feu Madame la Duchesse de Savoie, elle ne laisse pas d’être encore agréable et de ressembler le mieux qu’elle peut à la nôtre. A la vérité, on n’y voit pas tous les jours des trains, des habits et des visages nouveaux, mais enfin ce qu’on y voit est agréable, galant et civil, et tous les princes ne sont pas des Rois de <placeName ref="#France">France</placeName>. Celui-ci reçoit honnêtement tous les étrangers et les Français avec tant de civilité que l’on remarque aisément le respect et la reconnaissance qu’il a pour le nôtre. Ses affaires, la chasse et les dames partagent tous ses moments, et le désir qu’il a de se remarier, toute sa cour. Madame la Princesse sa sœur étant à la campagne depuis quelques mois, on est privé de cette chambre de parade qui régnait si fort du temps de feu Madame Royale, et qui subsiste encore quand cette Princesse est ici. Cette chambre est celle où tous les courtisans et les courtisanes s’assemblent le soir depuis sept heures jusqu’à dix, et où les princes et les princesses paraissent quelquefois. C’est là où, malgré le monde et le bruit, on peut aisément se trouver et se faire entendre, et où comme dans un asile, l’Amour peut agréablement profiter du temps, et se parer des soins et des soupçons d’un mari.
+                
+                Il y a quantité de belles maisons autour de cette ville, qu’on appelle « Vignes » : celles de feu Madame Royale, le <persName ref="#Valentin">Valentin</persName>, et la Vénerie, qu’a fait bâtir Monsieur le Duc de Savoie, sont les plus magnifiques. Elles sont encore toutes trois imparfaites. »
+            </p>
+            <p>
+                Gênes, ses palais et ses églises
+            </p>
+            <p>
+                p. 40 « De Gênes. Pour Carite, à qui je rends compte de cette République et des autres choses que j’y ai remarquées »
+            </p>
+            <p>
+                Il est surprenant qu’après la neige, la glace et le froid que nous avons souffert en venant ici, nous y avons trouvé en arrivant toute la chaleur et les beautés du Printemps. Nous y entrâmes par une rue aussi longue que charmante, bordée à droite et à gauche de superbes pavillons dont les dehors sont agréablement peints et dont chacun ajoute à sa magnificence particulière des jardins, des terrasses, des jets d’eau, des volières, des orangers, des citronniers, des grenadiers, des myrtes et tout ce qui peut les rendre les plus délicieux séjours du monde. La ville est fort longue, à la manière de celles des ports de mer, et très gênée des montagnes. Ses rues sont étroites et sombres, hormis celles qu’ils appellent <persName ref="#JanVanDerStraet">Strada</persName> nueva dont les palais sont si superbes dehors et dedans qu’on ne peut guère rien voir de plus rare. La même eau qui passe au premier étage d’une des maisons de la ville en fournit à toutes les autres. L’Église de Saint Ambroise et celle de l’Annonciade, toutes deux de marbre, sont petites, mais admirables. On y bâtit un hôpital qui coûte déjà cinq millions, les montagnes qu’il a fallu rompre ayant été d’une épouvantable dépense. (…)
+            </p>
+            <p>
+                p. 75 « De <placeName ref="#Rome">Rome</placeName>. Pour Carite, à qui je parle succinctement de Frescali et de <placeName ref="#Tivoli">Tivoli</placeName> »
+            </p>
+            <p>
+                Pardonnez-moi, Madame, si je ne vous décris ni Frescali ni <placeName ref="#Tivoli">Tivoli</placeName>. Tout ce qu’on en dit n’est point au-dessus de ce qu’on en doit dire, et leur beauté égale bien leur réputation. Ce ne sont que terrasses les unes sur les autres, balustrades, ornements, figures, citronniers, orangers, et parmi tout cela un torrent d’eau qui semble se précipiter d’une montagne, et qui fait par sa chute que l’art conduit, des beautés ravissantes en tous les endroits où il passe. C’est vis-à-vis de la maison qu’il s’assemble et s’arrête pour en représenter cent autres aussi rares qu’elles sont différentes. Les cors, les orgues, le son des instruments et le chant des oiseaux y font chacun leur partie et leur agrément. Toutes les Muses se trouvent en une salle basse, et c’est là où l’Art qui peut tout, quand on s’en sait servir, a trouvé le secret de rafraîchir les gens à la faveur des vents que l’industrie y produit. C’est dans cet aimable jardin, où l’on peut se promener agréablement en des lieux qui devraient être inaccessibles, et où enfin l’esprit demeure tellement suspendu et tellement hors de soi qu’à peine peut-il juger de ce qui est de plus aimable parmi tant de choses excellentes. Cependant, Madame, toutes ces beautés qui gagnent et qui touchent si sensiblement les yeux, le cœur et l’esprit de ceux qui le voient n’ont pas pu la même chose sur moi. Voyez ce que vous faites, et jugez par-là de la passion avec laquelle je vous honore.
+                
+                Je ne vous dis rien de <placeName ref="#Tivoli">Tivoli</placeName> : il a ses beautés, mais je les ai si mal vues qu’elles m’ont beaucoup moins touché que celles de Frescali. Adieu, Madame, jusqu’à <placeName ref="#Naples">Naples</placeName> d’où je vous donnerai de mes nouvelles.
+            </p>
+            <p>
+                p. 81 « Pour la même. Des environs de <placeName ref="#Naples">Naples</placeName>, où l’on voit plusieurs restes d’antiquités curieuses »
+            </p>
+            <p>
+                Quelque chose qu’on dise de ces grands hommes dont le nom fait encore tant de bruit, nous sommes plus heureux qu’eux, puisqu’ils ne vivent plus. Ce qui reste de leurs ouvrages en ce pays est bien plus la marque de leur faiblesse que de leur grandeur, et je ne vis pas que, pour avoir plus de biens et d’ambition que les autres, ils en aient plus vécu. Mais à quoi bon ces réflexions ? Je vous dirai donc que ce qu’on appelle la Grotte de <persName ref="#Lucullus">Lucullus</persName> est un ouvrage sans exemple. Il aima mieux se faire ouvrir un chemin de mille pas de long et de plus de vingt-cinq de large, que de se donner la peine de la monter pour aller à sa maison de campagne. Voilà ce qu’a fait l’art et ses désirs. Très peu loin de là, la nature fait une chose surprenante : à peine un chien peut-il rester un demi quart d’heure dans un petit enfoncement qui se trouve dans une grosse montagne qu’il y expire si on ne le jette promptement dans un lac qui en est à vingt pas, et les flambeaux allumés s’éteignent dans ce même réduit, quand on les tient près de terre. A une bonne lieue de là, on passe un trajet de mer d’environ une lieue, pour aller voir une grande salle taillée dans le roc. Chaque coin a son bain aussi taillé dans la même pierre, et chaque bain ses vertus et ses remèdes. A cent pas de là, on monte par un escalier de pierre jusqu’à la moitié d’une autre montagne, où l’on trouve en entrant plusieurs lits taillés dans le roc, et à gauche une ouverture de la largeur d’un pas, où l’on ne se conduit qu’avec de la lumière : l’air qui s’y respire est si brûlant que je ne pus, la première fois, me résoudre à m’avancer, et j’en aurais désespéré la seconde, sans qu’en étant moins incommodé plus on est près de terre, je fis faire à mes mains la moitié de l’ouvrage de mes pieds, pour me conduire jusqu’au bout. A peine y fus-je un instant que je me trouvai tout mouillé de sueur et réduit à m’en retourner. Il reste encore sur la même côte le tombeau d’Agrippine et les restes des temples de <persName ref="#Diane">Diane</persName> et de <persName ref="#Venus">Vénus</persName>. Ce serait à <persName ref="#ParisMythologie">Paris</persName> où l’on verrait le vôtre, Madame, si les déesses d’aujourd’hui étaient en la même vénération que celles du temps passé. Continuant son chemin le long de la mer, on voit ce lieu où Hortensius nourrissait des poissons qui venaient à sa voix. Il y reste aussi le commencement du pont que <persName ref="#Caligula">Caligula</persName> eut dessein de faire construire pour passer ce trajet. On y voit ce qu’on appelle « Piscine », qui est un lieu souterrain, soutenu d’un grand nombre de piliers qui se conservent tout entiers : c’est là où l’on gardait l’eau douce pour fournir aux vaisseaux qui en avaient besoin pour leurs courses ou pour leurs voyages. On y voit aussi cent chambres sous terre, où Néron faisait garder ses esclaves. Il y reste encore une espèce de tour qui ressemble à nos Fuyes, où l’on mettait les cendres des morts. On y voit les Champs Élisées, ce lieu si vanté et si fameux où les âmes (à ce que disaient les Anciens) allaient goûter un plaisir éternel, et tout auprès un petit bout de mer où Caron se tenait avec sa barque, pour les passer. Que nous sommes heureux de ce qu’il n’y a point passé les nôtres ! Au moins je puis encore espérer l’honneur de vous voir et de vous dire avec quelle sincérité je vous honore.
+            </p>
+        </body>   
+        
+    </text>
+</TEI>

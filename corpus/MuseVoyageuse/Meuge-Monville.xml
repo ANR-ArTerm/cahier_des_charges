@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+  schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <teiHeader>
+        <fileDesc>
+                <titleStmt>
+                    <title xml:lang="ita">Lettera di Torquato Tasso al Conte Ercole De’ Contrari [1572] — Torquato Tasso, Lettera dalla Francia</title>
+                    <author ref="#TorquatoTasso">Torquato Tasso</author>
+                    <respStmt>
+                        <name></name>
+                        <resp>Encodage</resp>
+                    </respStmt>
+                </titleStmt>
+                <publicationStmt>
+                    <publisher></publisher>
+                    <pubPlace></pubPlace>
+                    <date></date>
+                </publicationStmt>
+                <sourceDesc>
+                    <bibl>
+                        <author ref="#TorquatoTasso">Torquato Tasso</author>
+                        <title xml:lang="ita">Lettera dalla Francia</title>
+                        <editor>
+                            <persName>Lanfranco Caretti</persName>
+                        </editor>
+                        <publisher>Gabriele Corbo</publisher>
+                        <pubPlace>Rome-Ferrare</pubPlace>
+                        <date when="1995">1995</date>
+                    </bibl>
+                </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <creation>
+                <date when="1572">1572</date>
+            </creation>
+            <langUsage>
+                <language ident="ita"/>
+            </langUsage>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <front>
+            <titlePage type="titre">
+                <docTitle>
+                    <titlePart type="main">Lettera di Torquato Tasso al Conte Ercole De’ Contrari [1572]</titlePart>
+                    <titlePart type="sub">Lettera dalla Francia</titlePart>
+                </docTitle>
+                <byline>
+                    <docAuthor ref="#TorquatoTasso">Torquato Tasso</docAuthor>
+                </byline>
+                <docImprint>
+                    <pubPlace>Rome-Ferrare</pubPlace>
+                    <publisher>Gabriele Corbo</publisher>
+                </docImprint>
+                <docDate when="1995">1995</docDate>
+            </titlePage>
+        </front>
+        
+        <body>
+            <p>Ferrara, 1572</p>
+            <p>[titre 1]<lb/>
+                Né tacerò (benché non abbia proposto di parlarne) quanto il sito d’Italia sia non solo piú forte, ma faccia eziandio gli uomini piú forti e piú faticosi che la Francia non è atta a fare. È la Francia, come abbiamo detto, quasi tutta pianura, perché, se ben si sale e si scende spesso, le ascese e le discese sono sempre facili e lievi, e molte volte a pena sensibili; ove l'Italia è partita quanto dura la sua lunghezza dall’Apennino, e di qua e di là ha il piano talor largo e aperto, talor distinto e compartito da colline e da monticelli. La quale mescolanza di piano e di monte rilieva non poco al valore de gli abitatori, percioché per sua natura (eccettuo sempre la disciplina) gli uomini che albergano ne’ luoghi piacevoli e piani sono non dirò imbelli, ma mansueti e pacifici, e gli altri abitatori de’ monti hanno natura robusta e bellicosa; e gli uni e gli altri, quando siano vicini fra loro, danno e ricevono vicendevolmente alcuni benefici: perché questi porgono aiuto d’armi e di forze, quelli di vettovaglie e d’industria d’arti, e di civiltà di costumi, di maniera che congiungendosi la mansuetudine con la ferocità, viene a farsene un maraviglioso temperamento, quale noi veggiamo ne gli italiani: ove ne’ luoghi totalmente alpestri e malagevoli, e separati dal commercio del piano, si trova la gagliardia, e la ferità scompagnata da ogni umanità e industria civile. […]</p>
+            <p>[titre 2]<lb/>
+                Seguita la bellezza del paese. Certo, in quanto all'amenità che procede da' fiumi, giudico io la Francia alquanto superiore all'Italia; ma non concorro già nell'opinione di coloro da’ quali la vaghezza di questi paesi è tanto dilettevole giudicata, perché non credo (ché in ciò non do tanta fede al mio giudicio, che non so quanto sia buono, quanto al senso medesimo) che la nostra vista possa dilettarsi nell’asprezza d’un paese, nel quale ella trascorra senza ritegno alcuno; anzi provo in me stesso che gli occhi si compiacciono della diversità de gli oggetti e che godono che gli sia interrotto il passo da’ colli e dalle valli e da’ virgulti e da gli arbori; e che piú la sterilità e rigidezza dell’Alpi, facendone paragone alla vaghezza de gli altri spettacoli, suole molte fiate riuscire piacevolissima: le quali condizioni non trovo fra’ paesi che ho visti, se non in alcune parti della Borgogna e in quella parte del Lionese che con lei è congiunta. Né per altro la pittura, saggia imitatrice della natura, mescola l’ombra a i colori, se non perché con la comparazion di questo oscuro i colori maggiormente si spicchino, e appaiano piú vivaci e piú rilevati. Onde io per me stimo che chiunque loda quella nuda solitudine, e quella semplice conformità che si vede nel gran camino tutto e nella campagna e ne’ contorni di Parigi e ne’ paesi piú vicini a lui della Normandia e nella Piccardia, loderebbe anco non le pitture del Buonaroto o di Raffaelo, ma quelle piú tosto ove maggior copia di porpora o di azzurro oltramarino fosse disteso. Ben è vero che io intendo maraviglie del paese di Lorena e della Provenza; ma se a questi tali si possono contraporre la riviera di Salò e di Genova, e quel tratto di spiaggia che si stende da Gaeta a Reggio di Calabria, tanto celebrate da gli scrittori, ne rimetto la sentenza a coloro che gli uni e gli altri hanno visti e considerati. A me però giova di credere che non senza altra cagione i poeti, soprani giudici delle bellezze delle cose, fingessero che ’l mar napolitano fosse albergo delle Sirene; ma ovunque sia il vantaggio de’ particolari, nell’universale oserò di dire che la natura volse dentro a’ confini d’Italia mostrare un picciolo ritratto dell’universo; e per questo ciò che ella aveva sparso e disseminato in varie parti del mondo, quivi tutto dentro un breve spazio ricolse e compartí: onde, se vaga è la varietà, vaghissima oltre a ciascun’altra è l’Italia.  [...]</p>
+            <p>[titre3]<lb/>
+                Ma, per non tacere di tutte, parlerò della maniera de gli edifici, come di parte importante molto; e che con altra maestria e altra leggiadria non siano edificate le città italiane, non è chi dubiti. Taccio della fortezza delle muraglie pubbliche, perché questo medesimamente è chiaro. In quanto alle case de’ particolari, lascio stare che queste di Francia siano per l'universale di legno e senza giudicio alcuno di architettura fabricate: io non trovo in loro quella commodità della quale erano lodate, se però fra i commodi non si ripongono le scale lumache, le quali con loro strettissimi rivolgimenti fanno girare la testa attorno. Aggiungi che le camere sono per lo piú scure e malinconiche; e aggiungi che non vi è alcuna continuazione di stanze che faccia commoda forma d’appartamento. Tali sono ordinariamente le case de privati.<lb/>
+                Ma mirabile è veramente la Francia per le chiese, cosí per lo numero di esse, che è quasi innumerabile e nelle città e nelle campagne, come per la grandezza e magnificenza di ciascuna: indicio certissimo dell’antica divozione di questa provincia. Ma ben che le chiese abbiano del ricco e del sontuoso, vi si ammira piú tosto le spese di chi le fondò che vi si lodi l’arte dell’architetto: percioché l’architettura è barbara, e si conosce che è stato avuto solo riguardo alla sodezza e alla perpetuità, e niente all’eleganza e al decoro; oltre di ciò, quasi tutte sono occupate dal coro, il quale essendo collocato nel mezzo delle chiese impedisce la vista, né lascia che la grandezza di quella possa unitamente essere considerata. Non vi è poi opera di pittura e di scoltura se non rozza e disproporzionata, se forse tra le pitture non vogliamo porre le finestre di vetro colorite ed effigiate, le quali in moltitudine grandissima sono degne d’ammirazione non che di lode, cosí per la vaghezza e vivacità de’ colori, come anco per lo disegno e artificio delle figure. E in questa parte hanno i francesi che rimproverare gl’italiani, perché l'uso dell’arte de’ vetri, che presso noi è principalmente in pregio per pompa e per delicia de’ bevitori, è da loro impiegata nell’ornamento delle chiese di Dio e nel culto della religione. Né minor vaghezza aggiungono alle chiese di Francia i campanili, i quali (sí come anco le chiese) sono coperti d’una sorte di pietra o di tufo che, imitando il piombo naturalissimamente, fa una apparenza molto vaga e di spesa molto maggiore. Concludo in somma che quanto le chiese di Francia avanzano nel numero e ne la grandezza di fabriche massiccie e durabili, tanto le nostre sono superiori nell’architettura e nell’ornamento de’ quadri e delle statue: parlo in universale: ché, chi a’ particolari vorrà aver riguardo, non è dubio che in quella parte ancora che pertiene alla magnificenza e alla grandezza de gli edifici, il domo di Milano, e forse alcun’altra d’Italia, trapassa tutte le chiese di Francia delle quali io ho notizia, e in particolare questa tanto celebrata di Nostra Dama di Parigi.</p>
+            <p>[titre4?]<lb/>
+                Ma poi che siamo condotti nella menzione di Parigi, non vi dispiaccia, signor conte, che io traviando ricerchi se alcuna città d'Italia è tale che meriti di essergli paragonata. Né parlerò di Roma o di Napoli, perché quella venerabile per la maestà del pontificato e per le vestigie dell’antica grandezza, e questo chiarissimo per la piacevolezza e commodità del sito, e per la moltitudine de’ baroni e de’ cavalieri, sono però cosí in ogni cosa dissimiglianti da Parigi che non possono venire a questa comparazione. Milano, che piú gli s’assomiglia, le cede nondimeno infinitamente, così di frequenza di abitatori e di moltitudine di mercanzie e di ricchezze, come ancor di vaghezza e di opportunità di sito, non essendo egli diviso da una riviera grande e navigabile, come è Parigi. Ma forse non è Venezia indegna d'esserle agguagliata: percioché, se ben ell'è minor di circuito e men copiosa di persone e meno ricca di mercanzie, è però molto piú riguardevole per moltitudine di palagi e di edifici superbissimi, per la quantità delle navi, delle galee e de gli altri legni da guerra e da carico, e per la qualità del sito, il quale avanza l’altre meraviglie. È Parigi poco forte di mura; né già possono dir i parigini (uomini oltre a tutti gli altri vilissimi) ciò che dissero gli Spartani: il petto de gli uomini esser la fortezza della città. Ma il sito di Venezia, moníto dalla providenza della natura, assicura da tutti gli assalti e da tutte l’ossidioni quella città: sí che contraponendo il peso di quelle qualità nelle quali Parigi e Venezia o perde l’una dall’altra o è superiore, difficil cosa è conoscere quale dia alla bilancia il crollo maggiore. Crederei bene che chi potesse sottoporre, quasi in un teatro, l’una e l’altra di questa città a gli occhi di persona straniera ma giudiciosa, maggior maraviglia prenderebbe quel tale dalla vista di Venezia che di Parigi. Ma noi, per lo fastidio e per lo disprezzo in che ci sono le cose nostre, ammiriamo le pellegrine; e altri, peravventura vinto dall’affezione che porta al paese nativo, l’antepone a tutti gli altri: nel numero de’ quali io dubito non esser posto parlando contrario all'opinion de’ molti.</p>
+        </body>     
+        
+    </text>
+</TEI>

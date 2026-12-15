@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+  schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="fra">LA SANTA CASA DE LORETTE DANS LES YEUX D’UNE PRINCESSE PROTESTANTE — Mémoires et lettres de voyage de Sophie de Hanovre</title>
+                <author ref="#SophieDeHanovre">Sophie de Hanovre</author>
+                <respStmt>
+                    <name>Béatrice Pascale</name>
+                    <resp>Encodage</resp>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <publisher></publisher>
+                <pubPlace></pubPlace>
+                <date></date>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl>
+                    <author ref="#SophieDeHanovre">Sophie de Hanovre</author>
+                    <title xml:lang="fra">Mémoires et lettres de voyage de Sophie de Hanovre</title>
+                    <editor>
+                        <persName>Dirk Van der Cruysse</persName>
+                    </editor>
+                    <editor>
+                        <persName>Adeline Lionetto</persName>
+                    </editor>
+                    <publisher>Fayard</publisher>
+                    <pubPlace>Paris</pubPlace>
+                    <date when="1990">1990</date>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <creation>
+                <date></date>
+            </creation>
+            <langUsage>
+                <language ident="fra"/>
+            </langUsage>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <front>
+            <titlePage type="titre">
+                <docTitle>
+                    <titlePart type="main">Mémoires et lettres de voyage de Sophie de Hanovre</titlePart>
+                </docTitle>
+                <byline>
+                    <docAuthor ref="#SophieDeHanovre">Sophie de Hanovre</docAuthor>
+                </byline>
+                <docImprint>
+                    <pubPlace>Paris</pubPlace>
+                    <publisher>Fayard</publisher>
+                </docImprint>
+                <docDate when="1990">1990</docDate>
+            </titlePage>
+        </front>
+        <body>
+   <p>
+    Mémoires et lettres de voyage de Sophie de Hanovre, édités, présentés et annotés par Dirk Van der Cruysse, <persName ref="#ParisMythologie">Paris</persName>, Fayard, <date when="1990">1990</date>.
+   </p>
+   <p>
+    Comme je me rendis avec M. le duc dans cette prétendue sainte chapelle de la dame au nez cassé, il y avait une si grande quantité de lampes, que la fumée et l’ardeur de l’huile me fit mal au cœur. J’étais obligée de sortir pour me remettre et m’asseoir à l’église qui entoure la sainte chapelle. Un des officiers de <persName ref="#Marie">la Vierge</persName> m’accosta et me dit que c’était peu de chose pour elle de remettre une tête coupée, mais qu’un homme sviscerato qui tenait toutes ses entrailles entre ses mains en avait été guéri dans un instant. Comme j’étais remise, la curiosité me fit entrer une seconde fois auprès de <persName ref="#Marie">la Vierge</persName>. On me montra un portrait qu’on disait être de la main de <persName ref="#SaintLuc">saint Luc</persName>. Si cela était vrai, il était fort méchant peintre. Ensuite je vis les écuelles dans lesquelles Notre Seigneur avait mangé étant petit. Je fis sortir de son sérieux le prêtre qui les montra en le regardant fixement, d’une manière qu’il vit bien que je n’en croyais rien. Il avait assurément sujet de rire de ce qu’il pouvait gagner de l’argent d’une manière si facile. Il y avait dans cette maison un grand ange d’argent de la grandeur d’un homme, qui se tournait vers <persName ref="#Marie">la Vierge</persName> ; il tenait le Dauphin de <placeName ref="#France">France</placeName> sur les bras. La reine Anne d’<placeName ref="#Autriche">Autriche</placeName> en avait fait présent à <persName ref="#Marie">la Vierge</persName> avec ces paroles écrites en grandes lettres : « De vous je l’ai eu, à vous je le rends. » J’y vis aussi un cœur de diamants de la reine d’<placeName ref="#Angleterre">Angleterre</placeName> <persName ref="#Marie">Marie</persName> de Bourbon, avec ces paroles : « Parce que je l’aime, je vous le donne. »
+    <lb/>
+    Je n’ai pas trouvé le trésor de <persName ref="#Marie">la Vierge</persName> si riche que celui de Saint-<persName ref="#Bacchus">Denis</persName>. La raison est que le pape en fait souvent fondre les meilleures pièces, et l’on me disait que cette même année il en avait vendu pour cent mille écus pour acheter des terres pour <persName ref="#Marie">la Vierge</persName>, pour mieux entretenir sa cour. Car elle a tous ses officiers et son carrosse à six chevaux, dont elle ne se servit pourtant pas pour sortir du lieu où elle est. Car pour avoir voulu rester toujours à <placeName ref="#Loreto">Lorette</placeName>, elle avait commandé aux anges de l’y porter, qui volèrent avec elle et toute sa maison de Jérusalem jusqu’à <placeName ref="#Loreto">Lorette</placeName>, à ce que la légende dit.
+   </p>
+   <p>
+    Lettre écrite de <placeName ref="#Rome">Rome</placeName>, le 1er de novembre <date when="1664">1664</date>, à son frère l’électeur palatin Karl Ludwig
+   </p>
+   <p>
+    […]
+    <lb/>
+    Il faut à présent que je vous raconte un peu les raretés que j’ai vues dans mon voyage. Nous arrivâmes le soir fort tard à <placeName ref="#Loreto">Lorette</placeName> et le lendemain, après avoir bien dormi et bien mangé […], nous allâmes faire la visite à la <persName ref="#Marie">Madonna</persName> dans sa maison qui était toute remplie de lampes d’or et d’argent, dont la fumée me pensait étouffer, car j’étais trop bonne huguenote pour vouloir donner de mon encens à <persName ref="#Marie">la Vierge</persName>. Et ne pouvant respirer l’air ni par en haut ni par en bas, je me serais sans doute évanouie si je ne fusse allée au temple avec mon encensoir, ce qui était plus convenable à ma religion, ayant été pratiquée par vous du temps passé comme un exemple de piété.
+    <lb/>
+    En attendant, je considérais la belle maison de marbre qui est à l’alentour de la Santa Casa, dont les statues sont admirables, et après je rentrais dans la petite maison pour achever ma visite. <persName ref="#Marie">La Vierge</persName> était toute noire de fumée ; il n’y avait que son nez un peu blanc et cassé pour avoir touché tant de médailles et de chapelets. On disait qu’elle avait été faite de la main de <persName ref="#SaintLuc">saint Luc</persName>, comme aussi un portrait qu’il y avait de Notre Seigneur. Si cela est vrai, il est fort méchant sculpteur et peintre ! Les moindres miracles qui arrivent en ce lieu-là, à ce qu’ils disent, c’est de remettre des têtes entièrement coupées et guérir des personnes qui portaient leurs entrailles dans la main. Mais celui que j’y trouve le plus grand, c’est de voir que tant de sots et tant de sottes lui donnent de très beaux présents.
+    <lb/>
+    J’allais voir son trésor où je trouvais entre autres belles choses le cœur de la reine d’<placeName ref="#Angleterre">Angleterre</placeName> d’or et de diamants qui s’ouvrait, où on la vit admirablement bien faite en émail avec son cœur brûlant dans la main, qu’elle présentait à <persName ref="#Marie">la Vierge</persName> avec ces mots latins : « Parce que je l’aime, je vous le donne. » Tout le trésor ensemble n’est pas de si grande valeur comme l’on dit, car la dite dame est fort ménagère et vend souvent des pierreries et de la vaisselle pour acheter des terres, et depuis peu elle en a eu pour cent et vingt mille écus.
+   </p>
+  </body>
+    </text>
+</TEI>

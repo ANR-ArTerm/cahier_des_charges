@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<?xml-model href="../tei_arterm.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../../corpus/tei_arterm.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude">
  <teiHeader>
   <fileDesc>
@@ -8,24 +8,24 @@
     </title>
     <author ref="#RobertDeCotte">Robert de Cotte</author>
    </titleStmt>
-   <publicationStmt>
+    <respStmt>
+               <name>Jean Potel</name>
+               <resp>Edition</resp>
+            </respStmt> <publicationStmt>   
+     <publicationStmt>
+                <publisher>ArTerm</publisher>
+                <date when="2026">2026</date>
+            </publicationStmt><publicationStmt>
     <p/>
-   </publicationStmt>
+
    <sourceDesc>
     <bibl/>
    </sourceDesc>
   </fileDesc>
   <profileDesc>
-   <xi:include href="../IndexPersonnes.xml" xpointer="element(/1/1)"/>
-   <xi:include href="../IndexLieux.xml" xpointer="element(/1/1)"/>
+   <xi:include href="../../corpus/IndexPersonnes.xml" xpointer="element(/1/1)"/>
+   <xi:include href="../../corpus/IndexLieux.xml" xpointer="element(/1/1)"/>
   </profileDesc>
-  <encodingDesc>
-      <editorialDecl>
-        <correction status="medium" method="silent">
-          <p>édition muse</p>
-        </correction>
-        </editorialDecl>
-      </encodingDesc>
  </teiHeader>
  <text>
   <body>

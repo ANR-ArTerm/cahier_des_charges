@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-model href="../tei_arterm.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude">
   <teiHeader>
@@ -22,7 +22,7 @@
         <pubPlace>Paris</pubPlace>
         <date when="2028">2028</date>
         <availability>
-          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">ArTerm Copora © 2028 by ArTerm ANR is licensed under CC BY-NC-SA 4.0.</licence>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">ArTerm Corpora © 2028 by ArTerm ANR is licensed under CC BY-NC-SA 4.0.</licence>
         </availability>
       </publicationStmt>
       <sourceDesc>
@@ -66,7 +66,7 @@
     </profileDesc>
   </teiHeader>
   <text>
-    <linkGrp type="intertextuality"><link target="#BAR_PP_L2_L2C1_P3 #VIG_RDCOTLM_P15" n="0.8231"/><link target="#BAR_PP_L6_L6C1_P3 #VIG_RDCOTLM_P15" n="0.8156"/><link target="#DUB_PP_L2_L2C6_P2 #VIG_RDCOTLM_P15" n="0.8096"/><link target="#DUB_PP_L3_L3C34_P2 #VIG_RDCOTLM_P15" n="0.8063"/><link target="#I111 #VIG_RDCOTLM_P15" n="0.8031"/></linkGrp><front>
+    <front>
       <titlePage>
         <pb n="13"/>
         <figure type="ornement"/>

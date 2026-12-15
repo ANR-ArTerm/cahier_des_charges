@@ -1,0 +1,352 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+  schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="fra">Les Illustres Observations antiques du seigneur Gabriel Symeon
+                    Florentin. En son dernier voyage d’Italie l’an 1557</title>
+                <respStmt>
+                    <name>Béatrice Pascale</name>
+                    <resp>Encodage,Relecture</resp>
+                </respStmt>
+            </titleStmt>
+            <editionStmt>
+                <!--On indique ici des informations sur l'édition et le cadre dans lequel elle se place (ex première édition numérique, dans le cadre d'un projet, etc.)-->
+                <edition><!--Description du projet et contexte de l'édition--></edition>
+            </editionStmt>
+            <publicationStmt>
+                <!--Ajouter ici les infos relatives à l'édition électronique : date de publication, éditeur, licence-->
+                <publisher><!--Nom de l'organisme responsable de la publication ou de la distribution--></publisher>
+                <pubPlace>Paris</pubPlace>
+                <date when="2028">2028 ?</date>
+                <!--Date de publication du corpus et du site à la fin de l'ANR ?-->
+                <availability>
+                    <licence target="a completer"/>
+                    <!--Ajouter ici la licence-->
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <!--Informations bibliographiques sur la source à partir de laquelle l'édition numérique a été produite-->
+                <bibl><!--Cette section correspond à la référence bibliographique du document-->
+                    <author ref="a completer"><!--Nom de l'auteur--></author>
+                    <title xml:lang="fra"><!--Titre de l'oeuvre--></title>
+                    <publisher>
+                        <persName ref="#PrenomNomEditeur"
+                        ><!--Nom de l'éditeur--></persName><!--Autres informations sur l'éditeur, le cas échéant--></publisher>
+                    <pubPlace><!--Lieu de publication--></pubPlace>
+                   <!-- <date when="date"><!-\-Date de publication-\-></date>-->
+                </bibl>
+               <!-- <msDesc>
+                    <!-\-Cette section correspond à la desciption de l'imprimé original-\->
+                    <msIdentifier>
+                        <!-\- Informations requises pour identifier le document-\->
+                        <country><!-\-Nom du pays dans lequel le document est conservé-\-></country>
+                        <settlement><!-\-Nom de la ville dans laquelle le document est conservé-\-></settlement>
+                        <institution><!-\-Nom de l'institution dans laquelle le document est conservé-\-></institution>
+                        <repository><!-\-Nom du dépot ou département dans lequel le document est conservé-\-></repository>
+                        <idno><!-\-Identifiant standardisé, par exemple l'identifiant ark pour les documents conservés à la BnF-\-></idno>
+                    </msIdentifier>
+                    <msContents>
+                        <!-\-Cette section est réservée à la description du contenu intellectuel du document-\->
+                        <summary><!-\-Informations diverses sur le contenu, l'histoire, la mise en page, etc. du document-\-></summary>
+                    </msContents>
+                </msDesc>-->
+            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <!--On inclut ici les index des personnes et des lieux du projet-->
+            <!--<xi:include href="IndexPersonnes.xml" xpointer="element(/1/1)"/>
+            <xi:include href="IndexLieux.xml" xpointer="element(/1/1)"/>-->
+        </profileDesc>
+    </teiHeader>
+    <text>
+        
+        <front>
+            <titlePage type="titre">
+                <docTitle>
+                    <!--Titre du document tel qu'il apparait sur la page de titre-->
+                    <titlePart type="main"><!--Titre principal de l'ouvrage--></titlePart>
+                    <titlePart type="sub"><!--Sous titre s'il existe--></titlePart>
+                </docTitle>
+                <byline><!--Informations sur l'auteur--><docAuthor ref="#PrenomNomAuteur"
+                        ><!--Nom de l'auteur tel qu'il apparait sur la page de titre, ex : P. MONIER--></docAuthor><!--Autres informations sur l'auteur, ex : Peintre du Roi et Professeur en l’Académie Roiale de Peinture et Sculture.--></byline>
+                <!-- <figure type="ornement" source=""/>-->
+                <!--Si nécessaire-->
+                <docImprint>
+                    <!--Informations relatives à l'édition et à l'éditeur--> A
+                    <pubPlace>Lyon</pubPlace>
+                    <publisher>Jean de Tournes</publisher>
+                    <pubPlace><!--Si nécessaire, précisions sur le lieu d'édition--></pubPlace>
+                </docImprint>
+                <docDate when="1558">1558</docDate>
+                <imprimatur><!--Mention autorisant la publication de l'ouvrage type 'Avec Privilege de Sa Majesté'--></imprimatur>
+            </titlePage>
+            
+            <!-- Exemple
+        <front>
+			<figure type="gravure" source="https://prod-arkindex-iiif.europe.iiif.teklia.com/iiif/2/ee88c0f5-211c-4508-8c13-242ee2272eed/1141,136,2003,3268/max/0/default.jpg"/>
+			<titlePage type="titre">
+				<docTitle>
+					<titlePart type="main"><hi rend="capitals">HISTOIRE <lb/> DES ARTS QUI ONT RAPORT AU DESSEIN, <lb/> DIVISEE EN TROIS LIVRES</hi></titlePart>
+					<titlePart><hi rend="capitals">OÙ IL EST TRAITÉ DE SON ORIGINE</hi>, de son Progrés, de sa Chute, et de son Rétablissement. Ouvrage utile au public pour savoir ce qui s’est fait de plus considerable en tous les ages, dans la Peinture, la Sculture, l'Architecture et la Gravure; et pour distinguer les bonnes manieres des mauvaises.</titlePart>
+				</docTitle>
+				<byline>Par<docAuthor ref="#PierreMonier"> P. MONIER</docAuthor> Peintre du Roi et Professeur en l’Académie Roiale de Peinture et Sculture.</byline>
+				<figure type="ornement" source="https://prod-arkindex-iiif.europe.iiif.teklia.com/iiif/2/7b568a57-4004-4aee-aef7-b1689a9d3adf/1566,2050,1097,577/max/0/default.jpg"/>
+				<docImprint>
+					A <pubPlace>PARIS</pubPlace>, <lb/><publisher>Chez PIERRE GIFFART, Libraire et Graveur du Roi</publisher>,<pubPlace>rue S. Jacques à l’Image sainte Therese, vis-à-vis S. Yves.</pubPlace>
+				</docImprint>
+				<docDate when="1698">M DC. LXXXXVIII.</docDate>
+				<imprimatur>Avec Privilege de Sa Majesté.</imprimatur>
+			</titlePage> -->
+        </front>
+        
+        <body>
+            
+            <div xml:id="extrait1">
+                <head>Extrait 1 (<placeName>Vienne</placeName>, <placeName>Valence</placeName>, <placeName>Avignon</placeName>), p. 13-15</head>
+                
+                <p>J’en vis plusieurs autres avec les vestiges d’un temple carré, soutenu par plusieurs colonnes, fort anciennes que j’eusse volontiers fait retirer au naturel : mais la presse d’aller ne me donna loisir de ce faire, pensant aussi trouver quelque chose à Valence, où je ne sus onques voir sinon la portraiture <note> Le dessin : Symeoni évoque la fresque dont nous parlons plus bas.
+                </note> et le demeurant <note>Les restes</note> de quelques os du Géant Buart <note> Il s’agit d’une curiosité de la ville de Valence durant l’Ancien Régime. En 1456, un frère dominicain trouva de grands ossements d’un animal préhistorique qui avaient été mis à jour par une crue du Mialan, rivière coulant sur la rive droite du Rhône. Leur taille (quinze coudées, soit sept mètres et demi) fit croire qu’il s’agissait des restes d’un géant : Briard ou Buardus. Le cloître du couvent des Dominicains accueillait une partie de ces fossiles ainsi qu’une fresque représentant le squelette dans son ensemble.
+                </note>, haut de quinze coudées, jadis découvert par la pluie, et trouvé enterré au long du Rhône par un moine, ainsi qu’il se promenait disant ses heures.
+                    Mais que dirons-nous d’une si bonne ville que celle d’<placeName>Avignon</placeName> ? Là où je ne trouvai chose quelconque antique, sinon depuis deux cents ans en çà le sépulcre de Laure, découvert par commandement du feu roi François, et une sienne médaille de plomb, que l’on trouva sous son chef lorsqu’elle fut désenterrée, de laquelle je pris le double tel que l’on voit par la présente figure.</p>
+                
+                <p><objectName>Medaille de <persName>Laure</persName></objectName>, en <placeName>Avignon</placeName> <note> Dans l’ouvrage, Symeoni fait reproduire cette médaille où une femme tient un phylactère portant l’inscription M.L.A.L. Note inutile si gravure reproduite ?
+                </note></p>
+                            
+                <p>En ce lieu rien ne parlait à l’entour de sa sépulture, sinon ces vers, composés par le noble esprit dudit roi ; lesquels combien que je pense avoir vu imprimés <note> Les vers royaux ont été rapportés dans le paratexte des éditions signées par Jean de Tournes du Il Petrarca en 1545, 1547 et 1550. Il est très probable que Symeoni fasse allusion à celles-ci.
+                </note>, si est ce qu’ils méritent d’être encore un coup remis en lumière.</p>
+                <p>En petit lieu compxrins vous pouvez voir
+                    Ce, qui comprent beaucoup par renommee.
+                    Plume, labeur, la langue, &amp; le savoir
+                    Furent vaincuz par l’amant de l’aymee.
+                    O gentil’ame estant tant estimee,
+                    Qui te pourra louer qu’en se taisant ?
+                    Car la parole est toujours reprimee,
+                    Quand le subiet surmonte le disant.
+                </p>
+                <p>Ces vers me donnèrent courage d’en mettre d’autres toscans en un tableau, renouvelant ainsi la mémoire de la dame, et l’amour de Pétrarque.</p>
+                <p>Sonetto à M. Laura .</p>
+                <p>Alma leggiadra, il cui corporeo velo
+                    Trovò si bello il Fiorentino Poëta,
+                    Ch’<persName>Enea</persName> spregiando, <persName>Hesiodo</persName> &amp; <persName>Dameta</persName>,
+                    Di tè cantò pien d’amoroso zelo.
+                    Com’ei viva t’ornò, poi morta in cielo
+                    Pose, &amp; con faccia mesta &amp; talhor lieta
+                    Hor rise, hor piante, fra timore &amp; pieta,
+                    Bramoso non cangiar natura &amp; pelo.
+                    Cosi io, vago di quel, che à lui si piacque, 
+                    Della tua dico, &amp; immortal sua gloria, 
+                    Et che vosco ogn’hor viva anco il mio nome.
+                    Con l’arte istessa, che t’honora &amp; come, 
+                    Et che meco, &amp; con lui sovr’ Arno nacque,
+                    Lascio qui di noi tre nuova memoria. <note> « Sonnet à M. Laure. Âme gracieuse, dont le voile corporel parut si beau au Poète florentin, que méprisant Énée, Hésiode et Damète, il te chanta plein d’un zèle amoureux. Vivante il t’honora, puis morte, au ciel te plaça, le visage tantôt triste, tantôt joyeux, parfois riant, parfois pleurant entre crainte et piété, avide de ne changer ni de nature ni d’un poil. Ainsi moi, épris de ce qui lui plut, je dis ta gloire et son immortalité, et que mon nom vive à jamais avec vous. Avec le même art qui t’honore et naquit sur l’Arno avec lui et moi, je laisse ici de nous trois une nouvelle mémoire. »
+                    </note></p>
+                
+                <p>
+                    <foreign xml:lang="lat">D.O.M.S.
+                    ET MEMORIAE AETERNAE,
+                    D. LAVRAE, CVM PVDICI-
+                    TIA TVM FORMA FOE-
+                    MINAE INCOMPARABILIS,
+                    QVAE ITA VIXIT, VT
+                    EIVS MEMORIA NVLLO
+                    SAECVLO EXTINGVI
+                    POSSIT.
+                    RESTITVIT VETE-
+                    RVM MONVMENTO-
+                    RVM PEREGRINVS
+                    INDAGATOR
+                    Gabriel Symeonus Flor. IIII.
+                    Idus Apriles.
+                    M. D. LVII<note> « À Dieu très bon, très grand, saint, et à la mémoire éternelle de Dame Laure, femme incomparable par sa chasteté et sa beauté, qui vécut de telle manière que sa mémoire ne pourra jamais s’éteindre, en aucun siècle. Le pèlerin chercheur de monuments anciens, Gabriel Symeoni, florentin, le 10 avril 1557 a restauré. »
+                        Cette inscription n’est pas une simple « inscription de papier », et Symeoni fut bien l’instigateur d’une rénovation de la tombe de Laure dont la date de restauration ne fut pas 1557 mais 1558, comme le prouve le texte consigné par Pierre François Sweerts, Selectae christiani orbis deliciae ex urbibus, templis, bibliothecis, et aliunde per Franciscum Sweertium F. Antverpiensem, Cologne, sumptibus Bernardi Gualteri, 1608, p. 650. L’inscription originale rapportait aussi le souvenir d’Antoine IV Duprat et de Christophe d’Alègre, compagnons de Symeoni en direction de l’Italie. Ainsi, le Florentin accomplissait le royal dessein en faisant restaurer la tombe de Laure.
+                    </note></foreign>
+                </p>
+                
+            </div>
+            
+            <div xml:id="extrait2">
+                
+                <head>Extrait 2 (Rimini, Ravenne), p. 72-73</head>
+                
+                <p>Là je vis aussi un arc triomphal <note> L’arc d’Auguste à Rimini fut édifié au premier siècle av. J.-C.
+                </note>, et en divers lieux plusieurs choses antiques, desquelles je n’eus loisir de prendre et porter le double <note> La copie. Symeoni s’excuse de ne pas avoir reproduit l’arc de triomphe de Rimini et d’autres antiques des environs.
+                </note>avec moi ; mais parti de là, et arrivé assez de bonne heure à <placeName>Ravenne</placeName>, me mis à l’enquête, et trouvai en premier lieu le sépulcre de <persName>Dante</persName>.</p>
+                
+                
+                <p><placeName>Ravenne</placeName></p>
+                
+                <p>Tombeau de <persName>Dante</persName> poète et philosophe florentin</p>
+                
+                <p><foreign xml:lang="lat">IVRA Monarchiæ, superos, Phlegethonta, Lacusque,
+                    Lustrando cecini, uoluerunt fata quousque
+                    Sed quia pars cessit melioribus hospita castris,
+                    Actoremque suum petiit felicior astris,
+                    Hic claudor Danthes patriis extorris ab oris,
+                    Quem genuit parui Florentia mater amoris.</foreign>
+                </p>
+                
+                <p>Je pris certes grand plaisir, voyant que ce bon poète (lequel, comme je présuppose, dut faire lui-même son épitaphe) trouva bon de rimer encore en sa poésie latine ; à la fin de laquelle appelant <placeName>Florence</placeName> mère de peu d’amitié, il me fit souvenir d’un sonnet, que jadis je laissai devant son image, lequel combien qu’il fût depuis parmi d’autres imprimé à <placeName>Venise</placeName>, je l’ai toutefois voulu ici renouveler, comme matière conforme à la conclusion du susdit épitaphe.
+                </p>
+                
+                <p>Sonnetto à <persName>Dante</persName></p>
+                
+                <p>Spirto diuin di cui la bella Flora
+                    Hor loda quel che già teneva à vile,
+                    La pura fede tua, l’opra sottile
+                    Che lei di gloria et te di vita honora.
+                    
+                    Ecco, me, lasso, à te simile anchora
+                    Nel cercar nuoua Patria, et mutar stile,
+                    Ch’inuidia ogni alma nobile et gentile
+                    Cosi persegue insino all’ultima hora.
+                    
+                    Doglianci insieme ! Tu di grembo à Giove,
+                    Qui in questo uiuer io noioso et duro,
+                    Doue in pregio è, miglior chi peggio è nato.
+                    
+                    Et facciam fede al Secolo futuro,
+                    Tu qui con l’ossa, io con la uita altroue,
+                    Ch’huom di uirtù poco alla Patria è grato.
+                </p>
+                
+            </div>
+            
+            <div xml:id="extrait3">
+                
+                <head>Extrait 3 (<placeName>Padoue</placeName>), p. 87-89 </head>
+                
+                <p>À <placeName>Padoue</placeName> donc je vis aussi une salle beaucoup plus belle que celle du <objectName>Palais de <placeName>Paris</placeName></objectName> : car elle est plus large, plus haute, et plus longue, et d’autant plus admirable, qu’il n’y a pilier quelconque pour la soutenir, et qui empêche ceux qui se promènent d’un côté et d’autre ; à un bout de laquelle j’avisai la tête antique de marbre de <persName>Tite Live</persName>, avec ces deux épitaphes.
+                </p>
+                
+                <p><placeName>Padoue</placeName></p>
+                
+                <p><foreign xml:lang="lat">V. F.
+                    TITVS LIVIVS
+                    LIVIÆ T. F.
+                    QVARTÆ. L.
+                    HALYS.
+                    CONCORDIALIS
+                    PATAVI
+                    SIBI ET SVIS
+                    OMNIBVS.
+                    OBIIT IIII. TIBERII CÆS. AN-
+                    NO NATVS LXXXVI. ANNOS.
+                    
+                    OSSA
+                    TITI LIVII PATAVINI
+                    VNVS OMNIVM MOR-
+                    TALIVM IVDICIO DI-
+                    GNI, CVIVS PROPE IN-
+                    VICTI CALAMO PO-
+                    PVLI RO. RES GESTÆ
+                    CONSCRIBERENTVR.
+                    
+                    M. ALLENIVS M.
+                    F. FAB. CRASSVS
+                    CÆSONIVS TR.
+                    MIL. PRÆF. FABR.
+                    IIII. VIR.
+                    
+                    Q. POMPONIVS Q. F.
+                    FABIVS SEVERVS SIBI
+                    ET LIBERTIS OMNIBVS
+                    T. F. I. H. M. H. N. S.</foreign>
+                </p>
+                
+                <p>
+                    Je crois que j’eusse trouvé et vu illec encore plusieurs autres belles choses, comme le palais, avec la <objectName>statue d’<persName>Hercule</persName> du <persName>seigneur Mantoue</persName></objectName>, et l’autre <objectName>statue de cuivre à cheval de <persName>Barthelelemy de Bergame</persName></objectName>, faite de la main de Donatel Florentin, non guère moins bon ouvrier que Michelange, n’eût été que j’étais pressé d’aller à Ferrare, là où je trouvai (combien que la ville ne soit des plus anciennes) le présent épitaphe au pied de deux figures en un tableau de marbre, à l’entrée de la <placeName>place des Cordeliers</placeName>.
+                </p>
+                 
+            </div>
+            
+            <div xml:id="extrait4">
+                
+                <head>Extrait 4 (Meudon, Anet), p. 95-100</head>
+                
+               <p>
+                   Retourné à la fin à <placeName>Lyon</placeName>, et de <placeName>Lyon</placeName> à <placeName>Paris</placeName>, me prit envie de visiter la <objectName>Grotte admirable</objectName>, et tant d’autres belles choses faites par votre commandement à <placeName>Meudon</placeName> ; auquel lieu voyant si grand nombre de statues et marbres antiques, je ne l’eusse su plus honorablement saluer et louer que en disant : <foreign xml:lang="lat">VIVE ROMA RESVRGENS</foreign>.
+                 
+               </p>
+               <p>
+                   Partant ainsi de votre maison, et me retrouvant près du chemin d’<placeName>Anet</placeName> (car de tout temps j’ai été amateur et curieux d’avoir et voir toutes choses exquises et rares) je me transportai jusque-là, où (il ne faut pas mentir) je fis une conclusion, après avoir tout vu, que la <objectName>maison dorée de Néron</objectName> n’eût su être plus riche ni plus belle. Et par ce que j’aperçus leans une fontaine qui ne parlait point, comme tout le demeurant faisait, et qu’en la basse galerie du grand jardin étaient quelques places vides, j’entrepris en passant mon temps de faire la fontaine parler, et remplir la galerie de semblables devises.
+                   
+               </p>
+                
+                <p><objectName>Fontaine d’Anet</objectName> qui parle.</p>
+                
+                <p>Sens moral.
+                </p>
+                
+                <p>Aneta Ninfa era io leggiadra &amp; bella
+                    Piu di quante seguian l’alma Diana :
+                    Fecemi nuovo amor da lei rubella
+                    Per seguitar cosa mortale &amp; vana. 
+                    Cosi fuggendo in questa parte e ’n quella
+                    La Dea mi giunse, qui poco lontana.
+                    Mutommi in fonte, onde la fama hor vola,
+                    Ch’ei bisogna seguir Diana sola.
+                </p>
+                
+                <p>Le sujet de cette fontaine me fit souvenir de celle, ou <persName>Diane</persName> fut vue du misérable <persName>Actéon</persName>, et tout à coup me prit envie d’abréger en huit vers, que nous autres Toscans appelons stanze, la <bibl>Métamorphose d’Actéon</bibl> écrite par <persName>Ovide</persName>, ainsi disant en façon d’Épigramme.
+                </p>
+                
+                <p>Métamorphose d’<persName>Actéon</persName>.
+                </p>
+                
+                <p>Dalla sete e ’l calor cacciando vinto
+                    Cerca Ateon pel bosco una fontana.
+                    Hallo il suo fier destino in parte spinto,
+                    Che mal per lui vi trova entro Diana.
+                    La Dea, col viso di vergogna tinto,
+                    Gli muta in cerbio la sembianza humana,
+                    Et dice nel gittar quell’onda cruda,
+                    Non lice à ogniun veder Diana ignuda.
+                </p>
+                
+                <p>
+                    III. Devises pour les basses galeries du jardin d’<placeName>Anet</placeName>.
+                    
+                    <foreign xml:lang="lat">MATRI DEVM MA-
+                    GNÆ ANETINÆ
+                    APOLLINI VALE-
+                    SIO MARTIGENÆ
+                    ET
+                    DIANÆ VALERINÆ
+                    CONSTRVCTRICI
+                    DEVOTVS FINXIT,
+                    EORVMQ. ÆTER-
+                    NITATI ET NVMI-
+                    NIBVS S.P.
+                    Gabriel Symeonus Fl.</foreign>
+                </p>
+                
+                <p>C’était, Monseigneur, en la première devise une femme, représentant la terre d’<placeName>Anet</placeName>, avec trois tours sur la tête, tenant en la main gauche une haironnière, son char étant tiré d’un cerf et d’un sanglier, qui sont les animaux, que icelle terre produit, et de la droite faisait signe au roi avec ce mot :
+                </p>
+                
+                <p><foreign xml:lang="lat">Ille meas errare boves permisit &amp; agnos.</foreign>
+                </p>
+                
+                <p>En la deuxième du milieu était le roi assis sur un char triomphant, tiré par un lion et un mouton : le lion signifiant la magnanimité et courage invincible du roi, et le mouton l’humanité et douceur dudit seigneur : avec ce qu’il me souvint avoir vu en sa nativité, que le soleil se retrouva au signe d’Ariès, avec la lune, et sa partie de fortune en l’horoscope, et que les astrologues ont dit que comme le lion est propre domicile du soleil, ainsi lui étant du signe d’Ariès, il est en sa grande exaltation et vigueur, comme est aujourd’hui le roi, auquel j’avais fait peindre la tête comme le soleil à cause de sa splendeur, le demeurant du corps tout armé, pour être martial, et tenant en la main gauche une branche d’olivier en signe de paix, et en la droite un épée pour la guerre, avec de mot :
+                </p>
+                
+                <p><foreign xml:lang="lat">IN VTRVMQVE PARATVS.</foreign>
+                </p>
+                
+                <p>Mais en la troisième devise j’avais fait faire une <persName>Diane</persName> tenant en la main droite un globe ou pomme d’or, et en la gauche un flambeau, et son char était tiré par une biche et un taureau, avec ces paroles :
+                </p>
+                
+                <p><foreign xml:lang="lat">Casta fovet ditatque viros probitate <persName>Diana</persName>.</foreign>
+                </p>
+                
+                <p>Par la pomme d’or je voulais signifier les richesses et la puissance de la Dame, et par le flambeau la clarté de <persName>Diane</persName>, ainsi figurée aux revers de plusieurs médailles antiques, et entre les autres en une de bronze de <persName>Faustine</persName>, que j’ai recouverte en cette ville, en laquelle on voit la torche, et son croissant qui lui repose sur les épaules, ainsi que le montre la présente figure.
+                </p>
+                
+            </div>
+            
+        </body>       
+    </text>
+</TEI>

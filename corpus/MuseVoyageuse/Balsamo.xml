@@ -1,0 +1,1127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+  schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <teiHeader>
+        
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="fra">Les jardins d'Italie (c. 1570 – c. 1620)</title>
+                <respStmt>
+                    <name>Jean Balsamo</name>
+                    <resp>Edition</resp>
+                </respStmt>
+                <respStmt>
+                    <name>Béatrice Pascale</name>
+                    <resp>Structuration, Balisage, Indexation</resp>
+                </respStmt>
+            </titleStmt>
+            <editionStmt>
+                <edition>Edition numérique réalisée dans le cadre du projet ANR ArTerm.</edition>
+            </editionStmt>
+            <publicationStmt>
+                <publisher>ArTerm</publisher>
+                <date when="2026">2026</date>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl source="https://doi.org/10.4000/16qei">
+                    <author ref="#NicolasAudebert">Nicolas Audebert</author>
+                    <title xml:lang="fra">Voyage d’Italie, Premier livre</title>
+                    <editor> </editor>
+                    <publisher> </publisher>
+                    <pubPlace>Rome</pubPlace>
+                    <date notBefore="1574" notAfter="1578">1574-1578</date>
+                </bibl>
+                <bibl source="https://doi.org/10.4000/16qei">
+                    <author ref="#Montaigne">Michel de Montaigne</author>
+                    <title xml:lang="fra">Journal du voyage en Italie</title>
+                    <editor> </editor>
+                    <publisher> </publisher>
+                    <pubPlace></pubPlace>
+                    <date notBefore="1580" notAfter="1581">1580-1581</date>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <xi:include href="../../corpus/IndexPersonnes.xml" xpointer="element(/1/1)"/>
+            <xi:include href="../../corpus/IndexLieux.xml" xpointer="element(/1/1)"/>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <front>
+            <titlePage type="titre">
+                <docTitle>
+                    <titlePart type="main">
+                        La description des jardins d'Italie par les voyageurs français (c. 1570 – c. 1620)
+                    </titlePart>
+                </docTitle>
+                <byline>
+                    <docAuthor>
+                        <persName ref="#NicolasAudebert">Nicolas Audebert</persName>
+                    </docAuthor>
+                    <docAuthor>
+                        <persName ref="#Montaigne">Michek de Montaigne</persName>
+                    </docAuthor>
+                </byline>
+                <docDate notBefore="1570" notAfter="1620">1570-1620</docDate>
+            </titlePage>
+        </front>
+
+        <body>
+            <p> I Nicolas Audebert (<date when="1550">1550</date>-<date when="1598">1598</date>) </p>
+            <p> Nicolas Audebert, Voyage d’<placeName ref="#Italie">Italie</placeName>, <placeName
+                    ref="#Londres">Londres</placeName> BL, ms. Lansdowne 720; éd. A. Olivero,
+                    <placeName ref="#Rome">Rome</placeName>, Lucarini, <date when="1981"
+                    >1981</date>-<date when="1983">1983</date>. Voir R.W. Lightbown, «Nicolas
+                Audebert and the Villa d’Este», Journal of the Warburg and Courtauld Institutes,
+                XXVII, <date when="1964">1964</date>, p. 169-190. </p>
+            <p> Turin, jardin du palais ducal [<date when="1574">1574</date>] Joignant ce palais est
+                le jardin de son Altesse, qui est l’un des plus beaux que l’on puisse voir, tant
+                pour les parterres, treilles et cabinets, comme à cause des excellentes et
+                ingénieuses fontaines qui sont les unes de marbre ou en grotesque, les autres de
+                diverses herbes, comme cyprès, romarin, lierre, et autres, accommodées ensemble,
+                représentant hommes, femmes, nymphes, chiens, cerfs, licornes, oiseaux et autres
+                bêtes jetant l’eau de toutes et quantes fois que l’on veut. Ce jardin est proche des
+                murailles de la ville qui d’un côté lui servent de clôture. N. Audebert, Voyage
+                    d’<placeName ref="#Italie">Italie</placeName>, I, p. 140. </p>
+            <p>
+                <placeName ref="#Tivoli">Tivoli</placeName> [<date when="1575">1575</date>] Sortant
+                de la salle, on trouve une plateforme en façon d’un perron qui a vue sur le jardin,
+                et par les deux côtés, on descend un escalier de pierre, au bas duquel est une
+                grande et longue allée contenant la largeur de tout le jardin. À main droite vers le
+                bout de cette allée, y a une femme ayant des ailes de papillon, qui est pour
+                démontrer le vers à soie […]. Il faut noter que le palais, dont nous parlerons après
+                la description du jardin et fontaines, contient toute la longueur de cette allée et
+                a son plus beau frontispice du côté du jardin, sur lequel répondent la plupart des
+                vues […]. Tout le jardin étant en pente, on descend du bout de cette allée par des
+                marches de pierre en une autre plus basse et seconde allée, qui va le même long que
+                la précédente. Au commencement d’icelle et au bout de la montée, y a à main gauche
+                une très belle grotte, qui est une petite chambre appelée La Caverna, laquelle est
+                sous terre, savoir sous le bout de la haute allée. Par là est représentée la caverne
+                où Actéon trouva <persName ref="#Diane">Diane</persName>, de laquelle <persName
+                    ref="#Diane">Diane</persName> se voit là une statue très excellente et beaucoup
+                plus haute que le naturel, étant tout au bout de la fontaine […]. Cette caverne est
+                toute faite en grotesques de pièces rapportées en mosaïque, étant toutes petites
+                pierres de diverses couleurs, des coquilles de mer et petits grains de verre, tant
+                par haut comme par bas et tout à l’entour aux côtés, représentant plusieurs
+                personnages, bêtes sauvages et histoires. Et de plusieurs endroits sourdent de
+                petites fontaines […]. </p>
+            <p> Tout au bout de cette allée, il y a une plateforme sur laquelle est bâtie une petite
+                ville toute de maçonnerie, qui est La Ville de <placeName ref="#Rome"
+                    >Rome</placeName>, non plus haut élevée de quatre ou cinq pieds, et en icelle se
+                reconnaissent tous les principaux lieux fort bien représentés et réduits en petit,
+                comme les sept monts et le <placeName ref="#Vatican">Vatican</placeName>, les
+                églises Saint-Pierre, Saint-Jean-de-Latran et autres, l’obélisque de Jules César, le
+                Colisée, la Rotonde, les colonnes d’<persName ref="#AntoninLePieux"
+                    >Antonin</persName> et de <persName ref="#Trajan">Trajan</persName>, le Château
+                Saint-Ange, les principales places et ce qui est de plus remarquable. Et au bout de
+                cette plateforme, comme au pied d’icelle, y a un vieillard barbu, couché de son
+                long, qui est de pierre seulement et représente <placeName ref="#Tibre">le
+                    Tibre</placeName>. Dessous son coude gauche, y a un vaisseau comme un vase
+                couché, lequel jette une abondance d’eau qui coule et se répand au pied de cette
+                plateforme et portrait, ou plutôt modèle de <placeName ref="#Rome">Rome</placeName>.
+                Et dedans le fossé où passe cette eau, y a une forme de bateau de pierre
+                représentant l’île de Saint-Barthélemy qui est dedans <placeName ref="#Rome"
+                    >Rome</placeName> au milieu du <placeName ref="#Tibre">Tibre</placeName>, et un
+                petit pont qui mène de ladite <placeName ref="#Rome">Rome</placeName> en cette île,
+                puis un autre pont qui répond en l’autre côté de la ville, appelé Trastevere, puis
+                en un autre lieu sur cette eau se voit le pont Saint-Ange, et à un bout est une
+                grande et grosse statue de <placeName ref="#Rome">Rome</placeName> triomphante,
+                assise et regardant sur ce petit fleuve vers le jardin. La raison pour laquelle le
+                cardinal d’Este rendit ce lieu si superbe, et entre autre choses, y voulut ajouter
+                la figure et modèle de <placeName ref="#Rome">Rome</placeName>, est parce qu’ayant
+                délibéré de bâtir à <placeName ref="#Rome">Rome</placeName> un palais, non seulement
+                magnifique mais plutôt un fort château, en un lieu qui comprenait toute l’île sans
+                maisons adjacentes, le pape <persName ref="#PieV">Pie V</persName>, ayant entendu ce
+                dessein, qui lui sembla trop superbe, voire dangereux, il lui fit défense de
+                poursuivre cet édifice, et lui prescrivit la façon de son bâtiment, lequel il ne
+                voulait excéder ce qu’il lui commandait. Quoi voyant, ledit cardinal se résolut de
+                quitter tout, et employer deux fois davantage qu’il avait délibéré, pour bâtir ce
+                palais à <placeName ref="#Tivoli">Tivoli</placeName>. Et dit que puisqu’il ne lui
+                était permis d’avoir un château à <placeName ref="#Rome">Rome</placeName>, qu’il
+                voulait avoir <placeName ref="#Rome">Rome</placeName> en son château. Et depuis,
+                ayant entendu que le pape trouvait aussi mauvais qu’il fît un si superbe bâtiment à
+                    <placeName ref="#Tivoli">Tivoli</placeName>, disant qu’une si grande curiosité,
+                mondanité et excessive dépense était malséante et de mauvais exemple en un cardinal,
+                à quoi il répondit que, comme cardinal, il avait obéi et délaissé son bâtiment
+                commencé à <placeName ref="#Rome">Rome</placeName>, mais qu’il bâtissait à
+                    <placeName ref="#Tivoli">Tivoli</placeName> comme prince qu’il était […]. </p>
+            <p> Étant donc à la fin de cette allée, et descendant les marches, on entre en la
+                cinquième allée, à l’endroit de <placeName ref="#Rome">Rome</placeName> ci-devant
+                décrite, laquelle est à l’opposite de ces deux allées, s’étendant en longueur plus
+                que la largeur d’icelle. Au devant de ladite <placeName ref="#Rome"
+                >Rome</placeName>, y a une clôture de muraille qui fait un carré comme une cour, au
+                sortir de laquelle on entre droit en la susdite cinquième allée, qui est toute de
+                palissades à côté gauche, et à main droite, se continue la susdite structure de
+                pierre qui, de ce côté, est haute d’une toise et demie, plus étroite par le haut que
+                par le bas, étant à trois rangs comme seraient trois marches à monter, sinon
+                qu’elles sont fort hautes. Au lieu plus haut, y a depuis le commencement de l’allée
+                jusqu’au bout, un rang de tuyaux en grand nombre qui jettent tous l’eau provenant du
+                petit fleuve susdit, laquelle est reçue au second lieu en la concavité de la pierre.
+                Et, encore plus bas, y a un pareil nombre de tuyaux qui versent l’eau au troisième
+                lieu de cette structure, qui est seulement élevée de trois pieds, en forme de longue
+                noue, laquelle ne s’emplit jamais qu’à une certaine hauteur, qui est à un doigt près
+                du bord, et ainsi se perd sous terre par le moyen de quelques canaux pour servir aux
+                autres fontaines plus basses […]. </p>
+            <p> Au bout de cette cinquième allée est la grande fontaine et le mont Hélicon, à
+                l’opposite du modèle de <placeName ref="#Rome">Rome</placeName>, qui est à l’autre
+                bout. Par les susdits escaliers, étant descendu sept marches, on se trouve en la
+                sixième allée, qui est une palissade des deux côtés. Et au milieu d’icelle, au bout
+                d’un escalier, est la fontaine des Dragons, qui est un fort grand bassin bâti en
+                rond, parti de pierre, et le haut de marbre, au milieu duquel y a un gros tuyau de
+                pierre, et autour et aux côtés d’icelui, quatre dragons faits d’écailles, lesquels
+                jettent l’eau par la bouche, et de la force qu’elle sort, comme par secousses, fait
+                un pareil bruit que coups d’arquebuses, de sorte que, cela continuant, ils semble
+                d’une escopetterie d’arquebusiers. Et durant que cela se fait, on entend parmi ce
+                bruit comme quelques coups de gros canon, qui est le gros tuyau du milieu, qui ne
+                jette que par intervalles et à coups interrompus, représente fort bien l’artillerie,
+                mettant son eau hors, comme par gorgées, avec un gargouillement tel que fait une
+                bouteille pleine étant renversée, la bouche contrebas. Ce que l’on sait provenir
+                faute d’air par le dedans, lequel y voulant entrer, fait combat avec l’eau qui en
+                sort, ce qui n’adviendrait si on donnait air à l’autre bout. Qui me fait juger qu’il
+                ne suffit pas que l’eau de cette fontaine, pour cet effet, soit jetée de force,
+                comme il est nécessaire, mais aussi que le lieu d’où elle provient n’ait aucunement
+                de l’air ; car elle jette ordinairement son eau sans faire bruit, mais en moindre
+                abondance, ce que j’estime venir de ce qu’on donne vent à la source. Cette fontaine
+                fut faite pour la venue du pape <persName ref="#GregoireXIII">Grégoire
+                    XIII</persName>, qui est à présent, d’autant qu’il a le dragon en ses armes, et
+                entra au palais par la porte du jardin dont sera ci-après parlé, de sorte que par
+                l’allée du milieu, il arriva premièrement droit à cette fontaine, qu’il estima
+                beaucoup […]. </p>
+            <p> De ce lieu descendant plus bas, on se trouve en la huitième allée qui fait le pied
+                de la montagne, et tout le reste du jardin est plat et uni. Cette allée est du côté
+                de main droite toute de palissades, et à gauche est de quatre grands viviers fort
+                profonds et pleins d’eau, environnés de garde-fous de pierre, dont le premier de ce
+                bout et le dernier faisant l’autre bout de l’allée sont du tout semblables, à savoir
+                par compartiments en l’eau, qui sont séparations de réservoirs pour la diversité des
+                poissons que l’on y veut mettre pour s’en servir au besoin et les trouver plus
+                promptement. Après ce premier vivier, on trouve le second et troisième vivier qui
+                ont des garde-fous semblables au précédent, et outre ce, ont encore davantage, car
+                sur le garde-fou, y a des deux côtés à chacun six piliers, quatre bâtis de brique,
+                qui est comptant les deux des coins, et aux autres côtés, y en a à chacun deux sans
+                les deux des coins, que je compte en la longueur. Ces piliers sont de la hauteur
+                d’un homme par-dessus le garde-fou et à l’opposite d’un de l’autre. Dedans chacun
+                passe un tuyau de pierre qui jette l’eau, laquelle s’étant élancée haut en l’air
+                retombe dedans le vivier. Par le moyen de ces tuyaux, on fait représenter l’Arc en
+                ciel fort naïvement, avec ses diverses couleurs, laissant l’eau en abondance,
+                laquelle en s’élançant fort haut se rencontre avec celle du pilier qui est à
+                l’opposite, et ainsi fait un demi-cercle d’eau, laquelle venant à se raréfier en
+                l’air, s’élargit davantage que aux bouts, et le soleil luisant à travers
+                l’arc-en-ciel, autrement Iris, apparaît tout semblable au naturel. Mais il faut
+                rendre garde que l’eau se trouve entre le soleil et la vue de celui qui regarde.
+                Puis, changeant de place, ne se voit plus au même endroit, mais bien en un autre,
+                dautant que l’eau qui sort de chaque deux piliers opposés l’un à l’autre, représente
+                la même chose selon la disposition du lieu où on se met, ce qui se voit mieux au
+                soleil levant ou couchant que au reste du jour […]. </p>
+            <p> Un peu plus loin que cette huitième allée, on voit devant celle-ci une petite
+                muraille, dedans laquelle il y a trois niches, et en celles-ci, trois Sibylles et
+                des fontaines qui coulent en une longue noue qui est au bas. Et à côté gauche, en un
+                bout de muraille un peu avancée, y a une autre fontaine, où se voit une statue
+                    d’<persName ref="#Antinous">Antinoüs</persName>. Passant à côté et derrière
+                cette muraille, on entre par un petit portail en une place carrée, close de petits
+                murs, à un bout de laquelle est la fontaine des Orgues, qui surpasse du tout les
+                autres précédentes, non pour les enrichissements de celle-ci, mais pour l’artifice
+                et secrets ingénieux qui y sont. Cette fontaine est plus rustique que bien ornée,
+                ayant le bas comme un rocher, et au pied de celui-ci, une fosse faite en forme de
+                trois demi-cercles, et plus haut, y a une statue moderne qui n’est que de pierre et
+                en façon d’un Terme, qui est pour représenter Nature, et aussi se nomme autrement la
+                Fontaine de la Nature, le haut de laquelle est une tête de femme, sans aucun bras,
+                laquelle a le corps tout couvert de grosses mamelles tombant l’une sur l’autre, et
+                le reste au lieu de jambes, est un pilier carré qui vient en pointe et diminuant
+                contrebas. Derrière cette statue passent 22 tuyaux d’orgue qui vont au haut répondre
+                dedans une petite fenêtre voûtée. Ces orgues, sans aide de personne, sonnent une
+                chanson de musique avec toutes ses parties, non moins bien et mélodieusement, avec
+                ses mesures et fredons, que pourrait faire le plus excellent joueur. Mais, pour
+                rendre cela plus admirable, on dénie à la plus grande part de ceux qui y vont, de
+                leur faire voir l’artifice ; toutefois, j’eus bien cette faveur que tout me fut
+                communiqué, et allai aux lieux plus secrets, où je remarquai curieusement tous les
+                mouvements et moyens de cette ingénieuse et admirable invention, que je décriai ici,
+                selon ce que j’ai vu […]. Ces orgues ne sonnent qu’une seule chanson de musique, qui
+                est à cinq parties, fort longues et bien musicales, mais celui qui les fit savait le
+                moyen de leur faire sonner toutes chansons qu’il lui plaisait, accommodant
+                premièrement toutes les verges suspendues pour les faire rapporter sur telle mesure
+                qu’il était besoin. Et ne je veux aussi oublier à remarquer que celui qui fit toutes
+                ces fontaines était un Français, lequel avait lors un neveu avec lui qui y est
+                demeuré après la mort de son oncle et gouverne encore toutes ces fontaines. </p>
+            <p> Retournant de la fontaine des orgues, à côté et proche d’icelle, on trouve la
+                neuvième allée qui, du côté gauche contient l’autre côté des quatre viviers que j’ai
+                ci-devant décrits. Et du côté droit, y a toutes palissades, dont la première est un
+                grand labyrinthe de certains arbrisseaux appelés letaggio, qui ne se voient en
+                    <placeName ref="#France">France</placeName>, dont la feuille est comme laurier,
+                et demeure toujours verte, sans tomber hiver ni été. Est la palissade de tout le
+                labyrinthe de la hauteur d’un homme, et contient un des carrés de cette allée,
+                laquelle est, par les autres allées traversantes, séparée en quatre parts […]. </p>
+            <p> À l’autre bout du palais, du côté de la ville, y a un autre petit jardin carré,
+                appelé le jardin secret, tout clos de hautes murailles contre lesquelles il y a des
+                grenadiers, citronniers et orangers rampants et chargés de fruits, qui couvrent
+                entièrement tout le mur, sinon quelques endroits où y a des niches et statues tout
+                au tour ; et mêmement à main droite en entrant, y a au coin une grotte où est une
+                très belle Licorne d’un marbre fort blanc. <persName ref="#TorquatoTasso"
+                    >Le</persName> jardin est divisé en quatre, ayant au milieu un Pavillon rond par
+                le haut, tant la couverture que la voûte au-dessous, et le surplus jusque au bas est
+                carré, et de chacun côté, ouvert d’un grand portail à piliers. Aux quatre coins de
+                ce pavillon, y a de petites fontaines qui jettent l’eau en forme de miroirs, étant
+                plate et large. Et pendant que l’on s’arrête à les regarder, se tenant au milieu du
+                pavillon, il vient en un instant, et sans que l’on pense, à saillir de sous terre
+                une infinité de petits conduits d’eau qui baignent tous ceux qui se trouvent là, et,
+                s’élevant de la hauteur de trois ou quatre pieds, on voit en l’air un entrelassement
+                d’eau après que l’on s’est retiré, laquelle, tombant à bas, fait sur le carreau un
+                compartiment fort beau et ingénieux, qui dure jusqu’à tant que la quantité d’eau qui
+                se répand apporte la confusion, et enfin soit du tout effacé et couvert quand la
+                place est entièrement mouillée. Autour de ce jardin, il y a plusieurs niches et
+                statues, qui serait chose trop longue à décrire, comme infinies petites
+                particularités du grand jardin, lesquelles j’ai expressément omises, dont j’en
+                remarquerai ici une seulement, qui est que les murailles qui sont en celui-ci, sont
+                couvertes d’arbrisseaux rampants contre celles-ci, dont la plus grande part sont
+                orangers, citronniers et grenadiers chargés de fruit, ainsi qu’autour du Jardin
+                secret. Je n’ai aussi voulu m’arrêter davantage en la description du palais, que je
+                n’ai ajouté que comme accessoire, étant mon principal but de décrire les jardins et
+                fontaines comme n’ayant leur semblable. N. Audebert, Voyage d’<placeName
+                    ref="#Italie">Italie</placeName>, II, p. 69-87. </p>
+            <p>
+                <placeName ref="#Naples">Naples</placeName> [<date when="1575">1575</date>] Pour les
+                jardinages, il ne se peut voir lieu plus propre, comme en témoignent assez les
+                excellents jardins où se trouvent de toutes sortes de simples rares et arbres
+                fruitiers, citronniers, orangers, cèdres, palmiers, grenadiers, et autres
+                semblables, et principalement sur la susdite montagne del Posilipo. N. Audebert,
+                Voyage d’<placeName ref="#Italie">Italie</placeName>, II, p. 132. </p>
+            <p>
+                <placeName ref="#Naples">Naples</placeName>, Poggio Reale [<date when="1575"
+                    >1575</date>] Sortant deux milles hors de cette porte de Capua, se trouve dedans
+                la plaine le jardin royal, appelé Poggio Reale, qui consiste en un fort beau et
+                grand bâtiment enrichi de peintures, bâti par le roi Ferrand d’Aragon, au bout
+                duquel est un fort grand jardin rempli d’orangers et citronniers, et y a une telle
+                quantité de fontaines, qu’en un moment l’on en fait sourdre dessous terre par toutes
+                les allées et recoins du jardin, sans celles qui coulent continuellement. N.
+                Audebert, Voyage d’<placeName ref="#Italie">Italie</placeName>, II, p. 147. </p>
+            <p> II Michel de Montaigne (<date when="1533">1533</date>-<date when="1592">1592</date>) </p>
+            <p> Michel de Montaigne, Journal du voyage en <placeName ref="#Italie"
+                    >Italie</placeName>, <persName ref="#ParisMythologie">Paris</persName>,
+                    <persName ref="#TorquatoTasso">Le</persName> Jay, <date when="1774">1774</date>,
+                3 tomes en 2 volumes. </p>
+            <p> Pratolino [<date when="1580">1580</date>] Au-dessous du château, il y a, entre
+                autres choses, une allée large de cinquante pieds, et longue de cinq cents pas ou
+                environ, qu’on a rendue quasi égale, à très-grande dépense ; par les deux côtés il y
+                a des longs et très beaux accoudoirs de pierre de taille de cinq ou de dix en dix
+                pas ; le long de ces accoudoirs, il y a des surgeons de fontaines dans la muraille,
+                de façon que ce ne sont que pointes de fontaines tout le long de l’allée. Au fond,
+                il y a une belle fontaine qui se verse dans un grand timbre par le conduit d’une
+                statue de marbre, qui est une femme faisant la buée. Elle esprint une nappe de
+                marbre blanc, du dégout de laquelle sort cette eau ; et au-dessous il y a un autre
+                vaisseau, où il semble que ce soit l’eau qui bouille, à faire buée. Il y a aussi une
+                table de marbre […]. Il y a mille gardoirs. Et se bâtit le corps d’un géant qui a
+                trois coudées de largeur à l’ouverture d’un œil, le demeurant proportionné de même,
+                par où se versera une fontaine en grande abondance. Il y a mille gardoirs et étangs,
+                et tout cela tiré de deux fontaines par infinis canaux de terre. Dans une très belle
+                et grande volière, nous vîmes de petits oiseaux, comme chardonnerets, qui ont à la
+                queue deux longues plumes, comme celles d’un grand chapon. Il y a aussi une
+                singulière étuve. Nous y arrêtâmes deux ou trois heures. Montaigne, Journal du
+                voyage en <placeName ref="#Italie">Italie</placeName>, II, p. 46-50. </p>
+            <p> Castello [<date when="1580">1580</date>] L’après-dîner, eux quatre gentilshommes et
+                un guide prirent la poste pour aller voir un lieu du duc qu’on nomme Castello. La
+                maison n’a rien qui vaille ; mais il y a diverses pièces de jardinage, le tout assis
+                sur la pente d’une colline, en manière que les allées droites sont toutes en pente,
+                douce, toutefois et aisée ; les transverses sont droites et unies. Il s’y voit là
+                plusieurs berceaux, tissus et couverts fort épais de tous arbres odoriférants, comme
+                cèdres, cyprès, orangers, citronniers, et d’oliviers, les branches si jointes et
+                entrelacées, qu’il est aisé à voir que le soleil n’y saurait trouver entrée en sa
+                plus grande force. Les taillis de cyprès et de ces autres arbres disposés en ordre
+                si voisins l’un de l’autre, qu’il n’a la place à y passer que pour trois ou quatre.
+                Il y a un grand gardoir, entre les autres, au milieu duquel on voit un rocher
+                contrefait au naturel, et semble qu’il soit tout glacé au-dessus, par le moyen de
+                cette matière de quoi le duc a couvert ses grottes à Pratolino, et au-dessus du roc
+                une grande médaille de cuivre, représentant un homme fort vieux, chenu, assis sur
+                son cul, les bras croisés, de la barbe, du front et poil duquel coule sans cesse de
+                l’eau goutte à goutte de toutes parts, représentant la sueur et les larmes, et n’a
+                la fontaine autre conduit que celui-là. Ailleurs, ils virent, par très plaisante
+                expérience, ce que j’ai remarqué ci-dessus, car, se promenant par le jardin, et en
+                regardant les singularités, le jardinier les ayant pour cet effet laissés de
+                compagnie, comme il furent en certain endroit à contempler certaines figures de
+                marbre, il sourdit sous leurs pieds et entre leurs jambes, par infinis petits trous,
+                des traits d’eau si menus qu’ils étaient quasi invisibles, et représentant bien
+                souverainement le dégout d’une petite pluie, de quoi ils furent tout arrosés, par le
+                moyen de quelque ressort souterrain que le jardinier remuait à plus de deux cens pas
+                de là, avec tel art que de là en hors, il faisait hausser et baisser ces élancements
+                d’eau, comme il lui plaisait, les courbant et mouvant à la mesure qu’il voulait ; ce
+                même jeu est là en plusieurs lieux. Ils virent aussi la maîtresse fontaine, qui sort
+                par le canal de deux fortes effigies en bronze, dont la plus basse prend l’autre
+                entre les bras et l’étreint de toute sa force, l’autre, demi-pâmée, la tête
+                renversée, semble rendre par force par la bouche cette eau, et l’élance de telle
+                raideur, que, outre la hauteur de ces figures, qui est pour le moins de vingt pieds,
+                le trait de l’eau monte à trente-sept brasses au-delà. Il y a aussi un cabinet entre
+                les branches d’un arbre toujours vert, mais bien plus riche que nul autre qu’ils
+                eussent vu : car il est tout étoffé des branches vives et vertes de l’arbre, et tout
+                partout, ce cabinet est si fermé de cette verdure qu’il n’y a nulle vue qu’au
+                travers de quelques ouvertures qu’il faut pratiquer, faisant écarter les branches çà
+                et là. Et au milieu, par un cours qu’on ne peut deviner, monte un surgeon d’eau
+                jusque dans ce cabinet au travers et milieu d’une petite table de marbre. Là se fait
+                aussi la musique d’eau, mais ils ne la purent ouïr, car il était tard à gens qui
+                avaient à revenir en ville. Ils y virent aussi le timbre des armes du duc tout au
+                haut d’un portail, très bien formées de quelques branches d’arbres nourries et
+                entretenues en leur force naturelle par des fibres qu’on ne peut guère bien choisir.
+                Il y furent en la saison la plus ennemie des jardins, qui les rendit encore plus
+                émerveillés. Il y a aussi une belle grotte, où il se voit toute sorte d’animaux
+                représentés au naturel, rendant qui par le bec, qui par l’aile, qui par l’ongle ou
+                l’oreille ou le naseau, l’eau de ces fontaines. Montaigne, Journal du voyage en
+                    <placeName ref="#Italie">Italie</placeName>, II, p. 60-66. </p>
+            <p>
+                <placeName ref="#Tivoli">Tivoli</placeName> [3 avril <date when="1581">1581</date>].
+                Là se voit ce fameux palais et jardin du cardinal de <placeName ref="#Ferrare"
+                    >Ferrare</placeName> : c’est une très belle pièce mais imparfaite en plusieurs
+                parties et l’ouvrage ne s’y continue plus par le cardinal présent. J’y considérai
+                toutes choses, fort particulièrement ; j’essayerai de le peindre ici, mais il y a
+                des livres et peintures publiques de ce sujet. Ce rejaillissement d’une infinité de
+                surgeons d’eau bridés et élancés sur un seul ressort que l’on peut remuer de fort
+                loin, je l’avais vu ailleurs en mon voyage, et à <persName ref="#Masaccio"
+                    >Florence</persName> et à Augsbourg, comme il a été dit ci-dessus. La musique
+                des orgues, qui est une vraie musique et d’orgues naturelles, sonnant toujours
+                toutefois une même chose, se fait par le moyen de l’eau qui tombe avec grande
+                violence dans une cave ronde, voûtée, et agite l’air qui y est, et le contraint de
+                gagner, pour sortir, les tuyaux des orgues et lui fournir de vent. Une autre eau
+                poussant une roue à tout certaines dents, fait battre par certain ordre le clavier
+                des orgues. On y oit aussi le son de trompettes contrefait. Ailleurs, on oit le
+                chant des oiseaux, qui sont de petites flûtes de bronze qu’on voit aux régales, et
+                rendent le son pareil à ces petits pots de terre pleins d’eau que les petits enfants
+                soufflent par le bec, cela par artifice pareil aux orgues, et puis par autres
+                ressorts, on fait remuer un hibou, qui, se présentant sur le haut de la roche, fait
+                soudain cesser cette harmonie, les oiseaux étant effrayés de sa présence, et puis
+                leur fait encore place ; cela se conduit ainsi, alternativement, tant qu’on veut.
+                Ailleurs il sort comme un bruit de coups de canon ; ailleurs un bruit plus dru et
+                menu, comme des arquebusades. Cela se fait par une chute d’eau soudaine dans les
+                canaux, et l’air se travaillant en même temps d’en sortir, engendre ce bruit. De
+                toutes ces inventions ou pareilles, sur ces mêmes raisons de nature, j’en ai vu
+                ailleurs. Il y a des étangs et des gardoirs, avec une marge de pierre tout autour,
+                avec force piliers de pierre de taille, hauts, au-dessus de cet accoudoir, éloignés
+                de quatre pas environ l’un de l’autre. À la tête de ces piliers, sort de l’eau avec
+                grande force, non pas contremont, mais vers l’étang. Les bouches étant ainsi
+                tournées vers le dedans et se regardant l’une l’autre, jettent l’eau et
+                l’éparpillent dans cet étang avec telle violence, que ces verges d’eau viennent à
+                s’entre-battre et rencontrer en l’air, et produisent dans l’étang une pluie épaisse
+                et continuelle. <persName ref="#TorquatoTasso">Le</persName> soleil tombant
+                là-dessus engendre, et au fond de cet étang et en l’air, l’arc-en-ciel si naturel et
+                si apparent qu’il n’y a rien à dire de celui que nous voyons au ciel. Je n’avais pas
+                vu ailleurs cela. </p>
+            <p> Pratolino est fait justement à l’envi de ce lieu. En richesse et beauté des grottes,
+                Florance surpasse infiniment ; en abondance d’eau, <placeName ref="#Ferrare"
+                    >Ferrare</placeName> ; en diversité de jeux et de mouvements plaisants tirés de
+                l’eau, ils sont pareils, si le Florentin n’a quelque peu plus de mignardise en la
+                disposition et ordre de tout le corps du lieu. <placeName ref="#Ferrare"
+                    >Ferrare</placeName> en statues antiques, et en palais ; <persName
+                    ref="#Masaccio">Florence</persName> en assiette du lieu, beauté du prospect,
+                surpasse infiniment <placeName ref="#Ferrare">Ferrare</placeName>, et dirais en
+                toute faveur de nature, s’il n’avait ce malheur extrême que toutes ses eaux, sauf la
+                fontaine qui est au petit jardin tout en haut, et qui se voit en l’une des salles du
+                palais, ce n’est qu’eau du Teverone, duquel il a dérobé une branche, et lui a donné
+                un canal à part pour son service. Si c’était eau claire et bonne à boire, comme elle
+                est au contraire trouble et laide, ce lieu serait incomparable, et notamment sa
+                grande fontaine, qui est la plus belle manufacture et plus belle à voir, avec ses
+                dépendances, que nulle autre chose, ni de ce jardin ni d’ailleurs. À Pratolino au
+                contraire, ce qu’il y a d’eau est de fontaine, et tirée de fort loin. Parce que le
+                Teverone descend des montagnes beaucoup plus hautes, les habitants de ce lieu s’en
+                servent comme ils veulent, et l’exemple de plusieurs privés rend moins émerveillable
+                cet ouvrage du cardinal. Montaigne, Journal du voyage en <placeName ref="#Italie"
+                    >Italie</placeName>, II, p. 206-213. </p>
+            <p> Bagnaia [<date when="1581">1581</date>] Loco del Cardinal Gambaro molto ornato, e
+                ben acconcio fra l’altre cose di fontane. Et in questa parte pare, che non solamente
+                pareggi, ma vinca e Pratolino, e <placeName ref="#Tivoli">Tivoli</placeName>. Prima
+                ha l’acqua di fontana viva, che non ha <placeName ref="#Tivoli">Tivoli</placeName>;
+                e tanto abbondevole, che non ha Pratolino, ch’ella basta in infiniti disegni. Il
+                medesmo Messer Tomaso da <placeName ref="#Sienne">Sienne</placeName>, il quale ha
+                condotto l’opera di <placeName ref="#Tivoli">Tivoli</placeName>, o la principale, è
+                ancora conduttore di questa, la quale non è fornita: e così aggiugendo sempre nuove
+                invenzioni alle vecchie, ha posto in questo suo ultimo lavoro assai più d’arte, di
+                bellezza, e leggiadria. Tra mille altre membra di questo eccelente corpo si vede una
+                piramide alta, la quale butta acqua in assaissimi modi diversi: questa monta, questa
+                cala. A torno a questa piramide sono quattro laghetti belli, chiari, netti, gonfi
+                d’acqua. Nel mezzo di ciascuno una navicella di pietra con due archibuggieri, i
+                quali tirano acqua, e la balestrano contra la piramide: et un trombetto in ciascuna,
+                che tira ancora lui acqua. E si va a torno questi laghi e piramide per bellissimi
+                viali con appoggi di bella pietra lavorati molto artificiosamente. Ad altri
+                piacquero più altre parti. Il palazzo, piccolo ma pulito, e piacevole. Certo, s’io
+                me ne intendo, porta questo loco di gran lunga il pregio dell’uso e servizio delle
+                acque. </p>
+            
+            
+            <p> C’était un endroit appartenant au Cardinal Gambara, qui est fort orné, et surtout si
+                bien fourni de fontaines, qu’en cette partie, il paraît non seulement égaler, mais
+                surpasser même Pratolino et <placeName ref="#Tivoli">Tivoli</placeName>. Il y a
+                d’abord une fontaine d’eau vive, ce que n’a pas <placeName ref="#Tivoli"
+                    >Tivoli</placeName>, et très abondante, ce qui n’est pas à Pratolino, de façon
+                qu’elle suffit à une infinité de distributions sous différents desseins. <persName
+                    ref="#TorquatoTasso">Le</persName> même M. Thomas de <placeName ref="#Sienne"
+                    >Sienne</placeName>, qui a conduit l’ouvrage de <placeName ref="#Tivoli"
+                    >Tivoli</placeName>, conduit encore celui-ci, qui n’est pas achevé. Ainsi,
+                ajoutant toujours de nouvelles inventions aux anciennes, il a mis dans cette
+                dernière construction beaucoup plus d’art, de beauté et d’agrément. Parmi les
+                différentes pièces qui la décorent, on voit une pyramide fort élevée qui jette de
+                l’eau de plusieurs manières différentes : celle-ci monte, celle-là descend. Autour
+                de la pyramide sont quatre petits lacs, beaux, clairs, purs et remplis d’eau. Au
+                milieu de chacun est une gondole de pierre montée par deux arquebusiers qui, après
+                avoir pompé l’eau, la lancent avec leur arquebuse contre la pyramide, et par un
+                trompette qui tire aussi de l’eau. On se promène autour de ces lacs et de la
+                pyramide par de très belles allées, où l’on trouve des appuis de pierre d’un fort
+                beau travail. Il y a d’autres parties qui plurent encore davantage à quelques autres
+                spectateurs. <persName ref="#TorquatoTasso">Le</persName> palais est petit, mais
+                d’une structure agréable. Autant que je puis m’y connaître, cet endroit certainement
+                l’emporte de beaucoup sur bien d’autres par l’usage et l’emploi des eaux. Montaigne, Journal du voyage en <placeName ref="#Italie">Italie</placeName>, III, p.
+                344-349 ; traduction de Meunier de Querlon d’après le texte italien établi par
+                Giuseppe <persName ref="#LeonBattistaAlberti">Bartoli</persName> (<date when="1774"
+                    >1774</date>). </p>
+            <p> Caprarola [<date when="1581">1581</date>] Ci sono anche fuora
+                parecchi cose ragguardevoli e belle. Fra le altre une grotta la quale spruzzando
+                l’acqua in un laghetto con arte fa parere et alla vista et al suono, la scesa della
+                pioggia naturalissima. Il sito sterile, et alpestro. E li bisogna tirare l’acqua
+                delle sue fontane fino di Viterbo a otto miglia discosto. </p>
+            <p> Au-dehors, il est aussi beaucoup de belles choses dignes d’être vues, et entre
+                autres, une grotte d’où l’eau s’élançant avec art dans un petit lac, représente à la
+                vue et à l’ouïe la chute d’une plus naturelle. Cette grotte est située dans un lieu
+                désert et sauvage, et l’on est obligé e tirer l’eau de ses fontaines à une distance
+                de huit mille, qui s’étend jusqu’à Viterbe. Montaigne, Journal du voyage
+                en <placeName ref="#Italie">Italie</placeName>, III, p. 354-355 ; traduction de
+                Meunier de Querlon, d’après le texte établi par Giuseppe <persName
+                    ref="#LeonBattistaAlberti">Bartoli</persName> (<date when="1774">1774</date>). </p>
+            <p> III Charles de Villeroy-Neufville, marquis d’Alincourt (<date
+                    when="1566">1566</date>-<date when="1642">1642</date>) </p>
+            <p> Charles de Villeroy-Neufville, Mémoire de tout mon voege faicte en <placeName
+                    ref="#Italie">Italie</placeName> l’an <date when="1583">1583</date> avec les
+                choses remercables que j’ay veues, manuscrit, c. <date when="1585">1585</date>, BnF,
+                fr. 44660. </p>
+            <p>
+                <placeName ref="#Tivoli">Tivoli</placeName> [<date when="1583">1583</date>] <persName ref="#TorquatoTasso">Le</persName> 27e dudit [décembre] j’ai été à
+                    <placeName ref="#Tivoli">Tivoli</placeName>, maison de Monseigneur le cardinal
+                d’Este, à 18 milles de <placeName ref="#Rome">Rome</placeName>, qui est une très
+                belle maison. Il y a de très belles fontaines et entre autres, il y en a une que
+                l’eau fait sonner des orgues. Il y en a une autre où l’eau fait chanter une chouette
+                et beaucoup d’autres petits oiseaux. Il y en a une autre où, quand le soleil y
+                donne, l’on voit comme l’arc en ciel. Il y en a plus de vingt autres, toutes fort
+                belles. Ch. de Villeroy, Mémoire de tout mon voege faicte en <placeName
+                    ref="#Italie">Italie</placeName>, <date when="1584">1584</date>, f. 32v. </p>
+            <p> IV Arnold van Buchel (<date when="1565">1565</date>-<date
+                    when="1641">1641</date>) </p>
+            <p> Arnold van Buchel, Commentarius rerum quotidianarum, Utrecht, UB, ms. 798. « Description de <persName ref="#ParisMythologie">Paris</persName>
+                par Arnold van Buchel, d’Utrecht (<date when="1585">1585</date>-<date when="1586"
+                    >1586</date>) », éd. L. A. van Langegaard et A. Vidier, Mémoires de la Société
+                de l’histoire de <persName ref="#ParisMythologie">Paris</persName> et de
+                    l’Île-de-<placeName ref="#France">France</placeName>, XXVI, <date when="1899"
+                    >1899</date>, p. 58-195. </p>
+            <p>
+                <placeName ref="#Meudon">Meudon</placeName> [12 août <date when="1585">1585</date>] Je suis allé, avec
+                Carrion, voir le château de <placeName ref="#Meudon">Meudon</placeName> […]. Les
+                jardins sont fort beaux, on y a mis des plantes et des fleurs de toutes sortes, et
+                des pourpiers y figurent les armes de Lorraine par leur groupement et l’assemblage
+                des couleurs. Une grotte charmante et d’un beau travail fait penser à celle de
+                    <persName ref="#Properce">Properce</persName> : </p>
+            <p> Hic erat affixis viridis spelunca lapillis Pendebantque cavis tympana
+                pumicibus. [Il y avait là une grotte verdoyante tapissée de cailloux, Et des tambourins étaient suspendus au creux des rochers.] </p>
+            <p> Elle représente tout ce qu’on peut concevoir de plus ingénieux dans l’art de
+                l’ornementation. Les murs sont revêtus de marbre et le plafond est sculpté. On y a
+                amené de <placeName ref="#Rome">Rome</placeName> des statues antiques […]. Des
+                sources invisibles laissent de tout côté échapper une eau limpide. Quelques unes
+                arrosent d’en haut comme à l’improviste, des femmes qui sont en-dessous. A.van Buchel, « Description de <persName ref="#ParisMythologie">Paris</persName> »,
+                p. 92-93. </p>
+            <p> V Voyage de <placeName ref="#Provence">Provence</placeName> et
+                    d’<placeName ref="#Italie">Italie</placeName>. <date when="1588">1588</date>
+            </p>
+            <p> Voyage de <placeName ref="#Provence">Provence</placeName> et d’<placeName
+                    ref="#Italie">Italie</placeName>, BnF, ms. fr. <date when="5550">5550</date>,
+                éd. Luigi Monga, Biblioteca del viaggio in <placeName ref="#Italie"
+                    >Italia</placeName>, 49, CIRVI, Slatkine, Genève, <date when="1994">1994</date>. </p>
+            <p>
+                <placeName ref="#Rome">Rome</placeName>, Jardin du cardinal d’Este, Montecavallo [<date when="1588">1588</date>] Dans le jardin du cardinal
+                d’Este, qui est en son palais de Monte Cavallo, il y beaucoup de grottes qui ont été
+                ci-devant bien entretenues et à présent fort négligées depuis sa mort. Il y a de
+                belles antiquités et des fontaines : l’on nous montra des vieilles ruines et une des
+                grottes, dans lesquelles l’on nous assura avoir été autrefois les jeux de Flora
+                célébrés, et la demeure des courtisanes romaines. Voyage de <placeName
+                    ref="#Provence">Provence</placeName> et d’<placeName ref="#Italie"
+                    >Italie</placeName>, p. 65. </p>
+            <p>
+                <placeName ref="#Rome">Rome</placeName>, Vigne du cardinal du Bellay [<date when="1588">1588</date>] Devant cette fontaine est le palais
+                de feu cardinal de Bellay ; sur la porte en entrant est écrit Horti Belliaiani.
+                    <persName ref="#TorquatoTasso">Le</persName> jardin est encore assez beau. Il y
+                a dans le jardin à main droite en entrant comme une petite salle ronde ornée de
+                belles statues de marbre fort antiques. Voyage de <placeName
+                    ref="#Provence">Provence</placeName> et d’<placeName ref="#Italie"
+                    >Italie</placeName>, p. 66. </p>
+            <p>
+                <placeName ref="#Tivoli">Tivoli</placeName> [<date when="1588">1588</date>] <placeName ref="#Tivoli">Tivoli</placeName> est une petite bourgade située au
+                coupeau d’une montagne, au dessus de laquelle est le jardin du feu cardinal d’Este,
+                frère du duc de <placeName ref="#Ferrare">Ferrare</placeName>, lequel jardin a été
+                beaucoup mieux entretenu qu’il n’est aujourd’hui. Ce qui le rend plus délicieux est
+                la quantité des fontaines qui y sont, lesquelles jettent l’eau par plusieurs canaux,
+                avec un grand artifice et font jouer des orgues en un endroit dudit jardin, de façon
+                qu’il semble qu’il y ait quelqu’un qui touche les tuyaux, ce qui ne procède
+                toutefois que de l’eau qui descend dans les soufflets quand elles jouent. Il y a un
+                rossignol artificiellement fait, lequel chante tout ainsi et aussi bien que s’il
+                était naturel ; il est au-dessus des tuyaux. Il y a une fontaine entre les autres
+                au-dessus de laquelle sont quatre dragons, lesquels jettent l’eau en grand
+                abondance, de telle façon qu’il semble que ce soient arquebusades en grand nombre,
+                quand l’eau monte au-dessus. Il y a aussi un endroit dudit jardin de la longueur
+                d’environ soixante dix pas, lequel est relevé de pierres de taille de la hauteur de
+                six pieds, de la grosseur d’un œuf, et au dessous, un ruisseau de largeur de quatre
+                pieds qui procède de l’eau qui en sort, laquelle après se perd en d’autres canaux
+                qui font jeter d’autres fontaines. À cause de ce jardin et des belles choses qui y
+                étaient, l’on estime <placeName ref="#Tivoli">Tivoli</placeName> le lieu le plus
+                voluptueux de toute l’<placeName ref="#Italie">Italie</placeName>. Par testament du
+                feu seigneur cardinal d’Este, il appartient toujours au doyen des cardinaux, qui est
+                à présent le cardinal de Farnèse, et après sa mort, à qui sera doyen. Ce testament
+                est cause que les héritiers dudit seigneur cardinal ont emporté et arraché toutes
+                les belles statues de marbre qui y étaient, pour raison de quoi il y a aujourd’hui
+                procès à <placeName ref="#Rome">Rome</placeName>. Cela est cause que le lieu s’en va
+                fort en décadence. Voyage de <placeName ref="#Provence"
+                    >Provence</placeName> et d’<placeName ref="#Italie">Italie</placeName>, p. 87. </p>
+            <p> VI Discours viatiques de <persName ref="#ParisMythologie"
+                    >Paris</persName> à <placeName ref="#Rome">Rome</placeName> et de <placeName
+                    ref="#Rome">Rome</placeName> à <placeName ref="#Naples">Naples</placeName> et
+                    <placeName ref="#Sicile">Sicile</placeName> (<date when="1588">1588</date>-<date when="1589">1589</date>) </p>
+            <p> Discours viatiques de <persName ref="#ParisMythologie">Paris</persName> à <placeName
+                    ref="#Rome">Rome</placeName> et de <placeName ref="#Rome">Rome</placeName> à
+                    <placeName ref="#Naples">Naples</placeName> et <placeName ref="#Sicile"
+                    >Sicile</placeName>, <date when="1588">1588</date>-<date when="1589"
+                >1589</date>, ms. Aix Méjanes 222 R 424 ; éd. L. Monga, Biblioteca del viaggio in
+                    <placeName ref="#Italie">Italia</placeName>, 15, CIRVI, <date when="1983"
+                    >1983</date>. </p>
+            <p> Gênes, Palazzo Doria [<date when="1588">1588</date>] <persName ref="#TorquatoTasso">Le</persName> jardin est le jardin dudit palais,
+                devant ledit palais, où l’on va du palais par une galerie haute. De là, on entre par
+                des degrés en une allée toute palissadée d’orangers et de citronniers, et embellie
+                au bout, d’une fontaine. Les restes sont pleins de gros orangers et citronniers en
+                divers lieux, et là, contre une haute muraille, les Génois ont planté la statue de
+                    <persName ref="#Neptune">Neptune</persName>. Près de ce jardin et tout contre
+                est la fontaine, de laquelle je te veux parler. On y monte assez haut, et le chemin
+                est fâcheux, mais le plaisir de la voir empêche tout travail. L’entrée est, comme
+                aussi le dessus et l’alentour, fait de matières grotesques, comme est celle de
+                Turin, mais plus grande et plus belle. À l’entrée sont, des deux côtés, des degrés
+                deux femmes nues, l’une mordue par un serpent sur le tétin gauche, l’autre tétée du
+                droit par un enfant nu, et par ces deux endroits, quand l’eau est grande, elles
+                jettent l’eau, si bien que ceux qui entrent pour aller dedans sont mouillés. Dedans
+                le plus large, il y a deux petites statues de marbre blanc, comme les deux femmes
+                aussi en sont, et tous les autres portraits de <persName ref="#Cupidon"
+                    >Cupidon</persName> qui, du bout de leur flèche encochée sur l’arc,
+                s’entre-jettent l’eau. Aux pieds desdits <persName ref="#Cupidon">Cupidon</persName>
+                sont deux grosses têtes de chaque côté qui versent l’eau en bas, et l’alentour
+                embelli d’hommes sauvages et de satyres cornus. <persName ref="#TorquatoTasso"
+                    >Le</persName> bas de la fontaine est plus avare, devant lequel infinis petits
+                tuyaux cachés en terre élancent l’eau fort haut et trempent l’entre-deux des jambes
+                de ceux qui en approchent. Une grande statue de femme avec un pot verse l’eau sans
+                cesse, et le dessus de la grotte dégoutte toujours, au bas de laquelle dedans ledit
+                vase, sont deux gros dragons qui, par la bouche, jettent aussi de l’eau en
+                croissant, et autres belles particularités qui sont toutes plus aisées à voir qu’à
+                retenir, tant elles sont abondantes. Discours viatiques, p. 68. </p>
+            <p> Pratolino [<date when="1588">1588</date>] De là, nous fûmes
+                conduit par le châtelain dedans des jardin, dans lesquels nous vîmes quelques
+                fontaines et quelques statues et, montant un peu plus haut, vîmes une grosse et
+                ferme roche sur laquelle est assis un grand et gros sauvage qui, par un vase jette
+                tant d’eau dedans un grand bassin, qu’elle porte une galère. Ledit bassin est garni
+                de poissons en grande quantité et tout pavé et entouré de petits paliers. Derrière
+                le rocher, se monte à une fontaine, belle entre les excellemment belles, et laquelle
+                par mille tuyaux, par cornes de limaçons et toutes autres sortes de telles bêtes,
+                jette de l’eau si abondamment et de tant de côtés que personne ne peut qu’il ne soit
+                mouillé, s’il y entre, puis, en descendant, nous fûmes à l’entour du grand bassin et
+                descendîmes jusqu’au château qui a devant soi une belle place, toute verte, le long
+                de laquelle, de chaque côté, sont trois statues, et entre elles, des pyramides
+                toutes couvertes de lierre. Après lesquelles vues, par un jardin de simples, dans
+                lequel on voit aussi une belle petite fontaine, nous tournâmes à l’entour du château
+                et, descendant par l’autre escalier, nous allâmes à main gauche par un chemin fait
+                exprès et pavé, vîmes une riche statue noire et plusieurs autres, sur le chemin
+                pris, avec un long ruisseau qui, descendant, rend plusieurs larges bassins pleins
+                d’eau, avec un doux et plaisant murmure causé par les petits cailloux qui sont
+                expressément mis en forme de degrés cavés à la descente dudit ruisseau, qui, en
+                coulant, fait une très artificieuse fontaine dedans une belle grotte. La fontaine
+                est de telle industrie que celui qui en entre, marchant sur un degré qu’il faut
+                descendre, se baigne d’eau par les deux côtés, et a des sièges de pierre sur
+                lesquels quiconque est assis, en les pressant, fait que l’eau, par un tuyau qui est
+                enterré, lui saute au visage, comme encore tout à l’entour du pavé ; elle est pleine
+                de trous, qui tous jettent de l’eau quand les tuyaux se tournent, et aux côtés
+                encore, y en a de semblables et tant qu’aucuns, craignant d’être mouillés, n’y
+                voulurent entrer. Discours viatiques, p. 77-79. </p>
+            <p>
+                <placeName ref="#Palerme">Palerme</placeName> [<date when="1589">1589</date>] Tout autour de ladite ville, à
+                deux ou trois milles à la ronde, se trouvent de très beaux jardins, abondant de
+                toutes sortes de fruits, et principalement en oranges, citrons et grenades, étant
+                une très belle chose de voir les arbres toujours chargés de feuilles et de fruits,
+                et, ce qui est plus rare, de voir des fleurs qui rendent une odeur fort suave, et du
+                fruit, quant et quant à un même arbre. Discours viatique, p. 127. </p>
+            <p>
+                <placeName ref="#Malte">Malte</placeName>, Bosquet [<date when="1589"
+                    >1589</date>] Ce lieu est le plus beau qui soit en toute l’île, non
+                pour le bâtiment, qui est petit, mais pour les jardins, dans lesquels se trouve
+                toute sorte de beaux arbres fruitiers, comme orangers, citronniers, grenadiers et
+                autres arbres précieux, desquels y a grande quantité et plus en ce seul lieu là
+                qu’en tout les reste de l’île. Ce lieu est assez bien accommodé d’allées pour se
+                promener jusqu’à quelque fontaine artificielle faite pour le Grand-Maître, qui est à
+                présent M. de Verdales, ombrage fort propre en été, étant ledit lieu en un vallon
+                fort plaisant. Discours viatiques, p. 155. </p>
+            <p> Nocera [<date when="1589">1589</date>] Étant arrivés en ce
+                lieu à bonne heure, nous eûmes le loisir d’aller auparavant souper voir les beaux
+                jardins du duc, qu’il faisait encore faire nouvellement, auxquels se voient de très
+                belles allées toutes d’orangers et limoniers, et au milieu des carrés, de très beaux
+                compartiments ornés de très belles statues de marbre en très grande quantité. Il se
+                voit aussi, au milieu dudit jardin, un très beau vivier fort bien accommodé, comme
+                aussi de très belles fontaines. Mais entre autres choses, ce qui est de plus rare,
+                est une grotte dessous terre, longue de trois cents pas et large de quinze ou seize,
+                laquelle est fort proprement et mignardement incrustée partout de ces petites
+                coquilles et cailloux de toutes sortes de couleurs, avec lesquels sont représentés
+                contre les murailles plusieurs belles chasses et histoires très bien faites. Outre,
+                il y a en ce lieu un certain écho qui rend d’un bout de ladite grotte à l’autre,
+                pour mettre les musiciens en ce lieu pendant que l’on pourrait dîner ou souper à la
+                fraîcheur à l’autre bout. Ce lieu n’était encore du tout parfait, mais l’on y
+                travaille fort, et crois certainement que quand il sera parachevé, que ce sera un
+                des beaux lieux qui soient en ces quartiers-là. Discours viatiques, p.
+                169-170. </p>
+            <p> VII Simon Goulart (<date when="1543">1543</date>-<date
+                    when="1628">1628</date>) </p>
+            <p> Simon Goulart/ Du Bartas, La Seconde Sepmaine, <date when="1584">1584</date>, éd.
+                    <placeName ref="#Anvers">Anvers</placeName>, <date when="1591">1591</date>. </p>
+            <p>
+                <placeName ref="#Tivoli">Tivoli</placeName> [<date when="1584">1584</date>-<date when="1591">1591</date>] <placeName ref="#Tivoli">Tivoli</placeName>. C’est une ville plaisante au quartier
+                    d’<placeName ref="#Italie">Italie</placeName> qu’on appelle aujourd’hui la
+                Campagna di <placeName ref="#Rome">Roma</placeName>, près de laquelle se voient
+                beaucoup d’antiquités. Anciennement, elle se nommait Tibur. En icelle, le cardinal
+                de <placeName ref="#Ferrare">Ferrare</placeName> a un lieu de plaisance (car elle
+                n’est pas loin de <placeName ref="#Rome">Rome</placeName>) où les eaux coulent par
+                des roues et engins faits de telle sorte, que le bruit rend une sorte de musique
+                agréable. Les machines hydrauliques sont celles que l’eau fait tourner sans l’aide
+                d’hommes. Voyez <persName ref="#Vitruve">Vitruve</persName> au 10e livre, chapitre
+                9, 10 etc. Les ruisseaux de l’Eden rendaient un bruit plus doux que les inventions
+                modernes, quoique remarquables, comme l’on sait que de tout temps, les grands
+                seigneurs d’<placeName ref="#Italie">Italie</placeName> ont été curieux de ces
+                gentillesses par-dessus les autres, comme leurs palais et vergers magnifiques en
+                font encore foi. Simon Goulart, in Du Bartas, La seconde Semaine, <date
+                    when="1591">1591</date>, p. 88. </p>
+            <p>
+                <persName ref="#HenriVIII">VIII</persName> Jean Tarde (<date when="1561">1561</date>-<date when="1636"
+                    >1636</date>) </p>
+            <p> Jean Tarde, Deux voyages en <placeName ref="#Italie">Italie</placeName> (<date
+                    when="1593">1593</date> et <date when="1614">1614</date>) ; BnF, ms. Périgord
+                106 ; éd. Fr. Moureau et M. Tetel, Biblioteca del viaggio in <placeName
+                    ref="#Italie">Italia</placeName>, 22, CIRVI, Genève, Slatkine, <date when="1984"
+                    >1984</date>. </p>
+            <p> Pratolino [<date when="1593">1593</date>] Où nous vîmes la
+                fontaine qui est sous le Colosse, qui est très belle ; fûmes dans le Colosse, le
+                vîmes par le dehors faisant le tour de ce grand réservoir dans lequel vomit l’eau,
+                le monstre que le Colosse presse de sa main […]. Dans ce lieu est le Mont de
+                Parnasse tout parsemé de dieux, déesses, muses, nymphes de marbre blanc ; au-dedans
+                est une orgue que l’eau fait sonner, donnant le vent et maniant le clavier, et ainsi
+                on oit cette harmonie dans la montagne sans que on voie rien ni que personne y soit. J. Tarde, Deux voyages en <placeName ref="#Italie"
+                >Italie</placeName>, p. 36-37. </p>
+            <p> IX <persName ref="#Claude">Claude</persName>-<persName ref="#Henoch">Enoch</persName>
+                Virey (<date when="1566">1566</date>-<date when="1636">1636</date>) </p>
+            <p>
+                <persName ref="#Claude">Claude</persName>-<persName ref="#Henoch">Enoch</persName>
+                Virey, Vers itineraires allant de <placeName ref="#France">France</placeName> en
+                    <placeName ref="#Italie">Italie</placeName>. <date when="1592">1592</date> ;
+                Vers itineraires allant de <placeName ref="#Venise">Venise</placeName> à <placeName
+                    ref="#Rome">Rome</placeName>. <date when="1593">1593</date>, Arsenal ms <date
+                    when="1051">1051</date>; éd. A. Bettoni, <persName ref="#ParisMythologie"
+                    >Paris</persName>, Société des textes français modernes, <date when="1999"
+                    >1999</date>. </p>
+            <p> Pratolino [<date when="1593">1593</date>] Délaissant à main
+                droite un peu le grand chemin, J’allai voir un beau lieu qu’on nomme
+                Pratolin […]. Là, cent grottes on voit, où les eaux jaillissantes, D’invisibles ressorts font cent choses plaisantes, Et
+                partout, sur des hauts, aux pentes et aux vaux, Des statues et corps
+                d’hommes et d’animaux, Que je remarque ici, comme il plaît à la Muse, Que dedans mon narré, mon esprit libre en use. Aussi par
+                ci, par là, de droit, travers, biais, Les yeux vont découvrant tout
+                autour du palais, Car le lieu est confus, de haut, de bas, de pente, Où quelques escaliers font montée et descente […]. Au
+                surplus, les parois et les voutes des lieux Où ces spectacles sont ainsi
+                offerts aux yeux, De cailloux fort mignards et d’éponges marines Sont encroûtés partout, et d’âpres roches ont mines, Des
+                perles y étant parsemées d’un art Qu’il semble qu’elles soient nées en
+                chaque part ; Des branches de corail s’y voient agencées, Et
+                comme au naturel, coquilles enfoncées. Et je ne redis pas les divers
+                ornements Que de bronze et de marbre y font enchâssements, Ni
+                tous les animaux, qui par dedans se trouvent, Et par ressorts secrets
+                comme de soi se meuvent. Si que, de grotte en grotte allions tous bien
+                joyeux Et tout émerveillés de voir tant de beaux jeux, Quand,
+                ne doutant de rien, en une on nous débonde Une pluie à randon, la plus
+                forte du monde, Qui de tous les endroits, et d’en-bas et d’en-haut, De droit fil, de biais, sans merci nous assaut Et nous
+                trempe si bien, qu’en nous voyant, il semble Que nous étions tombés au
+                fond d’un fleuve ensemble […]. Bref, quelque part qu’on aille, il n’y a
+                rien que beau Et que jeux en ce lieu que partout y fait l’eau. Un jardin comparti de diverses bordures, D’allées, de sentiers et de
+                vertes parures, Y va riant aussi, et tout délicieux […]. Fort
+                proche, nous entrons dans les errants sentiers D’un labyrinthe grand,
+                planté de verts lauriers, Qui en son centre tient un circuit de cent
+                brasses, Et sur colonnes, fait une coupe à huit faces, Au
+                sommet de laquelle, un rocher spongieux Sur treilles de fer jette un flux
+                d’eau copieux. Et là nous achevons de voir toutes les choses Qui sont à Pratolin royalement encloses, Disant utile adieu au fontainier
+                courtois Qui nous avait si bien fait mouiller par deux fois, Les grottes nous montrant, prenant congé semblable Du concierge aux
+                passants pour le gain favorable. Virey, Vers itineraires allant de
+                    <placeName ref="#France">France</placeName> en <placeName ref="#Italie"
+                    >Italie</placeName>, p. 68-75. </p>
+            <p> Caprarola [<date when="1593">1593</date>] <placeName ref="#Caprarola">Caprarole</placeName>, maison des Farnèse, à voir, Tire les voyageurs, prête à les recevoir : De statues de
+                marbre et d’œuvres de peinture, Et de meubles ayant pompante la
+                structure, Et de jardins de même en tout délicieux, D’allées,
+                de sentiers, et carrés somptueux, Et d’arbres abondants, qui riches ont
+                leurs branches De fruits, et pommes d’or, aigres, douces et franches. Et pour moi je croyais, de leurs beautés confus, Des
+                Hespérides voir ceux, ou d’Alcinoüs, Et je ne pense pas que sur chemin ou
+                voie, Rien au monde de noble, en voyageant, l’on voie. Virey,
+                Vers itineraires allant de <placeName ref="#Venise">Venise</placeName> à <placeName
+                    ref="#Rome">Rome</placeName>, p. 112. </p>
+            <p> X Jacques de Villamont (<date when="1558">1558</date>-<date
+                    when="1628">1628</date>) </p>
+            <p> Jacques de Villamont, Les Voyages. <persName ref="#TorquatoTasso">Le</persName>
+                premier contient la description des villes et forteresses de l’<placeName
+                    ref="#Italie">Italie</placeName> […], <persName ref="#ParisMythologie"
+                    >Paris</persName>, <persName ref="#Claude">Claude</persName> de Monstr’œil et
+                Richer, <date when="1595">1595</date>, rééditions, <date when="1596">1596</date>,
+                    <date when="1598">1598</date>, <date when="1600">1600</date>, <date when="1602"
+                    >1602</date>, <date when="1604">1604</date> ; Arras, G. Bauduyn, <date
+                    when="1598">1598</date>. </p>
+            
+            
+            <p>
+                <placeName ref="#Rome">Rome</placeName>, Orti Farnesiani sur le Palatin [<date when="1588">1588</date>] <persName ref="#TorquatoTasso">Le</persName> second mont est appelé Palatino, sur
+                lequel anciennement était le palais maior où les Empereurs Romains faisaient souvent
+                leur demeure, sur les ruines duquel le défunt cardinal Farnèse fit faire un très
+                superbe et délectable jardin, car à mesure que la montagne monte, il la fit aplanir
+                de telle sorte qu’il y a l’un sur l’autre quasi deux jardins, les promenoirs
+                desquels sont tant beaux, droits et unis, ornés d’antiques statues de marbre,
+                d’orangers, grenadiers et melonnières, tous portant fruits, qu’il semble aux
+                spectateurs entrer en un petit Paradis terrestre : mais s’il s’est montré superbe en
+                tel édifice, il a bien d’avantage fait paraître sa grandeur et magnificence en la
+                somptuosité de son palais. J. de Villamont, Les Voyages, f. 25. </p>
+            <p>
+                <placeName ref="#Tivoli">Tivoli</placeName> [<date when="1588">1588</date>] <placeName ref="#Tivoli">Tivoli</placeName>, qui est une ville dite des Anciens
+                Tibur, située sur une montagne, à dix mille de <placeName ref="#Rome"
+                    >Rome</placeName>, sur laquelle y a un palais accompagné d’un jardin
+                merveilleux, que le cardinal de <placeName ref="#Ferrare">Ferrare</placeName> fit
+                faire en son vivant, auquel y a trente et cinq fontaines faites ingénieusement,
+                desquelles les premières sont dans la salle du palais qui est bâti sur ladite
+                montagne, et duquel on voit <placeName ref="#Rome">Rome</placeName> et ses
+                campagnes. Et y a un très beau jardin qui est au pendant d’icelle, pour entrer
+                dedans lequel, on descend un escalier vers la fontaine de Léda, qui a son aspect sur
+                une allée de deux cent soixante pas de long, et de large quatorze, joignant laquelle
+                est le jardin secret, où sont les fontaines de la Licorne et du Padiglion qui
+                jettent l’eau en forme de miroirs, ayant à l’un des bouts la grotte de <persName
+                    ref="#Diane">Diane</persName> et la fontaine de <persName ref="#Pallas"
+                    >Pallas</persName>, toutes enrichies de peintures mosaïques. Descendant de
+                l’allée par petites travertines couvertes d’arbres, on parvient à la seconde quasi
+                de pareille longueur que la première mais non si large, en laquelle sont trois
+                fontaines nommées du <persName ref="#Dieu">dieu</persName>
+                <persName ref="#Asclepios">Esculape</persName> et des déesses Aréthuse et Pandore.
+                De celles-ci, continuant la descente par autres travertines, on passe la tierce et
+                quarte allée, où sont les fontaines des déesses Pomone et Flora, en descendant
+                encore un peu, on entre en une bellissime allée, qui, à ses deux bouts, a deux
+                magnifiques fontaines, l’une desquelles représente <placeName ref="#Rome"
+                    >Rome</placeName> avec ses sept Montagnes, et l’autre est la superbe fontaine
+                qui descend d’un grand rocher fait artificiellement, par le milieu duquel sort l’eau
+                en abondance, côtoyant les statues de la Sibylle Albunée, et celles des rivières
+                d’Herculane et Aniene qui jettent l’eau dans trois vases, desquels par après elle
+                tombe toute en un, qui est environné de dix nymphes qui se délectent pareillement à
+                verser de l’eau. Peu distant de celles-ci, est la fontaine de <persName
+                    ref="#Bacchus">Bacchus</persName> et la grotte de <persName ref="#Venus"
+                    >Vénus</persName>, avec une fontaine en laquelle quatre enfants nus se lavent en
+                jetant l’eau en un grand vase, où <persName ref="#Venus">Vénus</persName> se baigne.
+                    <persName ref="#TorquatoTasso">Le</persName> long de l’allée mentionnée
+                ci-dessus sont trois aqueducs l’un sur l’autre, desquels l’eau sort en diverses
+                manières, par cinquante-huit vases de terre qui ressemblent à un navire sans mât.
+                Descendant plus bas, on parvient à la fontaine où sont quatre dragons en un vase
+                plein d’eau, lesquels s’efforçant de voler, la jettent fort loin par leurs gueules,
+                sortant de leurs queues cent mille canonnades, que la force de l’eau fait jouer, en
+                montant la hauteur de deux lances. Pour la décoration d’une chose si belle, se
+                voient deux escaliers de pierre de quarante-quatre degrés chacun, avec leurs
+                basements et parapets, au haut desquels l’eau sort en grande quantité. On voit aussi
+                au bas de la dernière allée trois beaux réservoirs pour mettre le poisson, au bout
+                desquels est la fontaine de <persName ref="#Neptune">Neptune</persName>,
+                représentant la grande mer Océane, et celle de la déesse Nature, tant ingénieuse et
+                belle qu’elle semble plutôt miraculeuse que naturelle, pour ce que sur celles-ci
+                sont des orgues qui par la force de l’eau jouent d’elles-mêmes des chansons en
+                musique à quatre parties. Y sont aussi des rossignols qui ne cessent de gazouiller ;
+                et y a nombre de fontaines, desquelles l’eau jaillît en haut, menant un bruit si
+                doux, avec le son des orgues et chants des rossignols, qu’il semble aux écoutants
+                être en un petit Paradis. Et crois qu’en tout le monde ne se pourrait à peine
+                trouver chose semblable. Se voit encore la grotte de la Sibylle, la fontaine
+                d’Antinoë et celle des Empereurs. Mais venant à jeter les yeux bien avant dans le
+                jardin, on a la vue d’une belle tonnelle faite en manière de croix pour entrer en
+                laquelle on passe par des portinaux ; au milieu vous voyez un dôme tout couvert de
+                verdure auquel est une table environnée de fontaines. Et joignant ladite tonnelle et
+                aux quatre endroits qui s’alignent sur icelle, sont les parterres où sont semées les
+                herbes potagères de diverses sortes, et à leurs bords, y a chacun un labyrinthe bien
+                compassé. Je ne veux oublier la fontaine des oiseaux qui chantent par la force de
+                l’eau, et que vous diriez proprement être de voix naturelles, mais lorsque
+                s’apparaît la nocturne chouette, levant la teste en haut pour écouter leurs chants,
+                les petits animaux incontinent se taisent puis, disparaissant la chouette, ils
+                recommencent d’une gentille façon et s’efforcent de chanter plus fort que devant. De
+                l’autre côté, sur un mont verdoyant, se voit le cheval de Pégase, et autres choses
+                très belles, que je laisserai à présent, me contentant de dire que j’estime ce
+                jardin l’un des plus beaux de l’<persName ref="#PrincesseEurope">Europe</persName>
+                et peut-être du Monde. Villamont, Les Voyages, <date when="1596"
+                    >1596</date>, f. 41v-43. </p>
+            <p> XI Jacques Esprinchard (<date when="1573">1573</date>-<date
+                    when="1604">1604</date>) </p>
+            <p> Jacques Esprinchard, Journal de ses voyages, éd. L. Chatenay, <persName
+                    ref="#ParisMythologie">Paris</persName>, SEVPEN, <date when="1957">1957</date>. </p>
+            <p>
+                <placeName ref="#Lyon">Lyon</placeName>, jardin de la Villa La Claire, à Vaise [<date when="1597">1597</date>] Nous vîmes près de cette
+                porte en allant à ladite île, le jardin de <persName ref="#SaintJean">S</persName>.
+                Clarissimo, Italien, lequel est très magnifique, en toutes sortes, et le plus beau
+                qui soit dedans <placeName ref="#Lyon">Lyon</placeName>. On voit à l’entrée une
+                belle basse-cour, contre les parois de laquelle sont peints à cheval tout de leur
+                long, les plus anciens et les plus valeureux capitaines d’entre les Romains. Et à
+                côté se voit une très-excellente et artificielle fontaine, faite de coquillages
+                rapportés, de toutes sortes qui se peuvent trouver, et entre autres de très grandes
+                places de nacre de perle, de corail, de cristal, d’albâtre et de marbre, dont le
+                grand bassin est. On voit au-dessus de la fontaine ces deux vers en lettres d’or : Hanc ornans Clara, claram, Clarissimus unda Cuncta fecit
+                clarus, quo sua clara forent. [En ornant la Claire de cette eau claire, l’illustre Clarissimo a tout fait pour faire clairement voir ses biens] Quand on est sorti de cette basse-cour, on entre ès jardins qui sont
+                fort spacieux, et ornés de divers parterres et plusieurs beaux cabinets, tous
+                couverts de verdure. J. Esprinchard, Journal de ses voyages, p. 243. </p>
+            <p> XII Jean-Antoine Rigaud (actif en <date when="1600"
+                    >1600</date>) </p>
+            <p> Jean Antoine Rigaud, Recueil des choses rares, notables, antiques, citez,
+                forteresses principales d’<placeName ref="#Italie">Italie</placeName>,
+                    Aix-en-<placeName ref="#Provence">Provence</placeName>, Jean Tolosan,<date
+                    when="1601">1601</date>. </p>
+            <p> Gênes, jardin du Prince Doria [<date when="1600">1600</date>] Une belle basse cour qui regarde au jardinage, serrée d’une barrière de marbre en
+                forme de galerie et petits piliers à quatre pans de hauteur, ledit jardin tout
+                d’allées, herbes diverses et vives par lesquelles est représenté oiseaux, lions,
+                galères et navires [manchette : raretés du jardin]. […] Au-dessus du
+                palais et à l’opposite de la face de terre, un autre beau et grand jardin, fontaines
+                et entre ledit jardin y passe le grand chemin. Au jardin de mer y sont deux
+                fontaines de marbre belles, et au plus bas les quatre saisons relevées en marbre et
+                une galerie ou barrière. J. A. Rigaud, Recueil des choses rares
+                    d’<placeName ref="#Italie">Italie</placeName>, f. 3-3v. </p>
+            <p> Pratolino [<date when="1600">1600</date>] [manchette : Comment
+                l’auteur eut permission de voir Pratolino, et note aussi que pour voir les raretés
+                de chaque cité, il allait librement faire la révérence aux princes, seigneurs et
+                ambassades, par la connaissance desquels, il a vu la plupart de ce qu’il a écrit de
+                rare et d’antique : car les grands personnages d’<placeName ref="#Italie"
+                    >Italie</placeName> prennent plaisir à faire voir les singularités de leur
+                maison aux personnes qui les vont visiter et rendre soumission telle qu’il faut]. Pratolino, situé sur le vallon de collines arrosables, couvertes
+                d’une infinité de différents arbres, où entre autres choses rares et presque
+                incroyables, y est dressé le mont Parnasse, avec les Muses et le Cheval volant ;
+                au-dedans des orgues et instruments qui jouent en musique, madrigaux et chansons. En
+                un autre lieu, et dans le mont feint Apennin, des oiseaux divers sur arbres qui
+                chantent aussi diversement. Sous la grotte du palais, le <persName ref="#Dieu"
+                    >dieu</persName> Pan qui joue de ses flageolets à huit en main. La nymphe
+                Galatée qui sort d’une caverne avec sa cruche, et s’en va puiser de l’eau à une
+                fontaine, et s’en retourne encore en son habitation. Un ange qui trompette. Un
+                paysan qui donne à boire à un dragon. Des chasseurs et chiens qui poursuivent de
+                chasse en courant, toutes lesquelles choses jouent, chantent, aboient et courent
+                respectivement, sans que nul touche, donne vent ni y mette lors la main, mais vont
+                par ressort et force d’eau. Il y a beaucoup de statues qui sont de fontaines en
+                abondance, toutes de marbre. La statue de <persName ref="#Jupiter"
+                    >Jupiter</persName> sur le plus haut du jardin. Un labyrinthe de laurier qui en
+                a quatre dedans. Un géant ou Colosse de grandeur de 60 bras, fait de pièces de
+                pierres, feint pour le mont Apennin, régissant celui-ci, et jette eau en abondance
+                dans un pesquier ou vivier de poissons, fait en forme de théâtre, au pied duquel y a
+                un pré orné de treize statues de chaque côté, mêlées avec quatorze pyramides aussi
+                en chaque endroit, couvertes de lierre. À droite en descendant, un petit temple fait
+                en dôme pour y dire la messe, et près, une grotte ou cave où il y a une ourse et ses
+                petits, qui jette eau. <persName ref="#TorquatoTasso">Le</persName> palais du
+                Grand-duc en nombre de cent chambres et deux salles, est de telle façon bâti que les
+                degrés vont par tout le palais sans occuper nulle chambre. Au dernier dudit palais
+                et comme une petite basse-cour, un pré où y a une grotte et plusieurs fontaines, et
+                descendu d’icelui par degrés, à droite, y a un grand chemin à cinq cents pas de
+                long, lequel plus s’éloigne du palais, plus pend, et si doucement qu’on ne s’en
+                prend garde, et a trente fontaines de chaque côté ; lesquelles avec grand et doux
+                murmure versent l’eau l’une à l’autre. Au bout une fontaine sortant des mains et
+                draps d’une statue en marbre d’une lavandière qui a en ses pieds un enfançon qui
+                jette eau par la verge, à côté gauche d’icelle est ledit mont Parnasse, et remontant
+                audit palais à droite, viviers de poissons de diverses sortes. Après et plus haut,
+                une fontaine avec beaucoup de statues, au dessus, tout ferré et muraillé, le ciel
+                couvert d’un rets de fer, l’oisellerie, arbres, fontaines, grottes et force sortes
+                d’oiseaux dedans et sur ladite oisellerie, le jardin secret, avec fontaines
+                redressées en pierres fines et colonnes de porphyre : et encore, descendant de
+                l’autre côté du palais, une fontaine qui sort de la bouche d’un géant abondant d’eau
+                à plus de cinquante viviers de poisson de l’un à l’autres. La fontaine rousse, une
+                autre qui sort auprès d’un paysan d’un canon de boutte, et un flacon aussi qui raye,
+                et pour ce, est dite la fonte del fiasco. La grotte de <persName ref="#Cupidon"
+                    >Cupidon</persName> qui plaint son arc rompu, qui jette eau et tourne rond, et
+                des engins sur la porte, et des sièges léans à faire mouiller par surprise, et
+                infinité de choses notables, aux fontaines dessous le palais et de l’Apennin, où n’y
+                a faute de diverses et riches coquilles et toutes sortes de poissons de mer, nacre,
+                corail, pièces d’albâtre et de marbre, comme glaçons de porphyre, jaspe, agate et
+                choses précieuses dignes des princes. Tables à manger, lieux pour rafraîchir le vin,
+                lieux encore pour se laver en été, grotte qui semble tomber toutefois très forte :
+                Bref trop long à réciter. Nous y fûmes tout un jour par l’expresse permission du
+                Grand-duc. J. A. Rigaud, Recueil des choses rares d’<placeName
+                    ref="#Italie">Italie</placeName>, f. 79-80. </p>
+            <p> XIII Pierre Bergeron (<date when="1580">1580</date>-<date
+                    when="1637">1637</date>) </p>
+            <p> Pierre Bergeron, Voyages, BnF, Fr. <date when="5560">5560</date>; Voyages en
+                    <placeName ref="#Italie">Italie</placeName> (<date when="1603">1603</date>-<date
+                    when="1612">1612</date>), éd. Luigi Monga, Biblioteca del viaggio in <placeName
+                    ref="#Italie">Italie</placeName>, CIRVI, Moncalieri, <date when="2005"
+                    >2005</date>. </p>
+            <p> Pratolino [<date when="1603">1603</date>] Pratolino, à 7
+                milles de <persName ref="#Masaccio">Florence</persName>, lieu de plaisance et de
+                délices du Grand-duc, où il y a nombre de belles grottes, artifices d’eau, jardins,
+                vergers, statues antiques et modernes, et mille autres raretés, et surtout les
+                hydraules et flûtes et orgues d’eau, où est le mont Olympe et les neuf Muses et le
+                    <persName ref="#Dieu">dieu</persName> Pan qui joue de la flûte près Syrinx
+                fuyant et muée en roseau avec plusieurs autres singularités. P. Bergeron,
+                Voyages en <placeName ref="#Italie">Italie</placeName>, p. 81. </p>
+            <p>
+                <placeName ref="#Tivoli">Tivoli</placeName> [<date when="1601">1601</date>] À <placeName ref="#Tivoli"
+                    >Tivoli</placeName> se voient aujourd’hui les admirables palais et jardins du
+                cardinal d’Este, où il y a les fameuses hydraules et orgues d’eau, avec une infinité
+                d’autres artifices, de statues antiques et surtout de <placeName ref="#Rome"
+                    >Rome</placeName> et des sept Montagnes avec leurs plus célèbres édifices. Là
+                aussi sont de très belles chutes d’eau artificielles avec l’arc-en-ciel qui y paraît
+                à l’apparition du soleil, puis des Dragons vomissant l’eau avec un bruit merveilleux
+                et qui imite les bourdonnements du tonnerre. Là y a aussi des imitations de pluies
+                et compostes [sic] soudaines, et des vents et d’autres impressions naturelles et
+                météorologiques. P. Bergeron, Voyages en <placeName ref="#Italie"
+                    >Italie</placeName>, p. 55. </p>
+            <p> XIV Henri de Beauvau, baron de Manonville (né en <date
+                    when="1578">1578</date>) </p>
+            <p> Henri de Beauvau, Relation journalière du voyage au Levant [Toul, Du Bois, <date
+                    when="1608">1608</date>], Nancy, Garnisch, <date when="1615">1615</date>. </p>
+            <p>
+                <placeName ref="#Malte">Malte</placeName>, <persName ref="#TorquatoTasso"
+                    >Le</persName> Bosquet [<date when="1605">1605</date>] <persName ref="#TorquatoTasso">Le</persName> Bosquet n’est environ qu’à trois milles
+                de là, lieu de plaisir du Grand-Maître, qui est une maison carrée fort agréable,
+                bâtie par le Grand-Maître de Verdales, environnée de fossé, taillée dans le roc.
+                Tout auprès il y a une autre maison de plaisance accompagnée d’un grand jardin, que
+                la quantité des fontaines et toutes sortes d’arbres qui y sont rendent fort
+                délectables. H. de Beauvau, Relation journalière du voyage au Levant,
+                    <date when="1615">1615</date>, p. 174. </p>
+            <p> XV Florisel de Claveson (<date when="1575">1575</date>-<date
+                    when="1610">1610</date>) </p>
+            <p> Florisel de Claveson, Voyage d’<placeName ref="#Italie">Italie</placeName> (<date
+                    when="1608">1608</date>-<date when="1609">1609</date>), <persName
+                    ref="#ParisMythologie">Paris</persName>, BnF, Clairambault <date when="1006"
+                    >1006</date> ; éd. J.-C. Dubé, Biblioteca del viaggio in <placeName
+                    ref="#Italie">Italia</placeName>, 62, Cirvi, Moncalieri, <date when="2001"
+                    >2001</date>. </p>
+            <p> Pratolino [<date when="1608">1608</date>] On a la vue d’un
+                grand parc garni de quantité de pins, et autres sortes d’arbres ; ledit parc séparé
+                par le milieu d’une belle et longue allée en pente, depuis le pied de ladite
+                terrasse jusqu’au fond de celui-ci, bordé d’un et autre côté de pierre de taille, la
+                hauteur de deux pieds ; au-dessous de laquelle muraille, de degrés en degrés sont
+                sources d’eau qui coulent et bouillonnent tout le long de sa pente, et lâchant des
+                ressorts, à force jetons d’eau, la couvrent en arcade. Sous ladite terrasse est la
+                fontaine principale, où d’un côté en entrant, à main droite, l’on voit la figure
+                d’un ange portant une trompette, laquelle il fait sonner, et au dessous de lui, à
+                côté, celle d’un rustique, qui tient une écuelle à la main, laquelle il plonge en
+                l’eau par mouvement, pour donner à boire à un Dragon, lequel hausse et baisse la
+                teste dans ladite écuelle. A l’opposite, et sous la même grotte, est une autre
+                fontaine, où l’on voit une Nymphe muée en olivier, ayant près d’elle un <persName
+                    ref="#Dieu">Dieu</persName> Pan, assis sur son cul de Satyre, et se levant
+                debout, joue du flageolet, faisant des laides et plaisantes grimaces. Sous la même
+                terrasse, dans des diverses voûtes, sont une infinité de sources d’eau, qui font
+                mouvoir quantité de figures. L’on ne saurait marquer le nombre de fontaines, ni
+                moins spécifier les diverses statues qui ornent ledit lieu, d’où, avant que sortir,
+                voulûmes voir encore ce beau mont de Parnasse qui est dans ledit parc, embelli à sa
+                cime de son cheval Pégase environné de Muses, le tout en marbre fin, et dans la
+                grotte qui est sous ledit mont, les eaux y font jouer des orgues, lesquelles on
+                entend de plus de mille pas. F. de Claveson, Voyage d’<placeName ref="#Italie">Italie</placeName>, p. 88-89. </p>
+            <p> Bagnaia <date when="1608">1608</date>] Ayant eu avis d’aller voir le beau lieu de
+                Bagnaia, pour contenter nos curiosités, ne fîmes difficulté nous détourner deux
+                mille pour un si bon sujet. C’est le plus beau jardin de toute l’<placeName
+                    ref="#Italie">Italie</placeName> pour l’abondance et beauté de ses eaux,
+                artistement conduites (la figure duquel je mettrai en la page suivante, pour l’avoir
+                place pour le représenter), le cardinal Gambara l’ayant fait mettre en la perfection
+                qu’on le voit, l’ayant, en après lui, substitué aux neveux des Papes, comme de
+                présent en jouit le cardinal Montalto, neveu du pape Sixte. F. de
+                Claveson, Voyage d’<placeName ref="#Italie">Italie</placeName>, p. 94. </p>
+            <p>
+                <placeName ref="#Tivoli">Tivoli</placeName> [<date when="1608">1608</date>] Ce qui embellissait davantage
+                le lieu de <placeName ref="#Tivoli">Tivoli</placeName> était le magnifique jardin
+                qu’y avait fait construire le cardinal d’Este, bien déchu, selon mon opinion, de sa
+                première splendeur, ayant encore les marques, bien qu’il soit mal entretenu, du plus
+                beau lieu, non seulement de l’<placeName ref="#Italie">Italie</placeName>, mais je
+                crois, de l’<persName ref="#PrincesseEurope">Europe</persName>. Au-dessus d’icelui,
+                on voit un grand palais devant lequel y a une très belle allée, longue de deux cents
+                soixante pas, et large de quatorze, d’où, descendant par petits chemins couvert
+                d’arbres, on trouve une seconde allée presque de pareille longueur que la première,
+                en laquelle sont trois belles fontaines, d’<persName ref="#Asclepios"
+                    >Esculape</persName>, d’Aréthuse et de Pandore. Continuant la descente par
+                petites allées dérobées, on trouve une autre grande allée, au bout de laquelle sont
+                les fontaines de Pomone et de <persName ref="#Flore">Flore</persName>. Descendant
+                encore un peu, on voit une très belle allée, le long de laquelle sont trois
+                conduites d’eau, les uns sur les autres, toutes de pierres de taille, qui jettent
+                filets d’eau de tous côtés, par compartiments d’une très belle invention, et à ses
+                bouts sont très belles fontaines, l’une desquelles représente la ville de <placeName
+                    ref="#Rome">Rome</placeName>, avec sa rivière du <placeName ref="#Tibre"
+                    >Tibre</placeName>, ponts, théâtres, amphithéâtres, temples, colonnes et autres
+                ornements ; à l’autre bout, sont celles du grand cheval Pégase, et la magnifique
+                chute d’eau qui descend d’un grand roc artificiel, au haut duquel sont trois grands
+                Colosses, l’un de la Sybille Tiburtine, ou Albunée, les deux autres des fleuves
+                Herculane, et Aniene, qui jettent leur eau dans trois grands vases, desquels puis
+                elle ressort pour emplir un réservoir, autour duquel sont dix nymphes, lesquelles
+                pareillement versent de l’eau dedans. Au dessus du degré de la maîtresse allée du
+                jardin, est la fontaine des Dragons, placée au milieu d’un grand vase plein d’eau,
+                lesquels s’efforçant de voler, la jettent fort loin par leurs gueules, et sortant
+                fait un tel bruit comme coup de canon. On peut descendre par trois divers degrés de
+                ladite fontaine, ayant chacun quarante-trois, quarante-quatre marches, au long
+                desquelles sont petits parapets de la hauteur de ceinture le long desquels sort de
+                petits bouillons d’eau, choses très belle à voir, toutes lesdites eaux emplissent
+                trois réservoirs pour tenir du poisson ; au bout desquels est la fontaine de
+                    <persName ref="#Neptune">Neptune</persName> d’un côté, et de l’autre, de la
+                déesse Nature, où sont des bonnes orgues, et quantité de Rossignols et petits
+                oiseaux gazouillants. Enfin tel nombre de fontaines, compartiments et cabinets,
+                qu’on ne saurait décrire, étant plus à priser encore pour sa très belle assiette, en
+                vue de <placeName ref="#Rome">Rome</placeName> et de ses campagnes, mais pour mieux
+                nous le représenter, en voici la figure [suit la gravure représentant le jardin]. F. de Claveson, Voyage d’<placeName ref="#Italie">Italie</placeName>,
+                p. 103-105. </p>
+            <p> Frascati [<date when="1608">1608</date>-<date when="1609">1609</date>] Descendîmes au palais du cardinal Aldobrandini, auquel est une des
+                belles chutes d’eau qu’on saurait voir, retenue par une vingtaine de degrés de
+                taille, et en glacis, prenant sa source de la cime de la montagne, traversant bois
+                touffus et allées bien couvertes. F. de Claveson, Voyage d’<placeName
+                    ref="#Italie">Italie</placeName>, p. 107. </p>
+            <p> XVI <persName ref="#TorquatoTasso">Le</persName> chevalier Bénard (<date
+                    when="1616">1616</date>) </p>
+            <p>
+                <persName ref="#TorquatoTasso">Le</persName> chevalier [Nicolas] Bénard, <persName
+                    ref="#TorquatoTasso">Le</persName> Voyage de Hierusalem […] Ensemble son retour
+                par l’<placeName ref="#Italie">Italie</placeName>, <persName ref="#ParisMythologie"
+                    >Paris</persName>, D. Moreau, <date when="1621">1621</date>. </p>
+            <p>
+                <placeName ref="#Malte">Malte</placeName>, le Bosquet [<date when="1616"
+                    >1616</date>] <persName ref="#TorquatoTasso">Le</persName> sixième du mois [de décembre], nous
+                louâmes des montures, et avec une guide et conduite, nous allâmes voir il Bosquetto,
+                qui est un château et jardin de plaisance du Grand-Maître, qui est un lieu d’admiration pour être en une île tant stérile. Il est situé entre deux montagnes,
+                au bas desquelles est une plaine remplie de plus de deux mille orangers et
+                citronniers, le reste du jardin est plein d’arbres fruitiers de toutes sortes, comme
+                poiriers, pommiers, abricotiers, pêchers et autres. Au haut, sont plusieurs belles
+                allées, et au milieu de celles-ci, une belle fontaine et grotte qui envoie de l’eau
+                au bas des autres fontaines. N. Bénard, <persName ref="#TorquatoTasso"
+                    >Le</persName> Voyage de Hiérusalem, p. 82. </p>
+            
+            
+            <p>
+                <placeName ref="#Tivoli">Tivoli</placeName> [14 juin <date when="1617">1617</date>] Puis après, allâmes
+                voir le plaisant et admirable jardin du cardinal d’Este, que le feu cardinal de
+                Farnèse jadis fit faire avec tant de dépense et ingénieux artifice, ainsi qu’ont pu
+                remarquer ceux qui ont vu ce jardin accompagné et assorti d’un somptueux et fort
+                magnifique palais, où sont de belles salles et chambres desquelles on voit
+                <placeName ref="#Rome">Rome</placeName> et toute sa plaisante et verdoyante
+                campagne, dans lequel jardin, digne d’être nombré parmi les merveilles du Monde. On
+                ne sait quelle voir la première de tant de belles et admirables fontaines [manchette
+                : fontaines]; entre autres, celle de la Licorne qui est au petit jardin secret, les
+                fontaines de <persName ref="#Pallas">Pallas</persName>, d’Aréthuse, et Pandore, une
+                autre superbe fontaine dont l’eau sort en grande abondance du milieu d’un rocher
+                artificiel, laquelle eau va côtoyant et baignant la statue de marbre blanc de la
+                Sybille Albunée et autres statues de même comme celle de <persName ref="#Venus"
+                    >Vénus</persName> qui se baigne en sa fontaine, celle des quatre dragons qui
+                jettent l’eau fort loin par la gueule, la fontaine de <persName ref="#Neptune"
+                    >Neptune</persName> et plusieurs autres non ici récitées. On voit aussi de très
+                grandes et longues allées, auxquelles y a des tonnelles toutes couvertes de verdure
+                : bref les beaux parterres, compartiments et labyrinthes remplis de toutes sortes de
+                fleurs odoriférantes, de simples et autres plantes, [manchette : plantes] plusieurs
+                orangers, citronniers, oliviers, grenadiers et autres arbres fruitiers de diverses
+                espèces, les beaux réservoirs pleins de poissons d’eau douce et tout ce qui est
+                nécessaire pour rendre accompli un lieu si délectable, se voient en ce petit Eden,
+                [manchette : Eden] si ainsi se doit appeler, mais plutôt un petit raccourcissement
+                d’un second Paradis terrestre, sans toutefois en faire une analogie ou semblable
+                comparaison et proportion, et moins en conformité au premier [manchette :
+                prétérition], tellement qu’il serait impossible, non en un mois, mais au moins en un
+                demi-jour ou environ que nous y sommes promenés et contenté notre vue, de pouvoir
+                décrire et réciter la dixième partie de ces merveilles. Et sorti que nous fûmes,
+                après avoir contenté le jardinier. Vînmes par un beau pays plein d’oliviers et de
+                vignes, passer à l’Aqua di Solfo. N. Bénard, <persName
+                    ref="#TorquatoTasso">Le</persName> Voyage de Hiérusalem, p. 458-460. </p>
+            <p>
+                <placeName ref="#Rome">Rome</placeName>, Orti Farnesiani sur le Palatin [<date when="1617">1617</date>] Sur le Mont Palatin […], sur les
+                ruines et vestiges de plusieurs temples et palais qui jadis ont été bâtis, on voit
+                un très beau et grand jardin appartenant au révérendissime cardinal Farnèse, rempli
+                d’orangers, citronniers, grenadiers et autres arbres portant fruits, où il y a un
+                parterre rempli de toutes sortes de fleurs odoriférantes et belles palissades et
+                promenades couvertes et ombragées, et plusieurs belles fontaines artificielles
+                ornées de grande quantité de belles statues et figures de marbre. Il y a aussi de
+                belles vignes dans le même enclos. N. Bénard, <persName
+                    ref="#TorquatoTasso">Le</persName> Voyage de Hiérusalem, p. 528. </p>
+        </body>
+
+    </text>
+</TEI>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+  schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="fra">Le voyage de Léonard en Val de Loire</title>
+                <author>Pascal Brioist</author>
+                <respStmt>
+                    <name>Béatrice Pascale</name>
+                    <resp>Encodage</resp>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <publisher></publisher>
+                <pubPlace></pubPlace>
+                <date></date>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl>
+                    <author>Pascal Brioist</author>
+                    <title xml:lang="fra">Le voyage de Léonard en Val de Loire</title>
+                </bibl>
+               
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+    <text>
+        <front>
+            <titlePage type="titre">
+                <docTitle>
+                    <titlePart type="main">Le voyage de Léonard en Val de Loire</titlePart>
+                </docTitle>
+                <byline>Par <docAuthor>Pascal Brioist</docAuthor></byline>
+                <docImprint>
+                    <pubPlace></pubPlace>
+                </docImprint>
+                <docDate></docDate>
+            </titlePage>
+        </front>
+        
+        <body>
+            <p>A quel point Léonard de Vinci, voyageur, connut-il la France? Quelques indices nous permettent de retracer son itinérance.<lb/>
+                On sait qu’il quitte Rome en août 1516 et arrive à Amboise deux mois plus tard. Par où est-il passé, chargé de ses papiers, de son matériel de peinture et de dessin ainsi que de ses tableaux ? Ce n’est pas facile à dire. Sans doute est-il repassé par Vinci pour régler ses affaires familiales, en tout cas, son itinéraire le conduit à Milan puisqu’il fournit ce mois précis un plan du Castello de Porta Giovia avec des modifications des fortifications. En septembre, accompagné à présent de son apprenti et compagnon, surnommé Salaì, du jeune gentilhomme Francesco Melzi et du majordome Batista de Vilanis et de Giacomo da San Secondo, ils chargent des chariots et ils chevauchent de concert par le val d’Ossola pour franchir le col du Simplon et descendre le cours supérieur du Rhône jusqu'au lac Léman. De là, le 10 octobre, à proximité du fort de Saint-Jean-hors-les-murs, ils franchissent l'Arve, près du village de Saint Gervais :</p>
+            <p>Rivière d’Arve, près de St Gervais, ¼ de mille en Savoie, là où se tient une foire. Passe depuis Saint Jean dans le village de Saint Gervais.</p>
+            <p>Leur route les conduit ensuite à Nantua, Saint-Maurice, Lyon puis à Roanne où il est possible que pour plus de commodité, ils aient chargé leurs équipements sur des barges descendant la Loire. Ils seraient passés alors par Digoin et Nevers avant de rejoindre Amboise cinq jours plus tard. L’autre possibilité, plus improbable, est qu’ils aient emprunté la route postale passant par Moulins, Bourges et Romorantin.<lb/>
+                L’arrivée au Clos Lucé est par conséquent grossièrement datable de la fin octobre 1516. L’embarcadère où débarquent les barges, en dessous du château, près du pont qui enjambe la Loire jusqu’à l’île d’Or grâce à ses 10 piles maçonnées, est dessiné dans le Codex Arundel.<lb/>
+                Le Roi ne réside pas à cette date à Amboise mais Louise de Savoie s’y trouve bel et bien, d’après le témoignage de l’ambassadeur vénitien Zoan Badoer. Or, il se trouve que Léonard avait été invité en mars 1516 par le Roi et sa mère, par le biais d’une missive portée par Guillaume Gouffier de Bonnivet à l’ambassadeur de France en Italie, la lettre disant:</p>
+            <p>Et aussi vous prie de solliciter maître Léonard pour le faire venir par devers le Roy car ledit Seigneur l’attend à une grande dévotion, et l’assure hardyment qu’il sera le bienvenu tant du Roy que de madame sa mère.</p>
+            <p>Il est permis de penser que c’était Louise de Savoie qui, à l’avance, avait garanti à Léonard son logement au Clos Lucé. Léonard prend donc ses quartiers dans le manoir. Un dessin exécuté par Melzi permet de reconnaître la belle vue sur le château royal qu’offre alors une fenêtre de l’édifice.<lb/>
+                A peine installé, début novembre, Léonard emprunte des chevaux à l’écurie royale pour pouvoir aller à Romorantin où l’attend un projet qui tient à cœur à la reine-mère, rénover la ville de Sologne et lancer un projet de palais bien nécessaire pour la monarchie:</p>
+            <p>A mons.r le contrerolleur des chevaucheurs de l’escuyerie du Roy en court pour les bailler faytement ou envoyer a M.r Lyonard florentin paintre du Roy pour les affers du dit seigneur. A Amboyse</p>
+            <p>La note (écrite à Amboise d’une main qui n’est pas celle de Léonard mais bien d’un officier royal, peut-être le contrôleur des comptes de l’écurie), issue d’une lettre dont le papier fut réutilisé pour des études de géométrie, nous informe du fait que Léonard, ancien ingénieur général de César Borgia, est toujours capable à 64 ans de faire de l’équitation, ce qui contredit l’image ridicule et infondée d’un Léonard vieillissant chevauchant piteusement un baudet. Notons qu’à cette époque, le Grand Écuyer du Roi n’est autre que Galeazzo da Sanseverino, l’ancien patron de Léonard à Milan pour lequel il avait organisé des fêtes fantastiques. C’est donc à cheval que Léonard se rend à Romorantin, le fief de Louise de Savoie et l’objet de ses rêves de grandeur. Le contexte est une visite du Roi François sur laquelle Louise insiste beaucoup. Les ambassadeurs de Mantoue et Venise rapportent le fait que la cour d’Amboise était supposée en novembre se rendre en Sologne. Le 23 novembre, Stazio Gaddio, ambassadeur de Mantoue écrit non sans amertume au marquis Francesco Gonzague:</p>
+            <p>Il est question que le Roi se rende à Romorantin, un endroit minuscule et inconfortable qui n’est toujours pas débarrassé de la peste. Là disent-ils, devraient se tenir des tournois et des joutes afin de se préparer à de futures joutes parisiennes à l’occasion du couronnement de la Reine.</p>
+            <p>Le plan est contrarié par la peste. L’épidémie est confirmée par les archives locales de Sologne. La cour ne pourra par conséquent se déplacer qu’en décembre. On ignore à quelle date précise Léonard arrive dans la ville, mais l’itinéraire depuis Amboise nous est connu par deux petits schémas cartographiques. Ils indiquent les localités traversées en novembre ou décembre : Montrichard (Monti Ricardo), Pont de Sauldre (Ponte Sodro), Romorantin (Romolantino), Villefranche (Villo Francho). Les localités longent les vallées du Cher et de la Sauldre. L’auteur transcrit dans sa langue les toponymes locaux. Le Cher et la Sauldre reçoivent un équivalent proche de leur nom français mais la Loire est renommée « Era ». En désignant le fleuve français d’un toponyme qualifiant l’un des affluents de l’Arno, le Toscan redouble sur sa terre d’accueil la géographie familière de sa jeunesse.<lb/>
+                La Reine mère souhaite voir l’ingénieur examiner la topographie des bords de Sauldre et inspecter le chantier de réfection et d’embellissement de la ville qu’elle a lancé en 1512. Sa correspondance prouve qu’en 1516, elle est elle-même très active dans la supervision des travaux d’extension de son château qui se voit adjoindre à un logis en L un prolongement sur 70 mètres de l’aile sud. Dans les années 1540, un ambassadeur de Ferrare décrit non seulement l’attachement affectif de François Ier à ce château en briques et en pierres, mais encore l’état du logis et de sa prolongation à une date un peu tardive.</p>
+            <p>Léonard était chargé de proposer une extension plus grandiose encore. Il réside quelque temps sur place, peut-être dans une maison proche du palais dont il dessine dans le Codex Arundel un escalier de bois sculpté à double rampe, très caractéristique de la Sologne.<lb/>
+                Le souverain arriva finalement à Amboise dans les premiers jours de janvier comme l’indiquent les archives municipales de la ville :</p>
+            <p>Ledict procureur a payé et baillé la somme de huit livres sept sols six deniers tournois pour soixante-sept journées de maneuvres qu’ils ont vacquées à faire le chemyn depuis le pont au loup jusqu’à la grange du chastel dudit lieu de Romorantin par au dedans des vignes de fredure le long du chemyn à aller de Monceaulx à ladite grange au long dedict chemin et antrances les vergiers qui fut faict par les vigille et jour de la feste des rois (6 janvier) et le lendemain qui devoient venir le Roy et la Royne Madame et leur compaignie, du lieu d’Amboise audict Romorantin, pour ce qu’il n’estoit possible passer par ledict chemyn a aller de Monceau audict chastel.</p>
+            <p>Le roi ne reste ensuite que 7 jours dans la ville de sa mère, occupant son temps à rompre des lances avec ses amis mais aussi à faire la fête avec eux déguisés en Turcs. Mais il s’agit aussi de discuter d’affaires sérieuses.<lb/>
+                Début janvier 1517, Léonard a donc l’occasion de faire son rapport à son souverain. Il a pris des notes sur les routes de la ville, Melzi l’aidant à relever des mesures à la chaîne d’arpenteur et à la bussola, un instrument servant à préciser les directions grâce à une aiguille aimantée et des indications des points cardinaux (levante, scirocco etc.). Le plan indique l’église Saint-Etienne, les îles abritant des moulins, le pont sur la Sauldre, la porte Bezaude et la route d’Orléans le long de laquelle il entend construire un nouveau palais.<lb/>
+                Mais Léonard ne s’est pas arrêté là, il a aussi établi une carte des environs de Romorantin et notamment du réseau hydrographique local. Ceci implique des chevauchées journalières de plusieurs dizaines de kilomètres à chaque fois, en aval de la Sauldre, en direction de Pont de Sauldre, et en amont de celle-ci, juste au-dessus de Villefranche-sur-Cher. Sur le schéma, Léonard indique un canal de faisabilité entre la Sauldre et le Cher au niveau de ce qui s’appelle aujourd’hui le rio Mabon. L’ingénieur évoque même la possibilité de rattraper le dénivelé de plusieurs dizaines de mètres entre le Cher et la Sauldre par un train d’écluses et, plus fou encore, l’opportunité de démonter les maisons de Villefranche pour les remonter à Romorantin afin de loger les courtisans.<lb/>
+                Le 14 janvier, la cour quitte Romorantin pour Paris, quant à Léonard, il retourne le même jour à Amboise:</p>
+            <p>La veille de Saint Antoine (le 16 janvier, NDT) je retournai de Romorantin à Amboise, le roi partit deux jours avant de Romorantin.</p>
+            <p>Dans le courant de l’année 1517, Léonard fit un accident vasculaire cérébral, ce que l’on déduit d’une phrase du secrétaire et chapelain du cardinal d’Aragon venu rendre visite au grand homme en octobre, un certain Antonio de Beatis: « Il est vrai que l’on ne peut plus espérer de lui de bonnes choses, ayant été paralysé de la main droite ». Aucune mention ultérieure n’atteste de Léonard quittant Amboise, ce qui semble avoir mis fin au grand projet de Romorantin, mais le maître demeura actif, organisant notamment au printemps 1518 une grande fête reproduisant une bataille dans la ville d’Amboise, à l’occasion du baptême du dauphin et du mariage de Laurent de Médicis II et de Madeleine de la Tour d’Auvergne.</p>
+        </body>     
+        
+    </text>
+</TEI>

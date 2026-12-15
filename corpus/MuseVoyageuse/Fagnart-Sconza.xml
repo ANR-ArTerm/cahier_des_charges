@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+  schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude">
+    
+    
+    <teiHeader>
+        
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="fra">La légation du cardinal Francesco Barberini en France par Cassiano dal Pozzo, 1625</title>
+                <author ref="#CassianoDalPozzo">Cassiano dal Pozzo</author>
+                <respStmt>
+                    <name>Laura Fagnart</name>
+                    <resp>Edition</resp>
+                </respStmt>
+                <respStmt>
+                    <name>Anna Sconza</name>
+                    <resp>Edition</resp>
+                </respStmt>
+                <respStmt>
+                    <name>Béatrice Pascale</name>
+                    <resp>Structuration, Balisage, Indexation</resp>
+                </respStmt>
+            </titleStmt>
+            <editionStmt>
+                <edition>Edition numérique réalisée dans le cadre du projet ANR ArTerm.</edition>
+            </editionStmt>
+            <publicationStmt>
+                <publisher>ArTerm</publisher>
+                <date when="2026">2026</date>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl source="https://doi.org/10.4000/16qfp"> 
+                    <author ref="#CassianoDalPozzo">Cassiano Dal Pozzo</author>
+                    <title xml:lang="ita">Legatione del Sig.re Cardinale Barberino in Francia descritta dal Commend.re Cassiano dal Pozzo</title>
+                    <pubPlace></pubPlace>
+                    <date when="1625">1625</date>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <xi:include href="../../corpus/IndexPersonnes.xml" xpointer="element(/1/1)"/>
+            <xi:include href="../../corpus/IndexLieux.xml" xpointer="element(/1/1)"/>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <front>
+            <titlePage type="titre">
+                <docTitle>
+                    <titlePart type="main">
+                        Legatione del Sig.re Cardinale Barberino in Francia descritta dal Commend.re Cassiano dal Pozzo
+                    </titlePart>
+                </docTitle>
+                <byline>
+                    <docAuthor ref="#CassianoDalPozzo">
+                        <persName>Cassiano Dal Pozzo</persName>
+                    </docAuthor>
+                </byline>
+                <docDate when="1625">1625</docDate>
+            </titlePage>
+        </front>
+        
+        
+        
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="ita">Legatione del Sig.re Cardinale Barberino in Francia descritta dal Commend.re Cassiano dal Pozzo [1625]</title>
+                <author ref="#CassianoDalPozzo">Cassiano dal Pozzo</author>
+                <respStmt>
+                    <name>Béatrice Pascale</name>
+                    <resp>Encodage</resp>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <publisher></publisher>
+                <pubPlace></pubPlace>
+                <date when="1625"></date>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl>
+                    <author ref="#CassianoDalPozzo">Cassiano dal Pozzo</author>
+                    <title xml:lang="ita">Legatione del Sig.re Cardinale Barberino in Francia descritta dal Commend.re Cassiano dal Pozzo [1625]</title>
+                    <date when="1625">1625</date>
+                </bibl>
+                <msDesc>
+                    <msIdentifier>
+                        <institution>Biblioteca Apostolica Vaticana</institution>
+                        <repository>Barb. lat.</repository>
+                        <idno>Ms. Barb. lat. 5688, ff. 159r-162r</idno>
+                    </msIdentifier>
+                    <history>
+                        <origin>
+                            <origDate when="1625">1625</origDate>
+                        </origin>
+                    </history>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <creation>
+                <date when="1625">1625</date>
+            </creation>
+            <langUsage>
+                <language ident="ita"/>
+            </langUsage>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <front>
+            <titlePage type="titre">
+                <docTitle>
+                    <titlePart type="main">Legatione del Sig.re Cardinale Barberino in Francia descritta dal Commend.re Cassiano dal Pozzo [1625]</titlePart>
+                </docTitle>
+                <byline>
+                    <docAuthor ref="#CassianoDalPozzo">Commend.re Cassiano dal Pozzo</docAuthor>
+                </byline>
+                <docImprint>
+                    <pubPlace></pubPlace>
+                </docImprint>
+                <docDate when="1625">1625</docDate>
+            </titlePage>
+        </front>
+        
+        <body>
+            <p>
+                Pitture della Galleria di Luxemburg
+                
+                7 [juin <date when="1625">1625</date>]
+            </p>
+            <p>
+                |159| Il dopo desinar montato in carrozza andò nel Borgo di san Germano a vedere il Palazzo detto Luxembourg, fabbricato dalla Regina |159v| Madre, nel quale oltre la gran fabbrica non però molto ben intesa come quella che patisce difetto, sì nella porta, come ancora nelle scale mediante l’essere misere e scure, si vedde di bello una Galleria nella quale Sua Maestà dal <persName ref="#PeterPaulRubens">Rubens</persName> pittore eccellente fiammengo haveva fatto ritrar la vita sua. Vedevasi sopra la porta di dove s’entra il ritratto del Grand Duca Duca Francesco suo Padre; et alla man manca su un’altra Porta quel della Archiduchessa Gran Duchessa Giovanna sua Madre.
+                
+                Sopra queste due Porte vi è un camino nella cappa del quale vi è un quadro dove è ritratta la detta Regina della sua grandezza naturale in foggia d’una <persName ref="#Pallas">Pallade</persName> Armata, a pie’ della quale si vedeno varie sorti d’instrumenti sì da sonare come ancora libri da leggere.
+                
+                1. Alla man manca |160| vi è il primo quadro, son figurate le tre Parche quali filano la vita della detta regina non vi si vede però alcuna di esse che con le forbici tagli il filo, volendo con questo mostrar l’eternità del nome suo. 2. Nel <persName ref="#PieII">secondo</persName> vien figurata la sua nascita, seguendo in un altro [3] l’educazione sua nel quale si vede essa che scrive con l’assistenza delle Gratie, d’<persName ref="#Apollon">Apollo</persName>, <persName ref="#Mercure">Mercurio</persName>.
+                
+                4. Nel quarto segue l’Innamoramento d’Arrigo per via d’un ritratto portatogli a mostrare da due Amoretti et a pie’ d’esso vi si vedono alquanti Cupidini, i quali con fiaccole abbruciano l’armi. 5. Nel quinto è figurato il Sposalitio seguito in <placeName ref="#Florence">Fiorenza.</placeName>alla presenza del Cardinale Legato, Gran Duca Ferdinando, Duca di <placeName ref="#Mantoue">Mantova</placeName> et altri illustri |160v| principali, la maggior parte de quali son ritratti al naturale.
+                
+                6. Nel sesto era dipinto lo sbarco dell’istessa in Marsilia dove essa è ricevuta col baldacchino.
+                
+                7. Ne segue un altro, la Consumation del Matrimonio fatto a Lione dove ambedue si veggono in un carro in aria sedenti insieme. 8. Nell’ottavo è la Nascita del Re, nel qual pezzo, oltre la quantità delle figure mistiche che si vedono, haveva il Pittore talmente espresso se ben alquanto lascivamente il dolore e l’allegrezza della Parturiente che più innanzi credo difficilmente si possa arrivare. 9. Nel nono è figurata la Partenza del re Arrigo per la guerra, la cura commessagli del governo del regno et del figliolo. 10. Ne segue la Coronatione |161| della Regina fatta dal Cardinale di Gioiosa con l’assistenza della Regina Margarita stata prima moglie del detto Re, et da esso repudiata, con le principesse del sangue vestite tutte con manti reali e corone in capo. [11] In testa poi della stanza, in un gran quadro che occupava tutta la facciata del muro, alla man manca di esso si vedeva La morte del Re Arrigo, l’anima del quale veniva portata in cielo da <persName ref="#Mercure">Mercurio</persName> e Saturno; a terra si vedeva un serpe trafitto e la Vittoria piangente. Alla man dritta d’esso si vede assisa in trono la Regina alla quale vengono a rendere obedienza tutti i popoli vicini, quali prostrati in terra la pregano a voler pigliar il governo del regno.
+            </p>
+            <p>
+                [12] Dall’altra parte, cioè alla man dritta della sala nel primo quadro è figurato il Scambievol matrimonio trattato tra <placeName ref="#France">Francia</placeName> e <placeName ref="#Espagne">Spagna</placeName>. [13] Nel <persName ref="#PieII">secondo</persName> è dipinto La presa di Giuliers, piazza presa sotto il suo commando; vedesi essa in habito da guerriera e trionfante sopra un bellissimo cavallo. [14] Ne segue nel terzo la Partenza delle due Regine, cioè di quella che veniva in <placeName ref="#France">Francia</placeName> e di quella che andava in <placeName ref="#Espagne">Spagna</placeName>. [15] Nel quarto è finta l’Amministratione d’essa con l’assistenza della prudenza et di molt’altre virtù. [16] Nel quinto è fatta essa sur una Barca guidata da donne e si vede consegnare in mano al figliolo il timon di detta barca, in segno della restitution del governo del Regno.
+                
+                [17] Nel sesto quadro, vario però da |162| quel di prima, era rappresentata la Fuga notturna della Regina a <placeName ref="#Blois">Blois</placeName>. [18] Doppo nel settimo la Riconciliatione tra essa e’l figliolo per via del Cardinali Rochefoucault et Richelieu con l’assistenza di <persName ref="#Mercure">Mercurio</persName>. [19] L’ottavo rappresentava la pace seguita e rendimento di gratie della Regina al tempio della dea della Sicurezza. [20] Nel nono si vede essa in compagnia del Re suo figlio in cielo rappacificata et un mostro di tre teste disteso in terra con una di esse morta. [10 21] Nell’ultimo quadro è rappresentata la Verità, qual vien dal Tempo portata in cielo, volendo con questo inferire che a lungo andare le cose si scuoprono e vengono in luce. Tornato il sig. Cardinale a casa, dove per esser l’ora già tarda non diede udienza ad alcuno altro.
+            </p>        
+        </body>    
+        
+    </text>
+</TEI>

@@ -26,7 +26,7 @@
             <pubPlace>Paris</pubPlace>
             <date when="2028">2028</date>
             <availability>
-               <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">ArTerm Copora © 2028 by ArTerm ANR is licensed under CC BY-NC-SA 4.0.</licence>
+               <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">ArTerm Corpora © 2028 by ArTerm ANR is licensed under CC BY-NC-SA 4.0.</licence>
             </availability>
          </publicationStmt>
          <sourceDesc>
@@ -70,13 +70,13 @@
       </profileDesc>
    </teiHeader>
    <text>
-      <linkGrp type="intertextuality"><link target="#CON_VM_lettre_P1 #VAS_V1551M_lettre_P4" n="0.8005"/></linkGrp><front>
+      <front>
          <titlePage>
             <titlePart>VITA DI MICHELAGNOLO BVONARROTI RACCOLTA PER ASCANIO CONDIVI DA LA RIPA TRANSONE. In <placeName ref="#Rome">Roma</placeName> appresso Antonio Blado Stampatore Camerale nel M. D. LIII. alli. XVI. di Luglio.</titlePart>
          </titlePage>
          <div type="lettre">
             <pb n=""/>
-            <p xml:id="CON_VM_lettre_P1"><ptr type="intertextuality" target="#VAS_V1551M_lettre_P4"/>P. SANTO. Io non ardirei. seruo indegno, et di si bassa fortuna, com'io sono. comparir davanti a la Santità Vostra. se l'indegnità et bassezza mia non fossero state prima dispensate, et inuitate da lei medesima, quando s'humiliò tanto uerso di me, che mi fece ammettere a la sua presenza: et con parole conformi a la benegnità et altezza sua, si degnò darmi animo et speranza, sopra al merito, et a la condition mia. Atto ueramente Apostolico, per vertù del quale io mi sento esser divenuto da più ch'io non sono. et ho seguito i miei studi, et la disciplina del maestro, et del'Idol mio, secondo che la Santità Vostra mi confortò ch'io facessi, con tanto feruore; ch'io ho fatte fatiche, et spero di far frutti, che se non hora, a qualche tempo meriteranno forse il favore et la gratia di Vostra Santità, e'l nome d'esser seruitore et discepolo d'un <persName ref="#MichelAnge">Michelagnolo</persName>
+            <p xml:id="CON_VM_lettre_P1">P. SANTO. Io non ardirei. seruo indegno, et di si bassa fortuna, com'io sono. comparir davanti a la Santità Vostra. se l'indegnità et bassezza mia non fossero state prima dispensate, et inuitate da lei medesima, quando s'humiliò tanto uerso di me, che mi fece ammettere a la sua presenza: et con parole conformi a la benegnità et altezza sua, si degnò darmi animo et speranza, sopra al merito, et a la condition mia. Atto ueramente Apostolico, per vertù del quale io mi sento esser divenuto da più ch'io non sono. et ho seguito i miei studi, et la disciplina del maestro, et del'Idol mio, secondo che la Santità Vostra mi confortò ch'io facessi, con tanto feruore; ch'io ho fatte fatiche, et spero di far frutti, che se non hora, a qualche tempo meriteranno forse il favore et la gratia di Vostra Santità, e'l nome d'esser seruitore et discepolo d'un <persName ref="#MichelAnge">Michelagnolo</persName>
                <persName ref="#MichelAnge">Buonarroti</persName>. l'uno Principe de la Christianità, l'altro de l'arte del disegno. Et per dare a la Beatitudine uostra un saggio di quel che <pb n=""/> la benignità sua propria ha operato in me, come l'ho dedicato l'animo et la devotion mia per sempre, così le dedico di mano in mano tutte le fatiche che da me nasceranno. Et queste specialmente de la Vita di <persName ref="#MichelAnge">Michelagnolo</persName>. pensando che le debbano esser grate. per esserli grata la vertù et l'eccellenza de l'huomo, che sua Santità medesima mi propose ad imitare. Questo è quanto mi occorre a dir di lui. Ci restano maggior cose, che da lui si son cavate. le quali si publicheranno poi per finezza et per istabilmento de l'arte: et per gloria de la Santità vostra, che l'arte et l'artifice favorisce. In tanto io la supplico che non si sdegni che io nel'offerisca queste povere premitie. Con le quali humilissimamente m'inchino a'suoi santissimi piedi. D. V. Beat. Indegnissimo seruo <persName ref="#AscanioCondivi">Ascanio Condivi</persName>. </p>
          </div>
          <div type="lettre">

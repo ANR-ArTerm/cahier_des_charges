@@ -22,7 +22,7 @@
             <pubPlace>Paris</pubPlace>
             <date when="2028">2028</date>
             <availability>
-               <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">ArTerm Copora © 2028 by ArTerm ANR is licensed under CC BY-NC-SA 4.0.</licence>
+               <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">ArTerm Corpora © 2028 by ArTerm ANR is licensed under CC BY-NC-SA 4.0.</licence>
             </availability>
          </publicationStmt>
          <sourceDesc>
@@ -133,7 +133,7 @@
             <div2 xml:id="L1C1" type="chapitre" n="1">
                <head>A.</head>
                <div3 xml:id="L1C1SC1" type="sous-chapitre">
-                  <head rend="it"><objectName><persName ref="#SantAmbroise">Sant'Ambrosio</persName></objectName> nella via Flaminia hoggi il Corso.</head>
+                  <head rend="it"><objectName><persName ref="#SaintAmbroise">Sant'Ambrosio</persName></objectName> nella via Flaminia hoggi il Corso.</head>
                   <p xml:id="CEL_M_L1_L1C1_L1C1SC1_P1">
                      <hi rend="capitals">LA</hi>
                      <objectName>Cappella alla destra</objectName> entrando è di mano di <persName ref="#BaldassarrePeruzzi">Baldassare da <placeName ref="#Sienne">Siena</placeName></persName>. </p>
